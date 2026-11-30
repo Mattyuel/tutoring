@@ -57,6 +57,8 @@ materials/    Shared reading passages, fact sheets, images, data sets
    with time estimates on each section. Then a *Challenge* section beyond year level,
    **plus a Fast-finisher bank of ~30–40 min of harder, graded extra work**. Total
    material per worksheet should be ~90–100 min. Too much is fine; too little is not.
+   The fast-finisher / Keep going bank is printed as a **separate Extension Sheet** (the build
+   splits it out). **Page caps:** core worksheet ≤ 16 pages, Extension Sheet ≤ 8, homework ≤ 4.
 4. **Every week = three files:** `worksheet.md`, `homework.md` (~20–30 min),
    `answers.md` (full worked solutions / model answers + marking notes).
 5. **English is "wholistic".** Every English worksheet is built around an

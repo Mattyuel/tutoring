@@ -19,7 +19,7 @@ Every document is stamped with an ID in the masthead and on every page footer:
 ```
 Y08-MA-W01-WS  rev 2d50fd
 │   │  │   │       └── first 6 hex of the SHA-1 of the source .md (changes whenever content changes)
-│   │  │   └── WS worksheet · HW homework · AK answer key
+│   │  │   └── WS worksheet · EX extension sheet · HW homework · AK answer key
 │   │  └── week number
 │   └── MA maths · EN english
 └── year level
@@ -38,3 +38,9 @@ So a printed sheet can always be matched to the exact source version (`git log -
 - Footer on every page: brand · ID · rev · page X of Y.
 
 Branding (name, footer text, colours) lives in `brand.json`; layout in `worksheet.css`.
+
+## Extension Sheets and page caps
+If `worksheet.md` contains `## ⚡ Fast-finisher bank` or `## ⚡ Keep going`, everything from that
+heading onwards is built as a separate **Extension Sheet** (`…-EX.pdf`) with its own masthead and ID;
+the core worksheet stops before it. The build prints each PDF's page count and warns (⚠) when a cap
+is exceeded: WS 16 · EX 8 · HW 4 · AK 10 (set in `PAGE_CAP` in `build.mjs`).

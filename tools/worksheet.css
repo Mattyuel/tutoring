@@ -88,3 +88,6 @@ code { font-family: "JetBrains Mono", Consolas, monospace; font-size: .9em; }
 .doc-ak main h2 { background: #374151; }
 li.tick { list-style: none; margin-left: -16px; }
 li.tick .box { display: inline-block; width: 11px; height: 11px; border: 1.5px solid #6b7280; border-radius: 2px; margin-right: 7px; vertical-align: -1px; }
+
+/* Extension sheet: the bank starts straight after the masthead */
+.doc-ex main h2.ff { break-before: auto; page-break-before: auto; margin-top: 4px; }

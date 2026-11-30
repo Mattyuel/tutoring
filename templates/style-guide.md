@@ -20,6 +20,14 @@ even a very fast student never runs out. The core alone should fill an hour for 
 typical advanced student; Challenge + Fast-finisher bank absorb any spare time and can
 roll over into homework or the next session.
 
+### Page caps and the Extension Sheet
+- The fast-finisher bank (`## ⚡ Fast-finisher bank`) or Keep going bank (`## ⚡ Keep going`) stays at the
+  end of `worksheet.md`, but the build **splits it into a separate PDF**, the **Extension Sheet**
+  (ID `…-EX`). The core worksheet PDF ends at the self-check.
+- **Page caps** (the build warns when exceeded): worksheet **≤ 16 pages**, Extension Sheet ≤ 8,
+  homework ≤ 4, answers ≤ 10. If the core is over, trim questions or move lower-priority items
+  (e.g. extra text-feature or companion-text questions) into the Keep going / fast-finisher bank.
+
 ### Fast-finisher bank
 - Sits at the end of every worksheet, after the self-check.
 - 8–12 items, graded ⭐⭐ → ⭐⭐⭐⭐ (⭐⭐⭐⭐ = competition / next-year level).

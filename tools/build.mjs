@@ -33,6 +33,11 @@ const DOC_TYPES = {
   homework:  { code: 'HW', label: 'Homework' },
   answers:   { code: 'AK', label: 'Answers & Teacher Notes' },
 };
+const EXTENSION = { code: 'EX', label: 'Extension Sheet' };
+// Page caps (A4 pages). The build warns when a PDF goes over.
+const PAGE_CAP = { WS: 16, EX: 8, HW: 4, AK: 10 };
+// The fast-finisher / keep-going bank is split out of worksheet.md into its own Extension Sheet.
+const SPLIT_RE = /^## ⚡ (Fast-finisher bank|Keep going)/m;
 const SUBJECTS = { maths: { code: 'MA', label: 'Mathematics' }, english: { code: 'EN', label: 'English' } };
 
 function collect(p) {
@@ -45,15 +50,15 @@ function collect(p) {
   });
 }
 
-function describe(file) {
+function describe(file, override = {}) {
   // worksheets/year-08/maths/week-01/worksheet.md
   const rel = path.relative(ROOT, file).split(path.sep);
   const [, yearDir, subjectDir, weekDir, name] = rel;
   const year = yearDir.replace('year-', '');
   const week = weekDir.replace('week-', '');
   const subject = SUBJECTS[subjectDir];
-  const doc = DOC_TYPES[path.basename(name, '.md')];
-  const src = fs.readFileSync(file, 'utf8');
+  const doc = override.doc || DOC_TYPES[path.basename(name, '.md')];
+  const src = override.src ?? fs.readFileSync(file, 'utf8');
   const rev = createHash('sha1').update(src).digest('hex').slice(0, 6);
   const id = `Y${year}-${subject.code}-W${week}-${doc.code}`;
   return { file, rel: rel.join('/'), year, week, subject, doc, src, rev, id };
@@ -148,8 +153,25 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 const browser = await chromium.launch();
 const page = await browser.newPage();
 const files = targets.flatMap(collect).sort();
-for (const file of files) {
-  const meta = describe(file);
+// Expand each worksheet into (core worksheet, extension sheet) when it has a fast-finisher bank.
+const jobs = files.flatMap(file => {
+  const base = describe(file);
+  if (base.doc.code !== 'WS') return [base];
+  const m = base.src.match(SPLIT_RE);
+  if (!m) return [base];
+  const core = base.src.slice(0, m.index).replace(/\n---\s*$/, '\n');
+  const titleBlock = base.src.slice(0, base.src.indexOf('**Name:**'));
+  const nameLine = (base.src.match(/^\*\*Name:\*\*.*$/m) || [''])[0];
+  const ext = `${titleBlock}${nameLine}\n\n${base.src.slice(m.index)}`;
+  return [describe(file, { src: core }), describe(file, { src: ext, doc: EXTENSION })];
+});
+
+function countPages(pdfPath) {
+  return (fs.readFileSync(pdfPath, 'latin1').match(/\/Type\s*\/Page[^s]/g) || []).length;
+}
+
+for (const meta of jobs) {
+  const file = meta.file;
   const html = toHtml(meta);
   const outDir = path.join(ROOT, 'dist', path.dirname(path.relative(path.join(ROOT, 'worksheets'), file)));
   fs.mkdirSync(outDir, { recursive: true });
@@ -168,6 +190,9 @@ for (const file of files) {
   });
   if (keepHtml) fs.copyFileSync(htmlPath, path.join(outDir, `${meta.id}.html`));
   fs.unlinkSync(htmlPath);
-  console.log(`✔ ${meta.id}  rev ${meta.rev}  →  ${path.relative(ROOT, out)}`);
+  const pages = countPages(out);
+  const cap = PAGE_CAP[meta.doc.code];
+  const warn = cap && pages > cap ? `  ⚠ over the ${cap}-page cap` : '';
+  console.log(`✔ ${meta.id}  rev ${meta.rev}  ${pages} pp${warn}  →  ${path.relative(ROOT, out)}`);
 }
 await browser.close();
