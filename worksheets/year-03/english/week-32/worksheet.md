@@ -225,7 +225,7 @@ b) Will Ruby's ice stay frozen forever? Why not?
 
 **Step 2:**
 
-<!-- lines:2 -->
+<!-- lines:1 -->
 
 ⬇ *so*
 
@@ -235,13 +235,13 @@ b) Will Ruby's ice stay frozen forever? Why not?
 
 **Step 4:**
 
-<!-- lines:2 -->
+<!-- lines:1 -->
 
 ⬇ *so*
 
 **Step 5:**
 
-<!-- lines:2 -->
+<!-- lines:1 -->
 
 **9. 🔍 Story map.** Fill in the story map.
 
@@ -251,15 +251,15 @@ b) Will Ruby's ice stay frozen forever? Why not?
 
 **Setting** (where and when?)
 
-<!-- lines:2 -->
+<!-- lines:1 -->
 
 **Problem** (what goes wrong for Leo?)
 
-<!-- lines:2 -->
+<!-- lines:1 -->
 
 **Resolution** (how does it end?)
 
-<!-- lines:2 -->
+<!-- lines:1 -->
 
 **10. 💭 Author and me (Chunk 2).** *"Ruby just smiled and closed the lid."* Why do you think Ruby smiled instead of arguing with Leo?
 
@@ -267,28 +267,7 @@ b) Will Ruby's ice stay frozen forever? Why not?
 
 **11. 💭 Author and me.** Leo said, *"Metal is cold."* Was he right? Explain why the tray **felt** cold in the car park.
 
-<!-- lines:4 -->
-
-**12. 💭 Author and me.** This is a story, but it teaches science. **How** does the writer help us understand the science? Give **one** example.
-
 <!-- lines:3 -->
-
-**13. Word detective.** Find each word in the story. Circle the meaning that fits **how it is used**.
-
-a) **scorching** (Chunk 1 heading): very, very hot · burnt and black · windy
-b) **wailed** (Chunk 3): whispered · laughed · cried out loudly and sadly
-c) **ice block** means two different things in this story. What is the ice block in **Chunk 2**? What is the ice block at the end of **Chunk 5**?
-
-<!-- lines:2 -->
-
-**14. Text features.**
-a) How do you know when a character is speaking?
-
-<!-- lines:1 -->
-
-b) Why is **OUCH!** in Chunk 1 written in capital letters?
-
-<!-- lines:2 -->
 
 ### Text 2 · Information
 
@@ -306,13 +285,13 @@ b) Why is **OUCH!** in Chunk 1 written in capital letters?
 > #### Measuring temperature
 > A **thermometer** measures temperature in **degrees Celsius** (°C). Water freezes at 0 °C and boils at 100 °C.
 
-**15. 👆 Right there.** Name **three** sources of heat that are **not** the Sun.
+**12. 👆 Right there.** Name **three** sources of heat that are **not** the Sun.
 
 <!-- lines:2 -->
 
 ![A hand is wrapped around a hot mug of hot chocolate. Three thick dark arrows labelled heat point from the mug into the hand.](diagrams/mug-hand.svg)
 
-**16. 🔍 Look at the dark arrows** in the mug picture.
+**13. 🔍 Look at the dark arrows** in the mug picture.
 a) Where does the heat **start**, and where does it **go**?
 
 <!-- lines:2 -->
@@ -323,11 +302,9 @@ b) What will happen to the hot chocolate if you hold the mug for a long time? Wh
 
 ![A bowl of hot soup with two spoons standing in it. Spoon A is metal. Spoon B is wooden.](diagrams/spoons.svg)
 
-**17. 💭 Look at the spoons.** Which handle, **A** or **B**, would be too hot to hold? ______ Explain why, using the words **conductor** and **insulator**.
+**14. 💭 Look at the spoons.** Which handle, **A** or **B**, would be too hot to hold? ______ Explain why, using the words **conductor** and **insulator**.
 
-<!-- lines:4 -->
-
-**18. 🔍 Think and search (Text 1 and Text 2).** Which heading in *The Science Behind the Story* would help you explain why Ruby won the race? ________________________________
+<!-- lines:3 -->
 
 ### Text 3 · Advertisement
 
@@ -349,17 +326,17 @@ b) What will happen to the hot chocolate if you hold the mug for a long time? Wh
 >
 > *(The Chill-Max is a made-up product.)*
 
-**19. Purpose.** Circle what this text is trying to do: **entertain** / **inform** / **persuade**
+**15. Purpose.** Circle what this text is trying to do: **entertain** / **inform** / **persuade**
 
-**20. Slogan.** A slogan is a short, catchy phrase that is easy to remember. Copy the slogan.
+**16. Slogan.** A slogan is a short, catchy phrase that is easy to remember. Copy the slogan.
 
 <!-- lines:1 -->
 
-**21. 💭 Is it true?** The advertisement says the Chill-Max keeps your ice frozen **FOREVER**. Use what you learnt in the story to explain why this cannot be true.
+**17. 💭 Is it true?** The advertisement says the Chill-Max keeps your ice frozen **FOREVER**. Use what you learnt in the story to explain why this cannot be true.
 
 <!-- lines:3 -->
 
-**22. Fact or opinion?** A **fact** can be checked. An **opinion** is what someone thinks or feels. Tick one box for each.
+**18. Fact or opinion?** A **fact** can be checked. An **opinion** is what someone thinks or feels. Tick one box for each.
 
 | | Fact | Opinion |
 |---|---|---|
@@ -368,7 +345,7 @@ b) What will happen to the hot chocolate if you hold the mug for a long time? Wh
 | c) Foam is full of tiny pockets of air. | ☐ | ☐ |
 | d) Every family in WA needs one. | ☐ | ☐ |
 
-**23. Compare the texts.** Complete the table.
+**19. Compare the texts.** Complete the table.
 
 | | Text 1: story | Text 2: information | Text 3: advertisement |
 |---|---|---|---|
@@ -380,24 +357,24 @@ b) What will happen to the hot chocolate if you hold the mug for a long time? Wh
 
 ## Part E · Big Idea check ⏱ ~6 min
 
-**24. Is Sam right?**
+**20. Is Sam right?**
 
 > Sam says: *"My metal water bottle is colder than my plastic lunchbox. I can tell, because it feels colder when I touch it. They have both been in my school bag all morning."*
 
 Circle: **Sam is right** / **Sam is wrong**. Explain. Use the words **same temperature**, **conductor** and **heat**.
 
-<!-- lines:5 -->
+<!-- lines:4 -->
 
 ![An esky cut in half to show the thick foam walls, the lid, the ice and the cold drinks inside. It is a hot day outside: 35 degrees Celsius.](diagrams/esky.svg)
 
-**25. Explain the diagram.**
+**21. Explain the diagram.**
 a) Draw **two** arrows on the esky picture to show which way the heat moves on this hot day.
 
 b) Why does the esky have thick foam walls? Use **because** or **so**.
 
 <!-- lines:3 -->
 
-**26. True, false or not in the text?** Use all three texts. Tick one box for each.
+**22. True, false or not in the text?** Use all three texts. Tick one box for each.
 
 | | True | False | Not in the text |
 |---|---|---|---|
@@ -410,7 +387,7 @@ b) Why does the esky have thick foam walls? Use **because** or **so**.
 | g) Silver is one of the best conductors of heat. | ☐ | ☐ | ☐ |
 | h) Nan lives in Fremantle. | ☐ | ☐ | ☐ |
 
-**27. Look back.** Read what you wrote in **Question 4**. Was your idea right, partly right or wrong? Write the Big Idea in your own words.
+**23. Look back.** Read what you wrote in **Question 4**. Was your idea right, partly right or wrong? Write the Big Idea in your own words.
 
 *Now I know that …*
 
@@ -427,7 +404,7 @@ b) Why does the esky have thick foam walls? Use **because** or **so**.
 >
 > *From the story:* "Leo **laughed**." · "The water **froze** solid." · "It **felt** icy cold." · "Nan **made** them the night before."
 
-**28. Hunt in Chunk 2.** Find **four** past tense verbs that end in **-ed**, and **three** irregular past tense verbs.
+**24. Hunt in Chunk 2.** Find **four** past tense verbs that end in **-ed**, and **three** irregular past tense verbs.
 
 | -ed verbs | Irregular verbs |
 |---|---|
@@ -436,7 +413,7 @@ b) Why does the esky have thick foam walls? Use **because** or **so**.
 | | |
 | | *(leave blank)* |
 
-**29. Yesterday …** Write the verb in the **past tense**.
+**25. Yesterday …** Write the verb in the **past tense**.
 
 a) Yesterday it ______________ (is) very hot.
 b) We ______________ (walk) to the beach after lunch.
@@ -447,19 +424,13 @@ f) The water in my bottle ______________ (freeze) in the freezer.
 g) My ice block ______________ (melt) in the sun.
 h) I ______________ (wipe) my sticky hands on my towel.
 
-**30. Be an editor.** This recount has **eight** verbs in the wrong tense. Find them and write them correctly in the past tense.
+**26. Be an editor.** This recount has **eight** verbs in the wrong tense. Find them and write them correctly in the past tense.
 
 *Last Sunday my family go to Hillarys Boat Harbour. It is a very hot day. I run across the sand and splash into the cool water. Then Dad buy us ice blocks. Mine melt very fast, so it drip down my arm. My hand feel sticky, so I rinsed it in the sea.*
 
 (1) ____________ (2) ____________ (3) ____________ (4) ____________
 
 (5) ____________ (6) ____________ (7) ____________ (8) ____________
-
-**31. Your turn.** Write **two** sentences about a time you felt very hot or very cold. Use the past tense. Use **because** in one sentence and **so** in the other.
-
-<!-- lines:2 -->
-
-<!-- lines:2 -->
 
 ---
 
@@ -476,7 +447,7 @@ h) I ______________ (wipe) my sticky hands on my towel.
 > - **y → i:** consonant + **y** → change y to **i**: dry → dr**ied**, carry → carr**ied**
 > - *But* a vowel + **y** keeps the y: play → play**ed**
 
-**32. Say and sort.** Say each word aloud. Write it under the sound its **-ed** makes.
+**27. Say and sort.** Say each word aloud. Write it under the sound its **-ed** makes.
 
 *jumped · melted · warmed · touched · heated · cooled · dripped · lifted · filled · kicked · needed · rained*
 
@@ -487,19 +458,18 @@ h) I ______________ (wipe) my sticky hands on my towel.
 | | | |
 | | | |
 
-**33. Use the rules.** Add **-ed**. Watch out for the rule!
+**28. Use the rules.** Add **-ed**. Watch out for the rule!
 
 a) stop → ______________ b) bake → ______________ c) dry → ______________
 d) hug → ______________ e) use → ______________ f) carry → ______________
 g) drip → ______________ h) smile → ______________ i) try → ______________
 j) play → ______________ k) wrap → ______________ l) cry → ______________
 
-**34. Look, say, cover, write, check.**
+**29. Look, say, cover, write, check.**
 
 | Word | Write it | ✓ | Write it again | ✓ |
 |---|---|---|---|---|
 | warmed | | | | |
-| cooled | | | | |
 | melted | | | | |
 | heated | | | | |
 | jumped | | | | |
@@ -507,11 +477,9 @@ j) play → ______________ k) wrap → ______________ l) cry → ______________
 | stopped | | | | |
 | trapped | | | | |
 | baked | | | | |
-| used | | | | |
 | dried | | | | |
-| carried | | | | |
 
-**35. Dictation.** Your tutor will read **two** sentences. Write them carefully.
+**30. Dictation.** Your tutor will read **two** sentences. Write them carefully.
 
 <!-- lines:4 -->
 
@@ -536,7 +504,7 @@ j) play → ______________ k) wrap → ______________ l) cry → ______________
 
 > **Need a start?** *Today Nan took Ruby and me to Cottesloe Beach. …* · *I put my ice block on …* · *Nan explained that …*
 
-<!-- lines:18 -->
+<!-- lines:12 -->
 
 **Checklist** (tick when done)
 - [ ] I said when, where and who at the start.
@@ -550,13 +518,10 @@ j) play → ______________ k) wrap → ______________ l) cry → ______________
 ### Self-check
 | I can… | 😀 | 🙂 | 😕 |
 |---|---|---|---|
-| explain that heat moves from hot to cold | | | |
-| explain why metal feels colder than wood | | | |
-| find causes and effects (*because*, *so*, *as a result*) | | | |
-| name the characters, setting, problem and resolution of a story | | | |
+| explain that heat moves from hot to cold, and why metal feels colder | | | |
+| find causes and effects, and name the parts of a story | | | |
 | tell a story, an information text and an advertisement apart | | | |
-| write verbs in the past tense | | | |
-| spell words ending in **-ed** | | | |
+| write past tense verbs and spell **-ed** words | | | |
 
 ---
 
@@ -628,3 +593,32 @@ c) Which line shows the poet knows that heat moves **from hot to cold**? Copy it
 **K7 ⭐⭐⭐ What happened next?** The next Saturday, Leo and Ruby had a rematch. Write the next part of the story (6–8 sentences). Use dialogue, the past tense, and **because** or **so** to show the science.
 
 <!-- lines:10 -->
+
+**K8 ⭐⭐ 💭 How does the writer teach science?** This is a story, but it teaches science. **How** does the writer help us understand the science? Give **one** example.
+
+<!-- lines:3 -->
+
+**K9 ⭐ Word detective.** Find each word in the story. Circle the meaning that fits **how it is used**.
+
+a) **scorching** (Chunk 1 heading): very, very hot · burnt and black · windy
+b) **wailed** (Chunk 3): whispered · laughed · cried out loudly and sadly
+c) **ice block** means two different things in this story. What is the ice block in **Chunk 2**? What is the ice block at the end of **Chunk 5**?
+
+<!-- lines:2 -->
+
+**K10 ⭐ Text features.**
+a) How do you know when a character is speaking?
+
+<!-- lines:1 -->
+
+b) Why is **OUCH!** in Chunk 1 written in capital letters?
+
+<!-- lines:2 -->
+
+**K11 ⭐⭐ 🔍 Think and search (the story and the information text).** Which heading in *The Science Behind the Story* would help you explain why Ruby won the race? ________________________________
+
+**K12 ⭐ Your turn.** Write **two** sentences about a time you felt very hot or very cold. Use the past tense. Use **because** in one sentence and **so** in the other.
+
+<!-- lines:2 -->
+
+<!-- lines:2 -->

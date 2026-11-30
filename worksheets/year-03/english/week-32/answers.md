@@ -12,7 +12,7 @@
 3. **Tutor reads:** *night · bright · smile · why · tie* — the four long-*i* spellings from Week 31 (*igh, i_e, y, ie*). Record any errors.
 
 ### Part B · Before reading
-**How to run it:** read the Big Idea box together but do **not** correct her Q4 prediction — she revisits it in Q27. Read the key words together; she writes or draws a quick clue for each. Model the toolkit card aloud, pointing at **so**: "before *so* = cause, after *so* = effect". Then ask her to find the cause and effect in: *"Leo stood on the hot sand, so his feet hurt."*
+**How to run it:** read the Big Idea box together but do **not** correct her Q4 prediction — she revisits it in Q23. Read the key words together; she writes or draws a quick clue for each. Model the toolkit card aloud, pointing at **so**: "before *so* = cause, after *so* = effect". Then ask her to find the cause and effect in: *"Leo stood on the hot sand, so his feet hurt."*
 4. Any answer. Listen for: *the cold goes into my hand*, *ice is full of cold*, *the ice is cold so it makes my hand cold* — all show the "cold moves" idea.
 5. Clues only — check she can say each meaning back in her own words.
 
@@ -35,24 +35,20 @@
 9. **Characters:** Ruby, Leo, Nan · **Setting:** Cottesloe Beach, a hot (35 °C) summer day, the first Saturday of the holidays · **Problem:** Leo's ice block melts very fast on the metal tray (and he doesn't understand why) · **Resolution:** Ruby wins; Nan explains conductors and insulators, Leo understands and plans to use two tea towels next time; they all eat ice blocks.
 10. She was **confident** her plan would work / she **knew** something Leo didn't (that a tea towel and the esky slow heat down); she didn't need to argue — she would just wait and see. *(Strong answers link to Chunk 4's title, "Ruby's secret".)*
 11. **No.** Metal is not colder than other things around it — in the shade the tray was the **same temperature** as the air. Metal is a **conductor**, so it carries **heat away from your hand quickly**; your hand loses heat fast, so the metal **feels** cold.
-12. Any one: Nan **explains the science in what she says** (dialogue), so we learn while the story happens · the science is shown through **events we can picture** (burning feet, a melting ice block) · Leo has the **wrong idea** and Nan fixes it, so we learn from his mistake · everyday comparisons (sand like a frying pan, a tea towel like a jumper).
-13. a) very, very hot b) cried out loudly and sadly c) In Chunk 2 it is a **block of frozen water** (made in a yoghurt tub, for the esky); in Chunk 5 it is an **ice block you eat** (an icy pole). *("The kind you eat" is the clue.)*
-14. a) Their words are inside **speech marks / quotation marks** ("…"), and words like *said*, *asked*, *cried* tell us who. b) To show he is **shouting loudly** because it **really hurts**.
 
 *💭 questions are the hardest. If she is stuck on Q11, do it: let her touch a metal tap and a wooden table in the same room (see Teacher notes).*
 
 **Text 2 · Information**
-15. Any three: **fire**, **electricity** (toasters, heaters), **friction** (rubbing hands), **your body**.
-16. a) It starts in the **hot mug** (hot chocolate) and goes **into the cooler hand**. b) It will **cool down**, because heat keeps moving out of the mug (into the hand and air) until they are the same temperature. *(Bonus: the hand warms up.)*
-17. **A** (the metal spoon). Metal is a **conductor**, so heat moves quickly from the hot soup up the handle. Wood is an **insulator**, so it slows the heat down and the handle of B stays cool.
-18. **Conductors and insulators** (accept *Heat moves from hot to cold* with a sensible reason).
+12. Any three: **fire**, **electricity** (toasters, heaters), **friction** (rubbing hands), **your body**.
+13. a) It starts in the **hot mug** (hot chocolate) and goes **into the cooler hand**. b) It will **cool down**, because heat keeps moving out of the mug (into the hand and air) until they are the same temperature. *(Bonus: the hand warms up.)*
+14. **A** (the metal spoon). Metal is a **conductor**, so heat moves quickly from the hot soup up the handle. Wood is an **insulator**, so it slows the heat down and the handle of B stays cool.
 
 **Text 3 · Advertisement**
-19. **persuade**
-20. ***Chill-Max — the coolest box on the beach!*** (accept *Keep It Cool* / *Hot day? No worries!* if she explains it is catchy; the closing line is the slogan).
-21. Heat **always gets in, in the end** (Nan, Chunk 5). Insulators like foam only **slow heat down**; they cannot stop it. So the ice will melt eventually.
-22. a) fact b) **opinion** c) fact d) **opinion**
-23.
+15. **persuade**
+16. ***Chill-Max — the coolest box on the beach!*** (accept *Keep It Cool* / *Hot day? No worries!* if she explains it is catchy; the closing line is the slogan).
+17. Heat **always gets in, in the end** (Nan, Chunk 5). Insulators like foam only **slow heat down**; they cannot stop it. So the ice will melt eventually.
+18. a) fact b) **opinion** c) fact d) **opinion**
+19.
 
 | | Story | Information | Advertisement |
 |---|---|---|---|
@@ -63,22 +59,21 @@
 *Accept any sensible feature. Point out that the story is in the **past tense** and the information text in the **present tense**.*
 
 ### Part E · Big Idea check
-24. **Sam is wrong.** *The bottle and the lunchbox are the **same temperature** because they have been in the same bag all morning. The metal bottle only feels colder because metal is a **conductor**. It carries **heat** away from Sam's hand faster than plastic does, so his hand cools down faster.*
-25. a) Arrows pointing **from outside into the esky** (from the hot air / Sun through the walls towards the ice and drinks). **Not** arrows of "cold" going out. b) *The esky has thick foam walls because foam is full of tiny pockets of air, which is an insulator. So the heat from the hot day gets in very slowly and the drinks stay cold for longer.*
-26. a) True b) **False** c) **False** d) True e) True f) **False** — it was the same temperature; it only *felt* colder g) **Not in the text** (true, but not stated) h) **Not in the text**
+20. **Sam is wrong.** *The bottle and the lunchbox are the **same temperature** because they have been in the same bag all morning. The metal bottle only feels colder because metal is a **conductor**. It carries **heat** away from Sam's hand faster than plastic does, so his hand cools down faster.*
+21. a) Arrows pointing **from outside into the esky** (from the hot air / Sun through the walls towards the ice and drinks). **Not** arrows of "cold" going out. b) *The esky has thick foam walls because foam is full of tiny pockets of air, which is an insulator. So the heat from the hot day gets in very slowly and the drinks stay cold for longer.*
+22. a) True b) **False** c) **False** d) True e) True f) **False** — it was the same temperature; it only *felt* colder g) **Not in the text** (true, but not stated) h) **Not in the text**
    *Discuss g and h: "not in the text" means the texts don't tell us, whether or not it is true.*
-27. *…heat moves from hot things to colder things. My hand feels cold because heat is leaving my hand and going into the ice.* Compare with Q4 and praise the change in thinking.
+23. *…heat moves from hot things to colder things. My hand feels cold because heat is leaving my hand and going into the ice.* Compare with Q4 and praise the change in thinking.
 
 ### Part F · Grammar & punctuation
-**How to run it:** read the rule box aloud; have her say "Today I melt… Yesterday I **melted**" for a few verbs. Q30: read the recount aloud together first — wrong tense usually *sounds* wrong.
-28. *-ed:* any four of **opened, filled, handed, grinned, grabbed, touched, wrapped, pushed, laughed, smiled, closed**. *Irregular:* any three of **sat, made, put, froze, said, felt, thought**. (*had* also accepted.)
-29. a) was b) walked c) felt d) jumped e) made f) froze g) melted h) wiped
-30. 1 **went** 2 **was** 3 **ran** 4 **splashed** 5 **bought** 6 **melted** 7 **dripped** 8 **felt** — *rinsed* was already correct (a trap). *go, run, buy* are irregular verbs beyond the rule box; praise her if she knows them.
-31. Any two correct past-tense sentences, e.g. *I felt very cold at the pool because the wind was blowing.* / *The car seat was burning hot, so I sat on my towel.*
+**How to run it:** read the rule box aloud; have her say "Today I melt… Yesterday I **melted**" for a few verbs. Q26: read the recount aloud together first — wrong tense usually *sounds* wrong.
+24. *-ed:* any four of **opened, filled, handed, grinned, grabbed, touched, wrapped, pushed, laughed, smiled, closed**. *Irregular:* any three of **sat, made, put, froze, said, felt, thought**. (*had* also accepted.)
+25. a) was b) walked c) felt d) jumped e) made f) froze g) melted h) wiped
+26. 1 **went** 2 **was** 3 **ran** 4 **splashed** 5 **bought** 6 **melted** 7 **dripped** 8 **felt** — *rinsed* was already correct (a trap). *go, run, buy* are irregular verbs beyond the rule box; praise her if she knows them.
 
 ### Part G · Spelling
-**How to run it:** say each Q32 word slowly and exaggerate the ending; she can put her hand on her throat (/d/ buzzes, /t/ doesn't).
-32.
+**How to run it:** say each Q27 word slowly and exaggerate the ending; she can put her hand on her throat (/d/ buzzes, /t/ doesn't).
+27.
 
 | /t/ | /d/ | /id/ |
 |---|---|---|
@@ -87,9 +82,9 @@
 | dripped | filled | lifted |
 | kicked | rained | needed |
 
-33. a) stopped b) baked c) dried d) hugged e) used f) carried g) dripped h) smiled i) tried j) **played** (vowel + y keeps the y) k) wrapped l) cried
-34. Check each attempt; note errors to recycle in next week's warm-up.
-35. **Tutor reads (twice each, slowly):** *My ice block melted and dripped onto the hot sand.* · *I wrapped my cold drink in a towel, so it stayed cold.*
+28. a) stopped b) baked c) dried d) hugged e) used f) carried g) dripped h) smiled i) tried j) **played** (vowel + y keeps the y) k) wrapped l) cried
+29. Check each attempt; note errors to recycle in next week's warm-up.
+30. **Tutor reads (twice each, slowly):** *My ice block melted and dripped onto the hot sand.* · *I wrapped my cold drink in a towel, so it stayed cold.*
 
 ### Part H · Writing — model answer (≈115 words)
 *Today Nan took Ruby and me to Cottesloe Beach. It was scorching, so the sand burned my feet. Nan gave us each a block of ice for a race. First, I put mine on a metal tray in the sun, because I thought metal was cold. Ruby wrapped hers in a tea towel and put it in the esky. Ten minutes later, my ice was a puddle! Nan explained that heat moves from hot things to cold things. The sun heated my tray, so heat rushed into my ice. As a result, it melted fast. Ruby's insulators slowed the heat down, so she won. Next time I will use two tea towels!*
@@ -106,6 +101,11 @@
 - **K5.** a) **feet / heat**, **me / sea**, **sweet / treat** b) It is **very hot** — hot enough to burn you, like a pan on the stove. c) *The cool waves are taking the heat out of me.* (Accept *The Sun's heat is stealing my cold summer treat!* if she explains that heat moves from the hot Sun into the ice block.)
 - **K6.** **Not fair** — more than one thing was different: Ruby had an insulator **and** the esky **and** the shade; Leo had a conductor **and** sunshine. A fair race changes only **one** thing: e.g. both ice blocks the same size, both in the same sunny spot, at the same time, one wrapped in a tea towel and one on a metal tray (or one wrapped, one unwrapped).
 - **K7.** Any story continuation with dialogue, past tense and a correct science reason (e.g. Leo wraps his ice in two tea towels inside a foam box, and explains *"Foam is an insulator, so the heat gets in slowly"*).
+- **K8.** Any one: Nan **explains the science in what she says** (dialogue), so we learn while the story happens · the science is shown through **events we can picture** (burning feet, a melting ice block) · Leo has the **wrong idea** and Nan fixes it, so we learn from his mistake · everyday comparisons (sand like a frying pan, a tea towel like a jumper).
+- **K9.** a) very, very hot b) cried out loudly and sadly c) In Chunk 2 it is a **block of frozen water** (made in a yoghurt tub, for the esky); in Chunk 5 it is an **ice block you eat** (an icy pole). *("The kind you eat" is the clue.)*
+- **K10.** a) Their words are inside **speech marks / quotation marks** ("…"), and words like *said*, *asked*, *cried* tell us who. b) To show he is **shouting loudly** because it **really hurts**.
+- **K11.** **Conductors and insulators** (accept *Heat moves from hot to cold* with a sensible reason).
+- **K12.** Any two correct past-tense sentences, e.g. *I felt very cold at the pool because the wind was blowing.* / *The car seat was burning hot, so I sat on my towel.*
 
 ---
 
@@ -131,22 +131,22 @@
   - **"A jumper/blanket makes heat"** or "a tea towel will warm the ice". Your body makes the heat; insulators slow heat moving either way — so a tea towel keeps ice **colder** for longer.
   - **"Metal is colder than wood"** at the same room temperature. They are the same temperature; metal conducts heat away from your hand faster, so it **feels** colder. (On a hot day, metal in the sun feels hotter for the same reason.)
   - "Insulators stop heat" / "an esky keeps ice frozen forever". They only slow it.
-- **If she struggles:** do the touch test — metal tap or spoon vs a wooden table in the same room; then hold an ice cube in a bare hand vs through a folded tea towel. Reduce Keep going and spend more time on Chunks 3–4 and Q24.
+- **If she struggles:** do the touch test — metal tap or spoon vs a wooden table in the same room; then hold an ice cube in a bare hand vs through a folded tea towel. Reduce Keep going and spend more time on Chunks 3–4 and Q20.
 - **If she flies through it:** K4 f, K6, K7; or ask *"Why does a metal slide in the sun burn your legs but a plastic one doesn't burn as much?"* and *"Why do saucepans have plastic handles?"*
 - **Fact-check / sources** (all simplified, not dumbed down):
   - Heat flows spontaneously from hotter to colder bodies until thermal equilibrium (second law of thermodynamics; standard Year 3 Physical sciences content: "heat can be produced in many ways and can move from one object to another", SCSA / Australian Curriculum Science Year 3).
   - Perceived coldness of metal vs wood at the same temperature is due to higher thermal conductivity (and effusivity) of metal — heat leaves the skin faster.
   - Sand vs sea: water's specific heat (~4.2 J/g·°C) is about five times that of dry sand (~0.8 J/g·°C), and the sea mixes, so dry beach sand gets much hotter in the sun. "35 °C air" is a typical hot Perth summer day (Perth's average January maximum is about 31 °C, BoM); Perth/Cottesloe sea temperature in early summer is about 20–22 °C.
   - Body core temperature about 37 °C. Water freezes at 0 °C and boils at 100 °C (at sea level).
-  - Foam (polystyrene / polyurethane) insulates because it is mostly trapped air; trapped air, wool, wood and plastic are poor conductors; most metals (silver, copper, aluminium) are good conductors — silver is the best metal conductor of heat (for Q26 g).
+  - Foam (polystyrene / polyurethane) insulates because it is mostly trapped air; trapped air, wool, wood and plastic are poor conductors; most metals (silver, copper, aluminium) are good conductors — silver is the best metal conductor of heat (for Q22 g).
   - Hot chocolate data (K4) is modelled with Newton's law of cooling (room 22 °C, start 80 °C, k ≈ 0.046/min), values rounded: 80, 68, 59, 51, 45, 40, 36 — checked in Python.
   - Homework animal facts: fur/feathers trap insulating air; birds fluff feathers when cold; whales and seals have blubber; dogs pant; kangaroos lick their forearms for evaporative cooling; koalas hug cooler tree trunks on hot days (Briscoe et al., 2014, *Biology Letters*); bobtails (shingleback lizards, common in Perth gardens) bask to warm up because they cannot make enough body heat.
   - The Chill-Max Esky is a **made-up** product; "Esky" itself is an Australian brand name now used for any cool box.
 - **What to record** in her notes file (`students/<name>.md`):
-  - Her Q4 prediction (did she say "cold goes into my hand"?) and whether it changed by Q27; her Part A e) answer about jumpers.
+  - Her Q4 prediction (did she say "cold goes into my hand"?) and whether it changed by Q23; her Part A e) answer about jumpers.
   - Whether she could find cause and effect from *because / so / as a result* (Checks 1–3, Q8 chain).
   - Story elements (Q9): could she state the **problem** and **resolution** without help?
-  - Fact vs opinion (Q22) and spotting the false claim (Q21) — first persuasive text on this track.
-  - Accuracy on 👆 vs 🔍 vs 💭, and on "not in the text" (Q26 g–h) — compare with Week 31.
-  - Spelling errors (Part A Q3, Q33, Q34, Q35) and whether past tense stays consistent in her writing (Part H).
+  - Fact vs opinion (Q18) and spotting the false claim (Q17) — first persuasive text on this track.
+  - Accuracy on 👆 vs 🔍 vs 💭, and on "not in the text" (Q22 g–h) — compare with Week 31.
+  - Spelling errors (Part A Q3, Q28, Q29, Q30) and whether past tense stays consistent in her writing (Part H).
 - **Next week (Week 33):** *Solid or Liquid?* — melting and freezing. Builds directly on this week: **adding heat** melts a solid (the ice block on the tray) and **taking heat away** freezes a liquid (Nan's yoghurt tubs in the freezer). Strategy: sequencing (*first, next, then*); grammar: nouns and plurals; spelling: *-s / -es* plurals. Recycle *-ed* words in the warm-up.
