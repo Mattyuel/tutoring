@@ -9,7 +9,7 @@
 <polyline points="427.7,241.2 427.7,392.0" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="7 4"/>
 <polyline points="427.7,278.8 516.8,278.8 544.6,276.2 567.4,268.4" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="7 4"/>
 <polyline points="427.7,341.2 455.5,357.5 483.3,366.2 507.8,376.2 527.9,385.0" fill="none" stroke="#333" stroke-width="2" stroke-dasharray="7 4"/>
-<polygon points="515.6,355.6 521.2,355.6 521.2,365.6 515.6,365.6" fill="#262626" stroke="#1a1a1a" stroke-width="1"/>
+<polygon points="512.3,353.1 524.6,353.1 524.6,368.1 512.3,368.1" fill="#262626" stroke="#1a1a1a" stroke-width="1"/>
 <circle cx="147.7" cy="315.6" r="5.5" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="400.9" cy="352.9" r="5.5" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="471.8" cy="388.9" r="5.5" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.5"/>
@@ -18,24 +18,24 @@
 <circle cx="561.6" cy="259.6" r="5.5" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.5"/>
 <circle cx="314.5" cy="72.0" r="5.5" fill="#1a1a1a" stroke="#ffffff" stroke-width="1.5"/>
 <text x="156.7" y="320.6" font-weight="700">Perth</text>
-<polygon points="518.2,351.6 520.6,357.4 526.8,357.8 522.0,361.8 523.5,367.9 518.2,364.6 512.9,367.9 514.4,361.8 509.6,357.8 515.8,357.4" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<polygon points="518.4,354.1 520.0,358.3 524.6,358.6 521.1,361.5 522.2,365.9 518.4,363.4 514.6,365.9 515.7,361.5 512.2,358.6 516.8,358.3" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
 <circle cx="344.1" cy="166.2" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="344.1" y="171.7" text-anchor="middle" font-size="16" font-weight="700">A</text>
 <circle cx="466.6" cy="197.5" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="466.6" y="203.0" text-anchor="middle" font-size="16" font-weight="700">B</text>
 <circle cx="210.5" cy="235.0" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="210.5" y="240.5" text-anchor="middle" font-size="16" font-weight="700">C</text>
 <circle cx="483.3" cy="313.8" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="483.3" y="319.3" text-anchor="middle" font-size="16" font-weight="700">D</text>
-<circle cx="487.8" cy="441.2" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="487.8" y="446.7" text-anchor="middle" font-size="16" font-weight="700">E</text>
+<circle cx="477.8" cy="437.5" r="11" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="477.8" y="443.0" text-anchor="middle" font-size="14" font-weight="700">E</text>
 <circle cx="355.3" cy="288.8" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="355.3" y="294.3" text-anchor="middle" font-size="16" font-weight="700">F</text>
-<circle cx="456.6" cy="377.5" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="456.6" y="383.0" text-anchor="middle" font-size="16" font-weight="700">G</text>
-<line x1="521.2" y1="360.6" x2="576.2" y2="361.2" stroke="#1a1a1a" stroke-width="1.5"/><circle cx="589.2" cy="361.2" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="589.2" y="366.7" text-anchor="middle" font-size="16" font-weight="700">H</text>
+<circle cx="446.6" cy="372.5" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="446.6" y="378.0" text-anchor="middle" font-size="16" font-weight="700">G</text>
+<line x1="524.6" y1="360.6" x2="576.2" y2="361.2" stroke="#1a1a1a" stroke-width="1.5"/><circle cx="589.2" cy="361.2" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="589.2" y="366.7" text-anchor="middle" font-size="16" font-weight="700">H</text>
 <text x="32.3" y="216.2" font-style="italic">Indian</text>
 <text x="32.3" y="236.3" font-style="italic">Ocean</text>
 <text x="585.8" y="191.2" font-style="italic">Pacific</text>
 <text x="585.8" y="211.3" font-style="italic">Ocean</text>
 <text x="282.9" y="420.0" font-style="italic">Southern Ocean</text>
 <text x="138.1" y="36.2" >▲ to Indonesia</text>
-<text x="433.2" y="28.8" >▲ to Papua New Guinea</text>
-<text x="566.9" y="435.0" >New Zealand ►</text>
-<g stroke="#1a1a1a" stroke-width="2"><line x1="600" y1="40" x2="600" y2="100"/><line x1="570" y1="70" x2="630" y2="70"/></g><polygon points="600,32 593,48 607,48" fill="#1a1a1a"/><text x="600" y="26" text-anchor="middle" font-weight="700" font-size="16">N</text>
+<text x="405.4" y="28.8" >▲ to Papua New Guinea</text>
+<text x="623.7" y="406.3" text-anchor="end">New Zealand ►</text>
+<g stroke="#1a1a1a" stroke-width="2"><line x1="605" y1="75" x2="605" y2="135"/><line x1="575" y1="105" x2="635" y2="105"/></g><polygon points="605,67 598,83 612,83" fill="#1a1a1a"/><text x="605" y="61" text-anchor="middle" font-weight="700" font-size="16">N</text>
 <g stroke="#1a1a1a" stroke-width="2"><line x1="20" y1="470" x2="132.6" y2="470"/><line x1="20" y1="464" x2="20" y2="476"/><line x1="132.6" y1="464" x2="132.6" y2="476"/></g><text x="20" y="490" font-size="12">0</text><text x="87.6" y="490" font-size="12">1 000 km</text>
 <rect x="20" y="365" width="215" height="86" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/><text x="28" y="383" font-weight="700" font-size="13">Key</text><circle cx="36" cy="399" r="5.5" fill="#1a1a1a"/><text x="50" y="403" font-size="12">capital city of a state or territory</text><polygon points="36.0,409.0 38.1,414.2 43.6,414.5 39.3,418.1 40.7,423.5 36.0,420.5 31.3,423.5 32.7,418.1 28.4,414.5 33.9,414.2" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><text x="50" y="421" font-size="12">capital city of Australia</text><line x1="26" y1="437" x2="46" y2="437" stroke="#333" stroke-width="2" stroke-dasharray="7 4"/><text x="50" y="441" font-size="12">border</text>
 <text x="630" y="490" text-anchor="end" font-size="12" font-style="italic">simplified map — not exact</text>

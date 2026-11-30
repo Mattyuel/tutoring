@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" width="640" height="190" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="640" height="190" fill="#ffffff"/>
+<line x1="40" y1="130" x2="600" y2="130" stroke="#1a1a1a" stroke-width="2.5"/>
+<line x1="40.0" y1="130" x2="40.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="40.0" y="160" text-anchor="middle" font-size="12">0</text>
+<line x1="56.0" y1="130" x2="56.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="72.0" y1="130" x2="72.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="88.0" y1="130" x2="88.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="104.0" y1="130" x2="104.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="120.0" y1="130" x2="120.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="120.0" y="160" text-anchor="middle" font-size="12">500</text>
+<line x1="136.0" y1="130" x2="136.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="152.0" y1="130" x2="152.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="168.0" y1="130" x2="168.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="184.0" y1="130" x2="184.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="200.0" y1="130" x2="200.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="200.0" y="160" text-anchor="middle" font-size="12">1 000</text>
+<line x1="216.0" y1="130" x2="216.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="232.0" y1="130" x2="232.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="248.0" y1="130" x2="248.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="264.0" y1="130" x2="264.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="280.0" y1="130" x2="280.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="280.0" y="160" text-anchor="middle" font-size="12">1 500</text>
+<line x1="296.0" y1="130" x2="296.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="312.0" y1="130" x2="312.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="328.0" y1="130" x2="328.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="344.0" y1="130" x2="344.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="360.0" y1="130" x2="360.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="360.0" y="160" text-anchor="middle" font-size="12">2 000</text>
+<line x1="376.0" y1="130" x2="376.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="392.0" y1="130" x2="392.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="408.0" y1="130" x2="408.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="424.0" y1="130" x2="424.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="440.0" y1="130" x2="440.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="440.0" y="160" text-anchor="middle" font-size="12">2 500</text>
+<line x1="456.0" y1="130" x2="456.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="472.0" y1="130" x2="472.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="488.0" y1="130" x2="488.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="504.0" y1="130" x2="504.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="520.0" y1="130" x2="520.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="520.0" y="160" text-anchor="middle" font-size="12">3 000</text>
+<line x1="536.0" y1="130" x2="536.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="552.0" y1="130" x2="552.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="568.0" y1="130" x2="568.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="584.0" y1="130" x2="584.0" y2="136" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="600.0" y1="130" x2="600.0" y2="142" stroke="#1a1a1a" stroke-width="2"/>
+<text x="600.0" y="160" text-anchor="middle" font-size="12">3 500</text>
+<text x="320" y="182" text-anchor="middle" font-size="13" font-style="italic">kilometres from Perth in a straight line (simplified)</text>
+<line x1="40.0" y1="130" x2="40.0" y2="122" stroke="#333" stroke-width="1.5"/><circle cx="40.0" cy="130" r="6" fill="#1a1a1a"/>
+<text x="40.0" y="118" text-anchor="middle" font-weight="700">Perth</text>
+<line x1="376.0" y1="130" x2="376.0" y2="122" stroke="#333" stroke-width="1.5"/><circle cx="376.0" cy="130" r="6" fill="#1a1a1a"/>
+<text x="376.0" y="118" text-anchor="middle" font-weight="700">Adelaide</text>
+<line x1="464.0" y1="130" x2="464.0" y2="92" stroke="#333" stroke-width="1.5"/><circle cx="464.0" cy="130" r="6" fill="#1a1a1a"/>
+<text x="464.0" y="88" text-anchor="middle" font-weight="700">Darwin</text>
+<line x1="520.0" y1="130" x2="520.0" y2="122" stroke="#333" stroke-width="1.5"/><circle cx="520.0" cy="130" r="6" fill="#1a1a1a"/>
+<text x="520.0" y="118" text-anchor="middle" font-weight="700">Jakarta</text>
+<line x1="568.0" y1="130" x2="568.0" y2="62" stroke="#333" stroke-width="1.5"/><circle cx="568.0" cy="130" r="6" fill="#1a1a1a"/>
+<text x="568.0" y="58" text-anchor="middle" font-weight="700">Sydney</text>
+<text x="600" y="20" text-anchor="end" font-size="12" font-style="italic">simplified — distances rounded</text>
+</svg>

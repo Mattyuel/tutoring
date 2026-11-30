@@ -98,6 +98,7 @@ Most questions should be ⭐⭐ or ⭐⭐⭐ for these students.
   colours ("the dark end of the magnet", "the black dots", "the shaded triangle").
 - `python3 tools/greyscale-svg.py <files>` converts any coloured SVG to greyscale by brightness;
   always re-check the render afterwards for areas that ended up as similar greys.
+- Diagrams print at most 260 px tall. Name a diagram `<name>-large.svg` (e.g. a map students label) to print it larger (88 % width, up to 560 px). Don't use `{style=…}` attributes — they show as text on GitHub.
 - Never let a diagram give away an answer; every diagram must be referenced by a question.
 - Good uses: factor trees, Venn diagrams, number lines, labelled shapes with unknowns,
   timelines, process diagrams (formation stages), labelled science diagrams, maps.

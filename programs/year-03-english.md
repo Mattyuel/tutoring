@@ -68,7 +68,7 @@ in comprehension and has a confused picture of the world.
 |---|---|---|---|---|---|
 | 31 | 🔬 *Why Do We Have Day and Night?* — the Earth spins (Science: Earth & Space) | **Visualising** + the question ladder (right there / think and search / author and me) | Four sentence types; capitals for proper nouns | long *i*: *igh*, *i_e*, *y*, *ie*; *right/write*, *night/knight* | ✅ written |
 | 32 | ✍️ *The Great Ice Block Race* — a beach-day story about heat moving from hot to cold (Narrative · Science: Physical) | Cause and effect (*because*, *so*); story elements | Past tense *-ed* | *-ed* endings (three sounds) | ✅ written |
-| 33 | 🌏 *Australia's States and Capital Cities* — city, state, country, continent (Information · Geography) | Reading maps, labels and tables | Capital letters for proper nouns | *ar* / *or* | ⬜ planned |
+| 33 | 🌏 *Australia's States and Capital Cities* — city, state, country, continent (Information · Geography) | Reading maps, labels and tables | Capital letters for proper nouns | *ar* / *or* | ✅ written |
 | 34 | 📣 *Hats On All Year?* — a persuasive letter about a school rule, and who makes rules and laws (Persuasive · Civics) | Fact or opinion? | Apostrophes for contractions | contractions (*don't, can't, it's*) | ⬜ planned |
 | 35 | ✍️ *The Poppy's Story* — poems and a short recount about Remembrance Day (Poetry · History) | Asking questions (who, what, when, where, why) | Commas in lists | days and months | ⬜ planned |
 | 36 | 🌏 *Birak: Summer on Noongar Country* — the Noongar seasons and staying safe in the summer sun (Information · History/Geography + Health) | Summarising | Quotation marks for speech | *ea* / *ee* | ⬜ planned |

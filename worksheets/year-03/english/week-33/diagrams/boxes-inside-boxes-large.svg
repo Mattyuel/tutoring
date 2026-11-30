@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 400" width="620" height="400" font-family="Inter, Arial, sans-serif" font-size="15">
+<rect width="620" height="400" fill="#ffffff"/>
+<rect x="10" y="10" width="600" height="380" rx="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="24" y="40" font-weight="700">PLANET:</text>
+<text x="112" y="40" font-size="17" font-style="italic">Earth</text>
+<rect x="40" y="60" width="540" height="318" rx="10" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="54" y="90" font-weight="700">CONTINENT:</text>
+<line x1="175" y1="93" x2="365" y2="93" stroke="#333" stroke-width="1.5"/>
+<rect x="70" y="110" width="480" height="256" rx="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="84" y="140" font-weight="700">COUNTRY:</text>
+<line x1="183" y1="143" x2="373" y2="143" stroke="#333" stroke-width="1.5"/>
+<rect x="100" y="160" width="420" height="194" rx="10" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="114" y="190" font-weight="700">STATE:</text>
+<line x1="191" y1="193" x2="381" y2="193" stroke="#333" stroke-width="1.5"/>
+<rect x="130" y="210" width="360" height="132" rx="10" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="144" y="240" font-weight="700">CITY:</text>
+<line x1="210" y1="243" x2="400" y2="243" stroke="#333" stroke-width="1.5"/>
+<rect x="160" y="260" width="300" height="70" rx="10" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="174" y="290" font-weight="700">SUBURB:</text>
+<line x1="262" y1="293" x2="371" y2="293" stroke="#333" stroke-width="1.5"/>
+<polygon points="400,290 420,272 440,290" fill="#262626"/><rect x="406" y="290" width="28" height="22" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/><rect x="416" y="300" width="8" height="12" fill="#262626"/>
+</svg>

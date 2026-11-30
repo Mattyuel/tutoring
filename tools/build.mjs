@@ -122,6 +122,8 @@ function toHtml(meta) {
   body = body.replace(/<!--\s*lines:(\d+)\s*-->/g, (_, n) => `<div class="lines${+n > 8 ? ' long' : ''}" style="--n:${n}">${'<div class="wline"></div>'.repeat(+n)}</div>`);
   body = body.replace(/<!--\s*draw:(\d+)\s*-->/g, (_, n) => `<div class="working" style="min-height:calc(${n} * var(--line))"><span>Draw here</span></div>`);
   body = body.replace(/<!--\s*work:(\d+)\s*-->/g, (_, n) => `<div class="working" style="min-height:calc(${n} * var(--line))"><span>Working</span></div>`);
+  // Diagrams named *-large.svg print bigger (maps, diagrams students label)
+  body = body.replace(/<img src="([^"]*-large\.svg)"/g, '<img class="large" src="$1"');
   // Checklists: "- [ ] item" -> tick box
   body = body.replace(/<li>\[ \]\s*/g, '<li class="tick"><span class="box"></span>');
   // --- Answer lines: paragraphs of only underscores -> full-width writing lines
