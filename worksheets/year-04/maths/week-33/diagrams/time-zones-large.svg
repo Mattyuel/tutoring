@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 502" width="900" height="502" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="900" height="502" fill="#ffffff"/>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker></defs>
+<text x="450" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">World clocks in December (Australian summer)</text>
+<text x="450" y="54" text-anchor="middle" font-size="15" fill="#333333">Earliest clock first, latest clock last — read the cards like a book</text>
+<rect x="20" y="80" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="115.0" y="110" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">London</text>
+<text x="115.0" y="134" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+0</text>
+<rect x="35" y="148" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="42" y="232" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="80" y1="234" x2="195" y2="234" stroke="#333333" stroke-width="1.5"/>
+<line x1="214" y1="165.0" x2="236" y2="165.0" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="240" y="80" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="335.0" y="110" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Dubai</text>
+<text x="335.0" y="134" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+4</text>
+<rect x="255" y="148" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="262" y="232" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="300" y1="234" x2="415" y2="234" stroke="#333333" stroke-width="1.5"/>
+<line x1="434" y1="165.0" x2="456" y2="165.0" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="460" y="80" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="555.0" y="110" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Singapore</text>
+<text x="555.0" y="134" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+8</text>
+<rect x="475" y="148" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="482" y="232" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="520" y1="234" x2="635" y2="234" stroke="#333333" stroke-width="1.5"/>
+<line x1="654" y1="165.0" x2="676" y2="165.0" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="680" y="80" width="190" height="170" rx="8" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="4"/>
+<text x="775.0" y="110" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Perth</text>
+<text x="775.0" y="134" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+8</text>
+<rect x="695" y="148" width="160" height="50" fill="#262626"/>
+<text x="775.0" y="181" text-anchor="middle" font-size="22" font-weight="700" fill="#ffffff">9:00 am</text>
+<text x="775.0" y="230" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a1a">Monday</text>
+<rect x="20" y="290" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="115.0" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Tokyo</text>
+<text x="115.0" y="344" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+9</text>
+<rect x="35" y="358" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="42" y="442" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="80" y1="444" x2="195" y2="444" stroke="#333333" stroke-width="1.5"/>
+<line x1="214" y1="375.0" x2="236" y2="375.0" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="240" y="290" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="335.0" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Brisbane</text>
+<text x="335.0" y="344" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+10</text>
+<rect x="255" y="358" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="262" y="442" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="300" y1="444" x2="415" y2="444" stroke="#333333" stroke-width="1.5"/>
+<line x1="434" y1="375.0" x2="456" y2="375.0" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="460" y="290" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="555.0" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Sydney</text>
+<text x="555.0" y="344" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+11</text>
+<rect x="475" y="358" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="482" y="442" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="520" y1="444" x2="635" y2="444" stroke="#333333" stroke-width="1.5"/>
+<line x1="654" y1="375.0" x2="676" y2="375.0" stroke="#1a1a1a" stroke-width="2" marker-end="url(#arr)"/>
+<rect x="680" y="290" width="190" height="170" rx="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="775.0" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#1a1a1a">Auckland</text>
+<text x="775.0" y="344" text-anchor="middle" font-size="16" fill="#1a1a1a">UTC+13</text>
+<rect x="695" y="358" width="160" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="702" y="442" text-anchor="start" font-size="15" fill="#333333">day:</text>
+<line x1="740" y1="444" x2="855" y2="444" stroke="#333333" stroke-width="1.5"/>
+<path d="M 775.0 252 L 775.0 270 L 115.0 270 L 115.0 288" fill="none" stroke="#9a9a9a" stroke-width="2" marker-end="url(#arr)"/>
+<text x="450" y="488" text-anchor="middle" font-size="15" fill="#333333">UTC is the world's "starting clock". UTC+9 means 9 hours ahead of UTC.</text>
+</svg>
