@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="700" height="250" font-family="Inter, Arial, sans-serif" font-size="13">
+<rect width="700" height="250" fill="#ffffff"/>
+<rect x="8" y="8" width="684" height="234" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<text x="40" y="100" font-size="30" fill="#1a1a1a">“Stay where you are,” called the ranger.</text>
+<text x="40" y="190" font-size="30" fill="#1a1a1a">Jai asked, “Can you hear us?”</text>
+<g stroke="#1a1a1a" stroke-width="1.5" fill="none">
+<line x1="28" y1="44" x2="44" y2="72"/>
+<line x1="86" y1="44" x2="64" y2="74"/>
+<line x1="296" y1="44" x2="327" y2="100"/>
+<line x1="372" y1="44" x2="342" y2="76"/>
+<path d="M355,112 L355,118 L593,118 L593,112"/>
+<line x1="474" y1="118" x2="474" y2="126"/>
+<line x1="178" y1="198" x2="190" y2="218"/>
+<line x1="443" y1="196" x2="443" y2="214"/>
+</g>
+<g font-weight="800" font-size="14" fill="#ffffff" text-anchor="middle">
+<circle cx="24" cy="34" r="12" fill="#262626"/><text x="24" y="39">A</text>
+<circle cx="90" cy="34" r="12" fill="#262626"/><text x="90" y="39">B</text>
+<circle cx="292" cy="34" r="12" fill="#262626"/><text x="292" y="39">C</text>
+<circle cx="376" cy="34" r="12" fill="#262626"/><text x="376" y="39">D</text>
+<circle cx="474" cy="138" r="12" fill="#262626"/><text x="474" y="143">E</text>
+<circle cx="196" cy="228" r="12" fill="#262626"/><text x="196" y="233">G</text>
+<circle cx="443" cy="226" r="12" fill="#262626"/><text x="443" y="231">F</text>
+</g>
+<text x="680" y="30" text-anchor="end" font-size="12" font-style="italic" fill="#333">Two ways to set out speech</text>
+</svg>

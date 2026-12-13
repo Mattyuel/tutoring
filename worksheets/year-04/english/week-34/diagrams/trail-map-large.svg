@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 430" width="700" height="430" font-family="Inter, Arial, sans-serif" font-size="13">
+<rect width="700" height="430" fill="#ffffff"/>
+<defs>
+<pattern id="sand" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#ffffff"/><circle cx="3" cy="4" r="1" fill="#9a9a9a"/><circle cx="10" cy="11" r="1" fill="#9a9a9a"/></pattern>
+<marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a1a1a"/></marker>
+<symbol id="p" viewBox="0 0 10 20" overflow="visible"><path d="M1,20 L2,6 Q5,-1 8,6 L9,20 Z" fill="#262626"/></symbol>
+</defs>
+<rect x="10" y="10" width="680" height="380" rx="8" fill="url(#sand)" stroke="#333" stroke-width="2"/>
+<!-- scattered pillars -->
+<g>
+<use href="#p" x="60" y="60" width="10" height="20"/><use href="#p" x="95" y="95" width="8" height="16"/><use href="#p" x="150" y="50" width="10" height="20"/>
+<use href="#p" x="200" y="85" width="8" height="16"/><use href="#p" x="330" y="60" width="10" height="20"/><use href="#p" x="370" y="185" width="8" height="16"/>
+<use href="#p" x="420" y="230" width="10" height="20"/><use href="#p" x="470" y="190" width="8" height="16"/><use href="#p" x="520" y="60" width="10" height="20"/>
+<use href="#p" x="560" y="200" width="8" height="16"/><use href="#p" x="45" y="300" width="10" height="20"/><use href="#p" x="90" y="345" width="8" height="16"/>
+<use href="#p" x="160" y="350" width="10" height="20"/><use href="#p" x="300" y="355" width="8" height="16"/><use href="#p" x="330" y="240" width="10" height="20"/>
+<use href="#p" x="140" y="170" width="8" height="16"/><use href="#p" x="60" y="200" width="10" height="20"/>
+<use href="#p" x="430" y="120" width="10" height="20"/><use href="#p" x="600" y="120" width="8" height="16"/><use href="#p" x="640" y="70" width="10" height="20"/>
+<use href="#p" x="500" y="360" width="8" height="16"/><use href="#p" x="210" y="140" width="10" height="20"/>
+</g>
+<!-- walking track loop -->
+<path d="M585,300 L430,330 L230,290 L250,140 L585,280" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+<path d="M585,300 L430,330 L230,290 L250,140 L585,280" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-dasharray="10 6" stroke-linejoin="round"/>
+<!-- direction arrows -->
+<line x1="520" y1="313" x2="498" y2="317" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="242" y1="230" x2="245" y2="205" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)"/>
+<line x1="400" y1="200" x2="424" y2="209" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)"/>
+<!-- car park -->
+<rect x="585" y="262" width="90" height="56" rx="5" fill="#262626" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="630" y="284" text-anchor="middle" font-weight="800" font-size="13" fill="#ffffff">Car park &amp;</text>
+<text x="630" y="300" text-anchor="middle" font-weight="800" font-size="11.5" fill="#ffffff">Discovery</text>
+<text x="630" y="313" text-anchor="middle" font-weight="800" font-size="11.5" fill="#ffffff">Centre</text>
+<!-- landmarks -->
+<circle cx="430" cy="330" r="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="430" y="358" text-anchor="middle" font-weight="700" fill="#1a1a1a">Lookout</text>
+<circle cx="230" cy="290" r="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<use href="#p" x="214" y="296" width="10" height="20"/><use href="#p" x="236" y="296" width="10" height="20"/>
+<text x="230" y="334" text-anchor="middle" font-weight="700" fill="#1a1a1a">Twin Pillars</text>
+<circle cx="250" cy="140" r="8" fill="#ffffff" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="250" y="122" text-anchor="middle" font-weight="700" fill="#1a1a1a">Leaning Pillar</text>
+<!-- rabbit-ear pillar off track -->
+<use href="#p" x="104" y="262" width="14" height="28"/>
+<path d="M112,262 Q116,250 114,242" fill="none" stroke="#262626" stroke-width="3"/>
+<text x="111" y="306" text-anchor="middle" font-weight="700" fill="#1a1a1a">Rabbit-Ear</text>
+<text x="111" y="321" text-anchor="middle" font-weight="700" fill="#1a1a1a">Pillar</text>
+<!-- distance labels -->
+<g font-size="12.5" font-weight="700" fill="#1a1a1a">
+<rect x="483" y="324" width="52" height="20" rx="4" fill="#ffffff" stroke="#333" stroke-width="1.2"/><text x="509" y="338" text-anchor="middle">400 m</text>
+<rect x="306" y="320" width="52" height="20" rx="4" fill="#ffffff" stroke="#333" stroke-width="1.2"/><text x="332" y="334" text-anchor="middle">300 m</text>
+<rect x="180" y="205" width="52" height="20" rx="4" fill="#ffffff" stroke="#333" stroke-width="1.2"/><text x="206" y="219" text-anchor="middle">400 m</text>
+<rect x="405" y="172" width="52" height="20" rx="4" fill="#ffffff" stroke="#333" stroke-width="1.2"/><text x="431" y="186" text-anchor="middle">400 m</text>
+</g>
+<!-- compass -->
+<g transform="translate(640,70)">
+<circle r="30" fill="#ffffff" stroke="#333" stroke-width="1.5"/>
+<path d="M0,-26 L7,0 L0,6 L-7,0 Z" fill="#262626"/><path d="M0,26 L7,0 L0,-6 L-7,0 Z" fill="#ffffff" stroke="#262626" stroke-width="1.2"/>
+<text x="0" y="-34" text-anchor="middle" font-weight="800" font-size="14" fill="#1a1a1a">N</text>
+</g>
+<!-- west arrow -->
+<line x1="90" y1="30" x2="22" y2="30" stroke="#1a1a1a" stroke-width="2.5" marker-end="url(#ar)"/>
+<text x="96" y="35" font-size="12.5" font-weight="700" fill="#1a1a1a">to the coast and the Indian Ocean</text>
+<!-- key -->
+<text x="14" y="408" font-size="12" fill="#1a1a1a">- - - walking track (arrows show the way to walk)   ▲ limestone pillars   ○ landmark</text>
+<text x="14" y="424" font-size="11.5" font-style="italic" fill="#333">Simplified map, not to scale. Made-up layout, landmark names and distances for the story.</text>
+</svg>

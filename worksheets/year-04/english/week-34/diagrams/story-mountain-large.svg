@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 372" width="700" height="372" font-family="Inter, Arial, sans-serif" font-size="13">
+<rect width="700" height="372" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1a1a1a"/></marker></defs>
+<!-- mountain -->
+<path d="M10,300 L190,300 L380,110 L570,300 L690,300 L690,350 L10,350 Z" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="10" y1="350" x2="690" y2="350" stroke="#1a1a1a" stroke-width="2"/>
+<text x="380" y="250" text-anchor="middle" font-size="16" font-weight="800" fill="#333" letter-spacing="2">STORY MOUNTAIN</text>
+<line x1="250" y1="330" x2="520" y2="330" stroke="#333" stroke-width="2" marker-end="url(#ar)"/>
+<text x="240" y="334" text-anchor="end" font-size="12.5" font-style="italic" fill="#333">the story moves forward in time</text>
+<!-- stage points -->
+<circle cx="100" cy="300" r="7" fill="#262626"/>
+<circle cx="230" cy="260" r="7" fill="#262626"/>
+<circle cx="305" cy="185" r="7" fill="#262626"/>
+<circle cx="380" cy="110" r="7" fill="#262626"/>
+<circle cx="630" cy="300" r="7" fill="#262626"/>
+<!-- leaders -->
+<line x1="100" y1="290" x2="100" y2="293" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="165" y1="204" x2="224" y2="254" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="262" y1="128" x2="300" y2="179" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="380" y1="82" x2="380" y2="103" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="630" y1="256" x2="630" y2="293" stroke="#1a1a1a" stroke-width="1.5"/>
+<!-- boxes -->
+<g>
+<rect x="15" y="222" width="170" height="68" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="25" y="242" font-weight="800" font-size="14" fill="#1a1a1a">1 · Orientation</text>
+<text x="25" y="259" font-size="12" fill="#333">who? where? when?</text>
+<text x="25" y="281" font-size="13" fill="#1a1a1a">Scene: ________</text>
+</g>
+<g>
+<rect x="15" y="140" width="170" height="68" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="25" y="160" font-weight="800" font-size="14" fill="#1a1a1a">2 · Complication</text>
+<text x="25" y="177" font-size="12" fill="#333">the problem begins</text>
+<text x="25" y="199" font-size="13" fill="#1a1a1a">Scene: ________</text>
+</g>
+<g>
+<rect x="92" y="60" width="170" height="68" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="102" y="80" font-weight="800" font-size="14" fill="#1a1a1a">3 · Rising tension</text>
+<text x="102" y="97" font-size="12" fill="#333">things get harder</text>
+<text x="102" y="119" font-size="13" fill="#1a1a1a">Scene: ________</text>
+</g>
+<g>
+<rect x="295" y="14" width="170" height="68" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="305" y="34" font-weight="800" font-size="14" fill="#1a1a1a">4 · Climax</text>
+<text x="305" y="51" font-size="12" fill="#333">the most tense moment</text>
+<text x="305" y="73" font-size="13" fill="#1a1a1a">Scene: ________</text>
+</g>
+<g>
+<rect x="526" y="188" width="170" height="68" rx="6" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="536" y="208" font-weight="800" font-size="14" fill="#1a1a1a">5 · Resolution</text>
+<text x="536" y="225" font-size="12" fill="#333">the problem is solved</text>
+<text x="536" y="247" font-size="13" fill="#1a1a1a">Scene: ________</text>
+</g>
+</svg>
