@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 530 270" width="530" height="270" font-family="Inter, Arial, sans-serif" font-size="15">
+<rect width="530" height="270" fill="#ffffff"/>
+<text x="20" y="28" font-size="16" text-anchor="start" font-weight="700" fill="#1a1a1a" >Title:</text>
+<line x1="70" y1="30" x2="510" y2="30" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="138" y="72.0" font-size="15" text-anchor="end" font-weight="400" fill="#1a1a1a" >Quokka</text>
+<rect x="150" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="184" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="218" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="252" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="286" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="320" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="354" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="388" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="422" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="456" y="50" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="138" y="114.0" font-size="15" text-anchor="end" font-weight="400" fill="#1a1a1a" >Numbat</text>
+<rect x="150" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="184" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="218" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="252" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="286" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="320" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="354" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="388" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="422" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="456" y="92" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="138" y="156.0" font-size="15" text-anchor="end" font-weight="400" fill="#1a1a1a" >Kangaroo</text>
+<rect x="150" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="184" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="218" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="252" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="286" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="320" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="354" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="388" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="422" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="456" y="134" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="138" y="198.0" font-size="15" text-anchor="end" font-weight="400" fill="#1a1a1a" >Emu</text>
+<rect x="150" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="184" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="218" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="252" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="286" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="320" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="354" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="388" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="422" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<rect x="456" y="176" width="34" height="34" fill="#ffffff" stroke="#9a9a9a" stroke-width="1.2"/>
+<line x1="146" y1="44" x2="146" y2="216" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="150" y="220" width="360" height="38" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5" rx="4"/>
+<text x="162" y="244" font-size="15" text-anchor="start" font-weight="700" fill="#1a1a1a" >Key:</text>
+<circle cx="220" cy="239" r="11" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="242" y="244" font-size="15" text-anchor="start" font-weight="400" fill="#1a1a1a" >= 1 child</text>
+</svg>

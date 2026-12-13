@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360" font-family="Inter, Arial, sans-serif" font-size="15">
+<rect width="800" height="360" fill="#ffffff"/>
+<g transform="translate(0,0)"><text x="235.0" y="28" font-size="16" text-anchor="middle" font-weight="700" fill="#1a1a1a" >A: Our favourite native animal</text>
+<text x="80" y="295.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >0</text>
+<line x1="90" y1="260.0" x2="380" y2="260.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="265.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >2</text>
+<line x1="90" y1="230.0" x2="380" y2="230.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="235.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >4</text>
+<line x1="90" y1="200.0" x2="380" y2="200.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="205.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >6</text>
+<line x1="90" y1="170.0" x2="380" y2="170.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="175.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >8</text>
+<line x1="90" y1="140.0" x2="380" y2="140.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="145.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >10</text>
+<line x1="90" y1="110.0" x2="380" y2="110.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="115.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >12</text>
+<line x1="90" y1="80.0" x2="380" y2="80.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="85.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >14</text>
+<line x1="90" y1="50.0" x2="380" y2="50.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="55.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >16</text>
+<rect x="104.25" y="170.0" width="44" height="120.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="126.25" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Quokka</text>
+<rect x="176.75" y="200.0" width="44" height="90.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="198.75" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Kangaroo</text>
+<rect x="249.25" y="215.0" width="44" height="75.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="271.25" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Numbat</text>
+<rect x="321.75" y="245.0" width="44" height="45.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="343.75" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Emu</text>
+<line x1="90" y1="290" x2="380" y2="290" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="90" y1="290" x2="90" y2="40" stroke="#1a1a1a" stroke-width="2"/>
+<text x="24" y="170.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" transform="rotate(-90 24 170.0)">Number of children</text>
+<text x="235.0" y="342" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Animal</text></g>
+<g transform="translate(400,0)"><text x="235.0" y="28" font-size="16" text-anchor="middle" font-weight="700" fill="#1a1a1a" >B: Animals we saw at camp</text>
+<text x="80" y="295.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >0</text>
+<line x1="90" y1="260.0" x2="380" y2="260.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="265.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >2</text>
+<line x1="90" y1="230.0" x2="380" y2="230.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="235.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >4</text>
+<line x1="90" y1="200.0" x2="380" y2="200.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="205.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >6</text>
+<line x1="90" y1="170.0" x2="380" y2="170.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="175.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >8</text>
+<line x1="90" y1="140.0" x2="380" y2="140.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="145.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >10</text>
+<line x1="90" y1="110.0" x2="380" y2="110.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="115.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >12</text>
+<line x1="90" y1="80.0" x2="380" y2="80.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="85.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >14</text>
+<line x1="90" y1="50.0" x2="380" y2="50.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="55.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >16</text>
+<rect x="104.25" y="290.0" width="44" height="0.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="126.25" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Quokka</text>
+<rect x="176.75" y="80.0" width="44" height="210.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="198.75" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Kangaroo</text>
+<rect x="249.25" y="260.0" width="44" height="30.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="271.25" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Numbat</text>
+<rect x="321.75" y="215.0" width="44" height="75.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="343.75" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Emu</text>
+<line x1="90" y1="290" x2="380" y2="290" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="90" y1="290" x2="90" y2="40" stroke="#1a1a1a" stroke-width="2"/>
+<text x="24" y="170.0" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" transform="rotate(-90 24 170.0)">Number of animals seen</text>
+<text x="235.0" y="342" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Animal</text></g>
+<line x1="400" y1="10" x2="400" y2="350" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="6 5"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" font-family="Inter, Arial, sans-serif" font-size="15">
+<rect width="600" height="360" fill="#ffffff"/>
+<text x="80" y="295.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >0</text>
+<line x1="90" y1="250.0" x2="580" y2="250.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="255.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >1</text>
+<line x1="90" y1="210.0" x2="580" y2="210.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="215.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >2</text>
+<line x1="90" y1="170.0" x2="580" y2="170.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="175.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >3</text>
+<line x1="90" y1="130.0" x2="580" y2="130.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="135.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >4</text>
+<line x1="90" y1="90.0" x2="580" y2="90.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="95.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >10</text>
+<line x1="90" y1="50.0" x2="580" y2="50.0" stroke="#e6e6e6" stroke-width="1.5"/>
+<text x="80" y="55.0" font-size="14" text-anchor="end" font-weight="400" fill="#1a1a1a" >20</text>
+<rect x="116.25" y="50.0" width="70" height="240.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="151.25" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Mango</text>
+<rect x="238.75" y="90.0" width="70" height="200.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="273.75" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Apple</text>
+<rect x="361.25" y="130.0" width="70" height="160.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="396.25" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Banana</text>
+<rect x="483.75" y="170.0" width="70" height="120.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<text x="518.75" y="312" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Watermelon</text>
+<line x1="90" y1="290" x2="580" y2="290" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="90" y1="290" x2="90" y2="40" stroke="#1a1a1a" stroke-width="2"/>
+<text x="335.0" y="342" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >Fruit</text>
+</svg>

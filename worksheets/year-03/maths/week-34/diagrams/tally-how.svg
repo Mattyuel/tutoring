@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 356" width="700" height="356" font-family="Inter, Arial, sans-serif" font-size="15">
+<rect width="700" height="356" fill="#ffffff"/>
+<text x="20" y="26" font-size="16" text-anchor="start" font-weight="700" fill="#1a1a1a" >How to make tally marks</text>
+<line x1="40" y1="45" x2="40" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="52" y="100" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >1</text>
+<line x1="110" y1="45" x2="110" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="118" y1="45" x2="118" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="122" y="100" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >2</text>
+<line x1="185" y1="45" x2="185" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="193" y1="45" x2="193" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="201" y1="45" x2="201" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="197" y="100" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >3</text>
+<line x1="265" y1="45" x2="265" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="273" y1="45" x2="273" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="281" y1="45" x2="281" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="289" y1="45" x2="289" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="277" y="100" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >4</text>
+<line x1="360" y1="45" x2="360" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="368" y1="45" x2="368" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="376" y1="45" x2="376" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="384" y1="45" x2="384" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="355" y1="70" x2="389" y2="50" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="372" y="100" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >5 (a bundle)</text>
+<line x1="470" y1="45" x2="470" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="478" y1="45" x2="478" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="486" y1="45" x2="486" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="494" y1="45" x2="494" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="465" y1="70" x2="499" y2="50" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="510" y1="45" x2="510" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="518" y1="45" x2="518" y2="75" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<text x="482" y="100" font-size="14" text-anchor="middle" font-weight="400" fill="#1a1a1a" >7</text>
+<text x="20" y="130" font-size="14" text-anchor="start" font-weight="400" fill="#1a1a1a" >The 5th mark goes across the other 4. Count bundles by 5s, then count on the ones.</text>
+<text x="20" y="172" font-size="15" text-anchor="start" font-weight="700" fill="#1a1a1a" >Room 3: Which ice-block flavour do you like best: lemon, mango or lime?</text>
+<rect x="20" y="186" width="160" height="40" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="180" y="186" width="260" height="40" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="32" y="212" font-size="15" text-anchor="start" font-weight="700" fill="#1a1a1a" >Flavour</text>
+<text x="192" y="212" font-size="15" text-anchor="start" font-weight="700" fill="#1a1a1a" >Tally</text>
+<rect x="20" y="226" width="160" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="180" y="226" width="260" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="32" y="252" font-size="15" text-anchor="start" font-weight="400" fill="#1a1a1a" >Lemon</text>
+<line x1="200" y1="234" x2="200" y2="258" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="208" y1="234" x2="208" y2="258" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="216" y1="234" x2="216" y2="258" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="224" y1="234" x2="224" y2="258" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="20" y="266" width="160" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="180" y="266" width="260" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="32" y="292" font-size="15" text-anchor="start" font-weight="400" fill="#1a1a1a" >Mango</text>
+<line x1="200" y1="274" x2="200" y2="298" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="208" y1="274" x2="208" y2="298" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="216" y1="274" x2="216" y2="298" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="224" y1="274" x2="224" y2="298" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="195" y1="293" x2="229" y2="279" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="240" y1="274" x2="240" y2="298" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<rect x="20" y="306" width="160" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="180" y="306" width="260" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="32" y="332" font-size="15" text-anchor="start" font-weight="400" fill="#1a1a1a" >Lime</text>
+<line x1="200" y1="314" x2="200" y2="338" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="208" y1="314" x2="208" y2="338" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="216" y1="314" x2="216" y2="338" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
