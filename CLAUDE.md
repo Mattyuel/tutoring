@@ -17,6 +17,9 @@ work pitched *at or above* year level, never below.
   spelling. Currently used with a Year 4 student who is behind in comprehension; reusable for any Year 3.
   Follows the style guide's *Year 3 English track* section (which overrides the length/timing rules).
   Weeks 1–30 are **not** assumed mastered on this track.
+- **Year 3 Maths** (`programs/year-03-maths.md`, `worksheets/year-03/maths/`): WA Year 3 Maths at a
+  typical-to-strong Year 3 level with challenge, same principles and larger print as the Year 3 English
+  track. Tutoring starts at Week 34; earlier weeks are **not** assumed mastered (warm-ups are diagnostic).
 
 ## Route the request → read these docs first
 

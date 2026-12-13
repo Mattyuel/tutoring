@@ -4,6 +4,31 @@
 > Used for the **Year 3 English track** (comprehension support for a Year 4 student — see
 > `programs/year-03-english.md`).
 
+## Mathematics
+
+**Number & Algebra**
+- Place value: numbers to 10 000; partition, rearrange and regroup; read, write and order numbers.
+- Odd and even numbers; count by 2s, 3s, 4s, 5s and 10s from any starting point.
+- Addition and subtraction: mental strategies (count on, near doubles, bridge to 10, partitioning), written strategies, estimating and checking with the inverse.
+- Multiplication facts for 2, 3, 5 and 10 and related division facts; arrays; sharing and grouping.
+- Money: count and order coins and notes; give change to the nearest 5 cents.
+- Fractions: unit fractions (halves, thirds, quarters, fifths) of shapes, collections and lengths; fractions on a number line from 0 to 1.
+- Patterns: describe, continue and create number patterns; find missing elements.
+
+**Measurement & Geometry**
+- Metric units for length (mm, cm, m), mass (g, kg) and capacity (mL, L); measure and compare.
+- Time to the minute on analogue and digital clocks; units of time; calendars.
+- Angles compared with a right angle; turns (quarter, half, three-quarter, full).
+- 2D shapes and 3D objects: properties, faces, edges and corners; make models.
+- Symmetry and flips, slides and turns.
+- Location: simple maps and grid references; directions (left, right, north, south…).
+
+**Statistics & Probability**
+- Chance: list possible outcomes; describe as likely, unlikely, certain or impossible; conduct chance experiments.
+- Data: pose questions, collect data by survey or observation, organise it in lists and tables, and show it in picture graphs and simple column graphs (one-to-one scale); interpret and evaluate displays.
+
+**Stretch (Year 4 content):** numbers to 100 000; multiplication facts to 10 × 10; equivalent fractions; decimals (tenths) and money; area by counting squares; am/pm and 24-hour time; many-to-one picture graph scales.
+
 ## English
 
 **Language**
