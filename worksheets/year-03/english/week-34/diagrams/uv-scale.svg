@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" width="620" height="150" font-family="Inter, Arial, sans-serif" font-size="13">
+<rect width="620" height="150" fill="#ffffff"/>
+<defs><pattern id="h2" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#e6e6e6"/><line x1="0" y1="0" x2="0" y2="8" stroke="#262626" stroke-width="2"/></pattern></defs>
+<text x="30" y="24" font-size="15" font-weight="700">The UV index</text>
+<text x="590" y="24" text-anchor="end" font-size="12" font-style="italic">the higher the number, the faster skin can burn</text>
+<rect x="30" y="40" width="93.3" height="40" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="123.3" y="40" width="140" height="40" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="263.3" y="40" width="93.3" height="40" fill="url(#h2)" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="356.7" y="40" width="140" height="40" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="496.7" y="40" width="93.3" height="40" fill="#262626" stroke="#1a1a1a" stroke-width="2"/>
+<g font-size="13" text-anchor="middle" font-weight="700">
+<text x="53.3" y="65">1</text><text x="100" y="65">2</text>
+<text x="146.7" y="65">3</text><text x="193.3" y="65">4</text><text x="240" y="65">5</text>
+<rect x="273" y="51" width="28" height="19" fill="#fff"/><rect x="319" y="51" width="28" height="19" fill="#fff"/>
+<text x="286.7" y="65">6</text><text x="333.3" y="65">7</text>
+<text x="380" y="65">8</text><text x="426.7" y="65">9</text><text x="473.3" y="65">10</text>
+<text x="543" y="65" fill="#ffffff">11+</text>
+</g>
+<g font-size="14" text-anchor="middle" font-weight="700">
+<text x="76.7" y="104">Low</text>
+<text x="193.3" y="104">Moderate</text>
+<text x="310" y="104">High</text>
+<text x="426.7" y="104">Very high</text>
+<text x="543.3" y="104">Extreme</text>
+</g>
+<g font-size="12" text-anchor="middle" font-style="italic">
+<text x="76.7" y="122">1–2</text><text x="193.3" y="122">3–5</text><text x="310" y="122">6–7</text><text x="426.7" y="122">8–10</text><text x="543.3" y="122">11 and over</text>
+</g>
+</svg>
