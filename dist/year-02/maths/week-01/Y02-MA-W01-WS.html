@@ -1,0 +1,620 @@
+<!doctype html><html lang="en-AU"><head><meta charset="utf-8">
+<base href="file:///home/user/tutoring/worksheets/year-02/maths/week-01/"><title>Y02-MA-W01-WS — Quinn’s Tens — counting, reading and writing numbers to 100</title>
+<style>:root{--accent:#1f4e8c;--accent-soft:#e8eff9;}</style>
+<style>/* Print stylesheet for worksheets. Colours come from tools/brand.json via --accent. */
+@page { size: A4; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: Inter, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 10.5pt; line-height: 1.5; color: #1d2330; margin: 0;
+}
+math { font-size: 1.08em; }
+
+/* ---------- Masthead ---------- */
+.masthead { border-bottom: 3px solid var(--accent); padding-bottom: 10px; margin-bottom: 14px; }
+.brandbar { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.brand { font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: 8.5pt; color: var(--accent); margin-right: 6px; }
+.chip { font-size: 7.5pt; font-weight: 600; padding: 2px 8px; border-radius: 99px; background: var(--accent-soft); color: var(--accent); text-transform: uppercase; letter-spacing: .06em; }
+.chip.doctype { background: var(--accent); color: #fff; }
+.docid { margin-left: auto; font-family: "JetBrains Mono", Consolas, monospace; font-size: 8.5pt; font-weight: 700; border: 1.5px solid var(--accent); color: var(--accent); padding: 3px 8px; border-radius: 4px; }
+.docid .idlabel { font-size: 6.5pt; opacity: .7; margin-right: 2px; }
+.docid .rev { font-weight: 400; font-size: 7pt; opacity: .75; margin-left: 8px; }
+.title { font-size: 20pt; line-height: 1.15; margin: 12px 0 2px; color: #111827; font-weight: 800; letter-spacing: -.01em; }
+.subtitle { margin: 2px 0; font-size: 10.5pt; color: #4b5563; font-weight: 500; }
+.namebox { display: grid; grid-template-columns: 2.2fr 1fr 1fr; gap: 14px; margin-top: 12px; }
+.namebox div { display: flex; align-items: flex-end; gap: 6px; }
+.namebox span { font-size: 8pt; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: #6b7280; }
+.namebox i { flex: 1; border-bottom: 1px solid #9ca3af; height: 18px; }
+.teacher-flag { display: inline-block; margin-top: 10px; background: #fff4e5; color: #9a3412; border: 1px solid #fdba74; font-weight: 700; font-size: 8.5pt; padding: 3px 10px; border-radius: 4px; text-transform: uppercase; letter-spacing: .06em; }
+
+/* ---------- Headings ---------- */
+main h2 {
+  font-size: 12.5pt; margin: 20px 0 8px; padding: 5px 10px; color: #fff; background: var(--accent);
+  border-radius: 4px; break-after: avoid; page-break-after: avoid;
+}
+main h2.chal { background: #7c3aed; }
+main h2.conn, main h3.conn { background: #b45309; color: #fff; }
+main h3.conn { padding: 3px 8px; border-radius: 3px; }
+main h2.ff { background: #111827; break-before: page; page-break-before: always; }
+main h3 { font-size: 11pt; margin: 14px 0 6px; color: var(--accent); break-after: avoid; }
+main h4 { font-size: 10.5pt; margin: 10px 0 4px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+ul { padding-left: 20px; }
+ol { padding-left: 30px; }
+strong { color: #111827; }
+
+/* Learning intentions list right after the masthead */
+main > p:first-child + ul, main > p:first-of-type + ul { background: var(--accent-soft); border-radius: 6px; padding: 8px 12px 8px 28px; }
+
+/* ---------- Tables ---------- */
+table { border-collapse: collapse; width: 100%; margin: 8px 0; font-size: 9.8pt; break-inside: auto; }
+tr { break-inside: avoid; }
+thead { display: table-header-group; }
+th { background: var(--accent-soft); color: var(--accent); text-align: left; font-weight: 700; }
+th, td { border: 1px solid #cbd2dc; padding: 5px 8px; vertical-align: top; }
+td { height: var(--line); }
+td:empty::after { content: "\00a0"; display: inline-block; height: 16px; }
+
+/* ---------- Answer space ---------- */
+.blank { display: inline-block; border-bottom: 1px solid #6b7280; height: 1.1em; vertical-align: baseline; margin: 0 2px; max-width: 100%; }
+:root { --line: 9mm; }              /* Year 4: wide-ruled for younger handwriting */
+body.year-08 { --line: 8mm; }        /* Year 8 */
+body.year-03 { --line: 9.5mm; font-size: 11.5pt; line-height: 1.5; }   /* Year 3 support track: larger print */
+body.year-03 blockquote.passage { font-size: 12.5pt; line-height: 1.7; }
+body.year-03 .title { font-size: 22pt; }
+body.year-03 blockquote.passage strong { font-family: inherit; font-size: 1em; color: #111827; }
+body.year-02 { --line: 11mm; font-size: 12.5pt; line-height: 1.6; }   /* Year 2: largest print, widest ruling */
+body.year-02 .title { font-size: 23pt; }
+body.year-02 main h2 { font-size: 14pt; margin-top: 24px; }
+body.year-02 main h3 { font-size: 13pt; margin-top: 18px; }
+body.year-02 p { margin: 9px 0; }
+body.year-02 li { margin: 6px 0; }
+body.year-02 table { font-size: 12pt; }
+body.year-02 th, body.year-02 td { padding: 7px 10px; }
+body.year-02 .blank { height: 1.3em; min-width: 4.5em; }
+body.year-02 blockquote { padding: 10px 16px; }
+body.year-02 figure { margin: 14px auto; }
+body.year-02 figure img, body.year-02 p > img { max-height: 300px; }
+.wline { border-bottom: 1px solid #9ca3af; height: var(--line); }
+.lines { margin: 2px 0 10px; break-inside: avoid; }
+.lines.long { break-inside: auto; }
+/* Handwriting lines: 15 mm with a dashed midline (x-height guide) */
+.wline.hw { height: 15mm; border-bottom: 1.2px solid #6b7280;
+  background: repeating-linear-gradient(to right, #b8bec8 0 5px, transparent 5px 10px) 0 55% / 100% 1px no-repeat; }
+.working { border: 1.5px dashed #cbd2dc; border-radius: 6px; min-height: 120px; break-inside: avoid; margin: 8px 0; padding: 4px 8px; }
+.working span { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .08em; color: #9ca3af; font-weight: 700; }
+ul.task-list { list-style: none; padding-left: 4px; }
+input[type=checkbox] { width: 11px; height: 11px; margin-right: 6px; }
+
+/* ---------- Blockquotes ---------- */
+blockquote { break-inside: avoid; margin: 10px 0; padding: 8px 14px; border-left: 4px solid var(--accent); background: #f8fafc; border-radius: 0 6px 6px 0; }
+blockquote.passage { break-inside: auto;
+  font-family: Charter, "Bitstream Charter", Georgia, "Times New Roman", serif; font-size: 11pt; line-height: 1.6;
+  background: #fffdf7; border: 1px solid #e7e1cf; border-left: 5px solid var(--accent); padding: 12px 18px;
+}
+blockquote.passage h3 { font-family: Inter, Arial, sans-serif; font-size: 13pt; color: #111827; margin-top: 4px; }
+blockquote.passage h4 { font-family: Inter, Arial, sans-serif; font-size: 11.5pt; color: var(--accent); margin: 8px 0 2px; }
+blockquote.passage strong { font-family: Inter, Arial, sans-serif; font-size: .85em; color: var(--accent); }
+
+/* ---------- Figures ---------- */
+figure { margin: 10px auto; text-align: center; break-inside: avoid; }
+figure img, p > img { max-width: 100%; max-height: 260px; }
+figure img.large, p > img.large { width: 88%; max-height: 560px; }
+figcaption { font-size: 8.5pt; color: #6b7280; margin-top: 4px; font-style: italic; }
+
+/* ---------- Misc ---------- */
+code { font-family: "JetBrains Mono", Consolas, monospace; font-size: .9em; }
+.doc-ak main h2 { background: #374151; }
+li.tick { list-style: none; margin-left: -16px; }
+li.tick .box { display: inline-block; width: 11px; height: 11px; border: 1.5px solid #6b7280; border-radius: 2px; margin-right: 7px; vertical-align: -1px; }
+
+/* Extension sheet: the bank starts straight after the masthead */
+.doc-ex main h2.ff { break-before: auto; page-break-before: auto; margin-top: 4px; }
+</style></head>
+<body class="doc-ws year-02">
+  <header class="masthead">
+    <div class="brandbar">
+      <span class="brand">Tutoring Hub</span>
+      <span class="chip year">Year 2</span>
+      <span class="chip subject">Mathematics</span>
+      <span class="chip week">Term 1 · Week 1</span>
+      <span class="chip doctype">Worksheet</span>
+      <span class="docid"><span class="idlabel">ID</span> Y02-MA-W01-WS<span class="rev">rev e24be7</span></span>
+    </div>
+    <h1 class="title">Quinn’s Tens — counting, reading and writing numbers to 100</h1>
+    
+    <div class="namebox"><div><span>Name</span><i></i></div><div><span>Date</span><i></i></div><div class="score"><span>Score / effort</span><i></i></div></div>
+  </header><main>
+<p><strong>Learning intentions — by the end of this worksheet I can:</strong></p>
+<ul>
+<li>count <strong>forwards and backwards</strong> from any number up to 100</li>
+<li>read and write numbers to 100 in <strong>numerals</strong> and in <strong>words</strong></li>
+<li>show a number with <strong>tens and ones</strong> (MAB blocks, ten frames, bundles)</li>
+<li>say what each digit is <strong>worth</strong> (in 46, the 4 is worth 40)</li>
+<li>find numbers on a <strong>hundred chart</strong> and a <strong>number line</strong></li>
+<li><em>(Challenge)</em> count past 100 and show a number with a <strong>hundred</strong></li>
+</ul>
+<blockquote>
+<p><strong>Meet Quinn.</strong> Quinn the quokka lives on <strong>Wadjemup (Rottnest Island)</strong>, off the coast near Fremantle. Quinn loves counting: shells, seeds, bikes and ferry seats. Today you will help Quinn count faster by making <strong>groups of ten</strong>.<br />
+<em>(Quinn and the numbers on this sheet are made up. Quokkas really do live on Rottnest Island.)</em></p>
+</blockquote>
+
+<h2>Part A · Warm-up ⏱ ~7 min</h2>
+<p><em>Do what you can. Your tutor wants to see what feels easy and what feels tricky. It’s OK to leave a gap.</em></p>
+<p><strong>1. Count on.</strong> Fill in the missing numbers.</p>
+<p>a) 27, 28, 29, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>b) 56, 57, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, 60, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>c) 95, 96, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, 100</p>
+<p><strong>2. Count back.</strong></p>
+<p>a) 15, 14, 13, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>b) 42, 41, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, 38, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>3. Quick look.</strong> How many dots? Try <strong>not</strong> to count every dot!</p>
+<p><img src="diagrams/warmup-frames.svg" alt="Ten frames. A is one ten frame with 7 dots. B is a full ten frame above a second ten frame with 4 dots." /></p>
+<p>A = <span class="blank" style="width:3.3000000000000003em"></span> B = <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>4. Before and after.</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>Just before</th>
+<th>Number</th>
+<th>Just after</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>19</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+<tr class="even">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>40</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+<tr class="odd">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>99</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>5. Write the number.</strong></p>
+<table>
+<tbody>
+<tr class="odd">
+<td>a) sixteen <span class="blank" style="width:3.3000000000000003em"></span></td>
+<td>b) sixty <span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+<tr class="even">
+<td>c) thirty-two <span class="blank" style="width:3.3000000000000003em"></span></td>
+<td>d) eighty-five <span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+</tbody>
+</table>
+<p><strong>6. Circle</strong> the bigger number in each pair.</p>
+<table>
+<tbody>
+<tr class="odd">
+<td>14 or 41</td>
+<td>29 or 31</td>
+<td>70 or 17</td>
+</tr>
+</tbody>
+</table>
+
+<h2>Part B · Learn ⏱ ~10 min</h2>
+<p><em>Read this with your tutor. Have MAB blocks or icy-pole sticks on the table if you can.</em></p>
+<h3>Step 1 · Why groups of ten?</h3>
+<p>Quinn found a big pile of shells. Counting them one by one is slow, and it is easy to lose count. So Quinn puts the shells into <strong>bags of ten</strong>. Then Quinn counts the bags <strong>by tens</strong> (10, 20, 30 …) and <strong>counts on</strong> the loose shells.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Word box</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>ones</strong></td>
+<td>single things</td>
+</tr>
+<tr class="even">
+<td><strong>tens</strong></td>
+<td>groups of ten ones</td>
+</tr>
+<tr class="odd">
+<td><strong>digit</strong></td>
+<td>one of the ten symbols 0 1 2 3 4 5 6 7 8 9</td>
+</tr>
+<tr class="even">
+<td><strong>numeral</strong></td>
+<td>a number written with digits, like 46</td>
+</tr>
+</tbody>
+</table>
+<h3>Step 2 · I do: show 46 with MAB</h3>
+<p><img src="diagrams/mab-46.svg" alt="MAB key: a long is a stick of 10 small cubes, so it is worth 10 ones. A mini is one small cube, worth 1. Then 4 longs and 6 minis, labelled 4 tens (10, 20, 30, 40) and 6 ones (41, 42 … 46)." /></p>
+<p><em>Your tutor says:</em> “I count the longs by tens: <strong>10, 20, 30, 40</strong>. Then I count on the minis: <strong>41, 42, 43, 44, 45, 46</strong>. So 4 tens and 6 ones make <strong>46</strong>.”</p>
+<table>
+<thead>
+<tr class="header">
+<th>Tens</th>
+<th>Ones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>4</strong></td>
+<td><strong>6</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>4</strong> is worth <strong>40</strong>. The <strong>6</strong> is worth <strong>6</strong>. So <strong>46 = 40 + 6</strong>.</p>
+<h3>Step 3 · We do: count together</h3>
+<p><img src="diagrams/mab-we-do.svg" alt="Five longs and two minis." /></p>
+<p>Count the longs by tens. Then count on the minis.</p>
+<p><span class="blank" style="width:3.3000000000000003em"></span> tens and <span class="blank" style="width:3.3000000000000003em"></span> ones = <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>The tens digit is worth <span class="blank" style="width:3.3000000000000003em"></span>. The ones digit is worth <span class="blank" style="width:3.3000000000000003em"></span>.</p>
+<h3>Step 4 · You do</h3>
+<p><strong>Draw 38</strong> with longs and minis. <em>Tip: draw a long as a tall thin rectangle and a mini as a small square.</em></p>
+<div class="working" style="min-height:calc(5 * var(--line))"><span>Draw here</span></div>
+
+<p>38 = <span class="blank" style="width:3.3000000000000003em"></span> tens and <span class="blank" style="width:3.3000000000000003em"></span> ones = 30 + <span class="blank" style="width:3.3000000000000003em"></span></p>
+<h3>Step 5 · “teen” or “ty”?</h3>
+<p>Some number words sound nearly the same. Listen to the <strong>end</strong> of the word.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Say it</th>
+<th>It means</th>
+<th>Numeral</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>thir<strong>teen</strong></td>
+<td>1 ten and 3 ones</td>
+<td>13</td>
+</tr>
+<tr class="even">
+<td>thir<strong>ty</strong></td>
+<td>3 tens and 0 ones</td>
+<td>30</td>
+</tr>
+</tbody>
+</table>
+<p><strong>-teen</strong> means <em>one ten and some ones</em>. <strong>-ty</strong> means <em>that many tens</em>.</p>
+
+<h2>Part C · Practice ⏱ ~25 min</h2>
+<h3>C1 ⭐ Count the tens and ones</h3>
+<p><strong>7.</strong> Count each picture. Write the tens, the ones and the number.</p>
+<p><img class="large" src="diagrams/mab-count-large.svg" alt="Four MAB pictures. A: 2 longs and 3 minis. B: 5 longs and 1 mini. C: 7 longs and no minis. D: 1 long and 8 minis spread out." /></p>
+<table>
+<thead>
+<tr class="header">
+<th>Picture</th>
+<th>Tens</th>
+<th>Ones</th>
+<th>Number</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>B</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>C</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>8.</strong> Ten frames and bundles. How many?</p>
+<p><img src="diagrams/frames-sticks.svg" alt="E: three full ten frames and a fourth ten frame with 4 dots. F: four bundles of 10 icy-pole sticks held with a band, and 7 loose sticks." /></p>
+<p>E: <span class="blank" style="width:3.3000000000000003em"></span> tens and <span class="blank" style="width:3.3000000000000003em"></span> ones = <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>F: <span class="blank" style="width:3.3000000000000003em"></span> tens and <span class="blank" style="width:3.3000000000000003em"></span> ones = <span class="blank" style="width:3.3000000000000003em"></span></p>
+<h3>C2 ⭐⭐ Show it, write it</h3>
+<p><strong>9.</strong> Fill in the empty boxes. The first row is done for you.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Number</th>
+<th>Tens</th>
+<th>Ones</th>
+<th>Expanded</th>
+<th>In words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>46</td>
+<td>4</td>
+<td>6</td>
+<td>40 + 6</td>
+<td>forty-six</td>
+</tr>
+<tr class="even">
+<td>57</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td>8</td>
+<td>3</td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td></td>
+<td></td>
+<td></td>
+<td>20 + 9</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>seventy-four</td>
+</tr>
+<tr class="even">
+<td>60</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><strong>10. Draw it.</strong> Draw longs and minis.</p>
+<p>a) <strong>25</strong></p>
+<div class="working" style="min-height:calc(4 * var(--line))"><span>Draw here</span></div>
+
+<p>b) <strong>61</strong></p>
+<div class="working" style="min-height:calc(4 * var(--line))"><span>Draw here</span></div>
+
+<p><strong>11. What is it worth?</strong> <strong>Circle</strong> what the <strong>first</strong> digit is worth.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Number</th>
+<th>Circle one</th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>73</td>
+<td>7</td>
+<td>70</td>
+<td>73</td>
+</tr>
+<tr class="even">
+<td>48</td>
+<td>4</td>
+<td>40</td>
+<td>48</td>
+</tr>
+<tr class="odd">
+<td>90</td>
+<td>9</td>
+<td>90</td>
+<td>0</td>
+</tr>
+<tr class="even">
+<td>16</td>
+<td>1</td>
+<td>10</td>
+<td>6</td>
+</tr>
+</tbody>
+</table>
+<p><strong>12. Teen or ty?</strong> Draw a line from each number to its words.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Number</th>
+<th></th>
+<th>Words</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>15</td>
+<td></td>
+<td>fifty</td>
+</tr>
+<tr class="even">
+<td>50</td>
+<td></td>
+<td>ninety</td>
+</tr>
+<tr class="odd">
+<td>19</td>
+<td></td>
+<td>fifteen</td>
+</tr>
+<tr class="even">
+<td>90</td>
+<td></td>
+<td>nineteen</td>
+</tr>
+</tbody>
+</table>
+<h3>C3 ⭐⭐ Hundred chart and number line</h3>
+<p><strong>13. Hundred chart pieces.</strong> These pieces are cut from a hundred chart. On a hundred chart, one step <strong>right</strong> is <strong>1 more</strong>. One step <strong>down</strong> is <strong>10 more</strong>. Write the missing numbers in the empty boxes.</p>
+<p><img class="large" src="diagrams/chart-pieces-large.svg" alt="Four pieces of a hundred chart with some boxes empty. A is a plus shape with 45 in the middle. B is an L shape that starts with 67 at the top. C is a 2 by 2 square that starts with 18. D is a staircase shape that starts with 52 (D is tricky)." /></p>
+<p><strong>14. Number line.</strong></p>
+<p><img src="diagrams/number-line.svg" alt="A number line from 0 to 100, marked in tens with small marks at the fives. Arrow A, arrow B and arrow C point to three numbers." /></p>
+<p>a) What number does each arrow show? A <span class="blank" style="width:3.3000000000000003em"></span> B <span class="blank" style="width:3.3000000000000003em"></span> C <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>b) On the number line, draw a dot at <strong>50</strong> and a dot at <strong>15</strong>. Write the number under each dot.</p>
+<p><strong>15. 10 more and 10 less.</strong></p>
+<table>
+<thead>
+<tr class="header">
+<th>10 less</th>
+<th>Number</th>
+<th>10 more</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>34</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+<tr class="even">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>61</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+<tr class="odd">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>18</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+<tr class="even">
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+<td><strong>90</strong></td>
+<td><span class="blank" style="width:3.3000000000000003em"></span></td>
+</tr>
+</tbody>
+</table>
+<p>What do you notice about the digits when you add 10?</p>
+<div class="lines write"><div class="wline hw"></div><div class="wline hw"></div></div>
+
+<p><strong>16. Put in order</strong> from <strong>smallest</strong> to <strong>biggest</strong>: 47 74 40 7 70</p>
+<p><span class="blank" style="width:3.3000000000000003em"></span> , <span class="blank" style="width:3.3000000000000003em"></span> , <span class="blank" style="width:3.3000000000000003em"></span> , <span class="blank" style="width:3.3000000000000003em"></span> , <span class="blank" style="width:3.3000000000000003em"></span></p>
+<h3>C4 ⭐⭐⭐ Think hard</h3>
+<p><strong>17. Digit cards.</strong> Quinn has three digit cards: <strong>5</strong> <strong>2</strong> <strong>8</strong>. Use <strong>two</strong> cards to make a 2-digit number.</p>
+<p>a) The <strong>biggest</strong> number: <span class="blank" style="width:3.3000000000000003em"></span> b) The <strong>smallest</strong> number: <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>c) A number <strong>between 50 and 60</strong>: <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>d) How many <strong>different</strong> 2-digit numbers can you make? Write them all.</p>
+<div class="working" style="min-height:calc(3 * var(--line))"><span>Working</span></div>
+
+<p><strong>18. Mystery numbers.</strong> Who am I?</p>
+<p>a) I have <strong>6 tens</strong>. My ones digit is <strong>1 more</strong> than my tens digit. <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>b) I am <strong>between 30 and 40</strong>. My two digits add up to <strong>5</strong>. <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>c) My two digits are the <strong>same</strong>. I am more than 50 and less than 60. <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>19. Quinn’s seeds.</strong> Quinn has <strong>2 bags of ten</strong> seeds and <strong>13 loose</strong> seeds. Quinn says, “I have 213 seeds!” Is Quinn right? How many seeds are there really? <strong>Draw</strong> to show how you know.</p>
+<div class="working" style="min-height:calc(4 * var(--line))"><span>Draw here</span></div>
+
+<p>Quinn really has <span class="blank" style="width:3.3000000000000003em"></span> seeds.</p>
+<h3 class="conn">🔗 Connections — tens and ones in money and length ⏱ ~8 min</h3>
+<p><strong>20. Money.</strong> Ten <strong><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>c</mi><mi>o</mi><mi>i</mi><mi>n</mi><mi>s</mi><mo>*</mo><mo>*</mo><mi>a</mi><mi>r</mi><mi>e</mi><mi>w</mi><mi>o</mi><mi>r</mi><mi>t</mi><mi>h</mi><mi>t</mi><mi>h</mi><mi>e</mi><mi>s</mi><mi>a</mi><mi>m</mi><mi>e</mi><mi>a</mi><mi>s</mi><mi>o</mi><mi>n</mi><mi>e</mi><mo>*</mo><mo>*</mo></mrow><annotation encoding="application/x-tex">1 coins** are worth the same as one **</annotation></semantics></math>10 note</strong>. How much is in each wallet?</p>
+<p><img src="diagrams/money-tens.svg" alt="Three wallets. A: three $10 notes and four $1 coins. B: one $10 note and nine $1 coins. C: five $10 notes and no coins." /></p>
+<p>A: $<span class="blank" style="width:3.3000000000000003em"></span> B: $<span class="blank" style="width:3.3000000000000003em"></span> C: $<span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>d) Which wallet has the <strong>most</strong> money? <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p>e) <strong>Draw</strong> $10 notes and <math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>c</mi><mi>o</mi><mi>i</mi><mi>n</mi><mi>s</mi><mi>t</mi><mi>o</mi><mi>m</mi><mi>a</mi><mi>k</mi><mi>e</mi><mo>*</mo><mo>*</mo></mrow><annotation encoding="application/x-tex">1 coins to make **</annotation></semantics></math>53**.</p>
+<div class="working" style="min-height:calc(3 * var(--line))"><span>Draw here</span></div>
+
+<p><strong>21. Cube snakes.</strong> Quinn made two snakes from trains of 10 cubes, plus some loose cubes.</p>
+<p><img src="diagrams/cube-trains.svg" alt="Two cube snakes. Snake A is three trains of ten and 6 loose cubes. Snake B is two trains of ten and 9 loose cubes." /></p>
+<p>a) Snake A is <span class="blank" style="width:3.3000000000000003em"></span> cubes long. b) Snake B is <span class="blank" style="width:3.3000000000000003em"></span> cubes long.</p>
+<p>c) Which snake is <strong>longer</strong>? <span class="blank" style="width:3.3000000000000003em"></span> ⭐⭐⭐ How many cubes longer? <span class="blank" style="width:3.3000000000000003em"></span></p>
+<div class="working" style="min-height:calc(2 * var(--line))"><span>Working</span></div>
+
+
+<h2>Part D · Problem solving ⏱ ~8 min</h2>
+<p><em>Draw a picture to help. Longs and minis, ten frames or bags of ten all work.</em></p>
+<p><strong>22. The ferry.</strong> People on the Rottnest ferry sit in rows of <strong>10</strong> seats. <strong>5 rows</strong> are full and <strong>4 more</strong> people sit in the next row. How many people are on the ferry?</p>
+<div class="working" style="min-height:calc(3 * var(--line))"><span>Draw here</span></div>
+
+<p>There are <span class="blank" style="width:3.3000000000000003em"></span> people on the ferry.</p>
+<p><strong>23. Bike racks.</strong> The bike-hire shop has <strong>7 racks</strong> with <strong>10 bikes</strong> in each, all full. Then <strong>10 people</strong> each hire one bike and ride away. How many bikes are left?</p>
+<div class="working" style="min-height:calc(3 * var(--line))"><span>Draw here</span></div>
+
+<p>There are <span class="blank" style="width:3.3000000000000003em"></span> bikes left.</p>
+<p><strong>24. Explain.</strong> Ava says, “61 and 16 are the same number, because they use the same digits.” Is Ava right? Explain. You can draw longs and minis too.</p>
+<div class="lines write"><div class="wline hw"></div><div class="wline hw"></div><div class="wline hw"></div></div>
+
+
+<h2 class="chal">Part E · Challenge ⏱ ~10 min — past 100!</h2>
+<p><strong>10 tens make 1 hundred.</strong> In MAB, 10 longs make <strong>1 flat</strong>, and a flat is worth <strong>100</strong>.</p>
+<p><img src="diagrams/hundred-flat.svg" alt="Left: 10 longs side by side equal 1 flat, which is worth 100. Right, labelled E3: 1 flat, 2 longs and 5 minis." /></p>
+<p><strong>E1.</strong> Count on: 97, 98, 99, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>E2.</strong> Count by tens: 70, 80, 90, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span>, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>E3.</strong> Look at the picture on the right. <span class="blank" style="width:3.3000000000000003em"></span> hundred, <span class="blank" style="width:3.3000000000000003em"></span> tens and <span class="blank" style="width:3.3000000000000003em"></span> ones = <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>E4.</strong> Write in numerals.</p>
+<p>a) one hundred and four <span class="blank" style="width:3.3000000000000003em"></span> b) one hundred and forty <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>E5.</strong> What comes next?</p>
+<p>a) 109, <span class="blank" style="width:3.3000000000000003em"></span> b) 119, <span class="blank" style="width:3.3000000000000003em"></span> c) 199, <span class="blank" style="width:3.3000000000000003em"></span></p>
+<p><strong>E6.</strong> ⭐⭐⭐ Quinn counted <strong>100</strong> shells. Then Quinn found <strong>3 more bags of ten</strong> and <strong>6 loose</strong> shells. How many shells now?</p>
+<div class="working" style="min-height:calc(2 * var(--line))"><span>Working</span></div>
+
+<p>Quinn has <span class="blank" style="width:3.3000000000000003em"></span> shells.</p>
+
+<h3>Self-check</h3>
+<p><em>Colour in or tick a face for each one.</em></p>
+<table>
+<thead>
+<tr class="header">
+<th>I can…</th>
+<th>😀</th>
+<th>🙂</th>
+<th>😕</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>count forwards and backwards to 100</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>read and write numbers in numerals and words</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>show a number with tens and ones</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>say what each digit is worth</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>use a hundred chart and a number line</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>count past 100 <em>(Challenge)</em></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</main></body></html>

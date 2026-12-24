@@ -13,8 +13,8 @@ principles as the Year 3 tracks, adjusted for younger learners:
   `<!-- write:N -->` gives 15 mm handwriting lines for sentences).
 - Greyscale diagrams with big labels (15–18 px). Australian coins and notes; WA contexts.
 
-**Start point:** tutoring start week **to be confirmed** (the other tracks are in Term 4).
-Earlier weeks are **not** assumed mastered — **warm-ups double as quick diagnostics**, and earlier
+**Start point:** tutoring on this program starts at **Week 1** and runs in order, independent of the
+other tracks (which are in Term 4). Earlier weeks are **not** assumed mastered — **warm-ups double as quick diagnostics**, and earlier
 weeks can be used to fill gaps (record gaps in the student's notes file).
 
 **Length per week:** core ≈ 50–60 min with ⏱ times, a short **Challenge**, then a **⚡ Keep going** bank
@@ -23,7 +23,7 @@ weeks can be used to fill gaps (record gaps in the student's notes file).
 ## Term 1 — Number sense to 1 000
 | Wk | Focus | Retrieval | Challenge | Status |
 |---|---|---|---|---|
-| 01 | Numbers to 100: count, read, write; tens and ones with MAB and ten frames | — (diagnostic) | Numbers past 100 | ⬜ planned |
+| 01 | **Numbers to 100: count, read, write; tens and ones with MAB and ten frames** ("Quinn's Tens") | — (diagnostic) | Numbers past 100 | ✅ written |
 | 02 | Numbers to 1 000: hundreds, tens and ones; MAB; expanded form (300 + 40 + 7) | 1 | Zero as a place holder (307 vs 370) | ⬜ planned |
 | 03 | Comparing and ordering to 1 000; number lines; more than / less than; 10 and 100 more or less | 1–2 | Renaming: 34 = 2 tens and 14 ones | ⬜ planned |
 | 04 | Skip counting by 2s, 3s, 5s and 10s from any number; odd and even | 1–3 | Counting back by 3s; patterns on a hundred chart | ⬜ planned |
@@ -62,7 +62,7 @@ weeks can be used to fill gaps (record gaps in the student's notes file).
 | 29 | 3D objects: faces, edges, corners; roll, slide, stack; everyday objects | 28 | Matching objects to their face prints | ⬜ planned |
 | 30 | **Review & check-in** | 21–29 | Mixed problems | ⬜ planned |
 
-## Term 4 — Position, chance and data; consolidating (tutoring start: to be confirmed)
+## Term 4 — Position, chance and data; consolidating
 | Wk | Focus | Retrieval | Challenge | Status |
 |---|---|---|---|---|
 | 31 | Position and simple maps: near, next to, between, left/right; following a route | 28 | Simple grid maps (Year 3) | ⬜ planned |
@@ -82,6 +82,11 @@ not assumed mastered, keep each connection task small and supported with a pictu
 
 | Wk | Connection task idea |
 |---|---|
+| 01 | Tens and ones → $10 notes and $1 coins (money as place value); cube-train "snakes" as length in tens and ones ✅ |
+| 02 | Hundreds → $100 notes, $10 notes, $1 coins; counting large collections (Quinn's shells) |
+| 03 | Comparing → which wallet / snake is longer; ordering heights in a table |
+| 04 | Skip counting → counting $2 coins, 5c and 10c coins; pairs of shoes (even) |
+| 05–09 | Addition and subtraction inside money, length (cube trains) and number-line jumps; patterns in a hundred chart |
 | 31 | Maps → counting steps on a route (counting, adding jumps); naming the shapes of buildings on a map |
 | 32 | Flips and turns → half and quarter turns on a clock face; shapes that can be folded in half (halves) |
 | 33 | Chance → likely/unlikely in the calendar and weather (summer in Perth); spinners split into halves and quarters |

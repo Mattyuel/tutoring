@@ -24,8 +24,8 @@ work pitched *at or above* year level, never below.
   typical-to-strong Year 2 level with challenge, for young learners: concrete visual models (ten frames,
   MAB, number lines, arrays, coins, clocks), I do / we do / you do examples, short one-idea questions,
   lots of drawing and circling. Largest print (12.5 pt, 11 mm lines; `<!-- write:N -->` = 15 mm
-  handwriting lines). Follows the style guide's *Year 2 Maths* section. Start week to be confirmed;
-  earlier weeks are **not** assumed mastered (warm-ups are diagnostic).
+  handwriting lines). Follows the style guide's *Year 2 Maths* section. Tutoring starts at **Week 1** (runs in
+  order, independent of the other tracks); earlier weeks are **not** assumed mastered (warm-ups are diagnostic).
 
 ## Route the request → read these docs first
 
