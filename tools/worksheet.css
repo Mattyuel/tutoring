@@ -62,9 +62,24 @@ body.year-03 { --line: 9.5mm; font-size: 11.5pt; line-height: 1.5; }   /* Year 3
 body.year-03 blockquote.passage { font-size: 12.5pt; line-height: 1.7; }
 body.year-03 .title { font-size: 22pt; }
 body.year-03 blockquote.passage strong { font-family: inherit; font-size: 1em; color: #111827; }
+body.year-02 { --line: 11mm; font-size: 12.5pt; line-height: 1.6; }   /* Year 2: largest print, widest ruling */
+body.year-02 .title { font-size: 23pt; }
+body.year-02 main h2 { font-size: 14pt; margin-top: 24px; }
+body.year-02 main h3 { font-size: 13pt; margin-top: 18px; }
+body.year-02 p { margin: 9px 0; }
+body.year-02 li { margin: 6px 0; }
+body.year-02 table { font-size: 12pt; }
+body.year-02 th, body.year-02 td { padding: 7px 10px; }
+body.year-02 .blank { height: 1.3em; min-width: 4.5em; }
+body.year-02 blockquote { padding: 10px 16px; }
+body.year-02 figure { margin: 14px auto; }
+body.year-02 figure img, body.year-02 p > img { max-height: 300px; }
 .wline { border-bottom: 1px solid #9ca3af; height: var(--line); }
 .lines { margin: 2px 0 10px; break-inside: avoid; }
 .lines.long { break-inside: auto; }
+/* Handwriting lines: 15 mm with a dashed midline (x-height guide) */
+.wline.hw { height: 15mm; border-bottom: 1.2px solid #6b7280;
+  background: repeating-linear-gradient(to right, #b8bec8 0 5px, transparent 5px 10px) 0 55% / 100% 1px no-repeat; }
 .working { border: 1.5px dashed #cbd2dc; border-radius: 6px; min-height: 120px; break-inside: avoid; margin: 8px 0; padding: 4px 8px; }
 .working span { font-size: 7.5pt; text-transform: uppercase; letter-spacing: .08em; color: #9ca3af; font-weight: 700; }
 ul.task-list { list-style: none; padding-left: 4px; }

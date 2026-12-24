@@ -4,7 +4,7 @@ Worksheets, programs and reference material for tutoring in Western Australia.
 
 - **Start here:** [`CLAUDE.md`](CLAUDE.md) — how the repo is organised and where each kind of request goes.
 - **Curriculum:** [`curriculum/`](curriculum/) — WA Curriculum summaries by year level.
-- **Programs:** [`programs/`](programs/) — week-by-week sequences (Year 4 & Year 8, Maths & English).
+- **Programs:** [`programs/`](programs/) — week-by-week sequences (Years 2, 3, 4 & 8).
 - **Worksheets:** [`worksheets/`](worksheets/) — `year-XX/<subject>/week-NN/` → `worksheet.md`, `homework.md`, `answers.md`.
 - **Templates:** [`templates/`](templates/) — style guide and blank templates.
 

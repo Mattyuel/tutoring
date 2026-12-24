@@ -20,6 +20,12 @@ work pitched *at or above* year level, never below.
 - **Year 3 Maths** (`programs/year-03-maths.md`, `worksheets/year-03/maths/`): WA Year 3 Maths at a
   typical-to-strong Year 3 level with challenge, same principles and larger print as the Year 3 English
   track. Tutoring starts at Week 34; earlier weeks are **not** assumed mastered (warm-ups are diagnostic).
+- **Year 2 Maths** (`programs/year-02-maths.md`, `worksheets/year-02/maths/`): WA Year 2 Maths at a
+  typical-to-strong Year 2 level with challenge, for young learners: concrete visual models (ten frames,
+  MAB, number lines, arrays, coins, clocks), I do / we do / you do examples, short one-idea questions,
+  lots of drawing and circling. Largest print (12.5 pt, 11 mm lines; `<!-- write:N -->` = 15 mm
+  handwriting lines). Follows the style guide's *Year 2 Maths* section. Start week to be confirmed;
+  earlier weeks are **not** assumed mastered (warm-ups are diagnostic).
 
 ## Route the request → read these docs first
 
@@ -35,7 +41,7 @@ work pitched *at or above* year level, never below.
 | Diagrams for a worksheet | `templates/style-guide.md` (Diagrams section), existing `worksheets/**/diagrams/*.svg` for style | `worksheets/year-XX/<subject>/week-NN/diagrams/` |
 | Printing / PDFs / branding / document IDs | `tools/README.md` | run `node tools/build.mjs`, output in `dist/` |
 
-`XX` is the two-digit year level (`03`, `04`, `08`). `<subject>` is `maths` or `english`.
+`XX` is the two-digit year level (`02`, `03`, `04`, `08`). `<subject>` is `maths` or `english`.
 
 ## Repository map
 
@@ -97,6 +103,6 @@ materials/    Shared reading passages, fact sheets, images, data sets
 - Markdown only (renders on GitHub, converts cleanly to PDF/Word with pandoc).
 - Week folders are zero-padded: `week-01`, `week-02` …
 - Answer space is **sized to the expected answer** (see style guide → *Answer space*):
-  `<!-- lines:N -->` = N ruled lines, `<!-- work:N -->` = maths working box, `<!-- draw:N -->` = drawing box (N lines tall),
+  `<!-- lines:N -->` = N ruled lines, `<!-- work:N -->` = maths working box, `<!-- draw:N -->` = drawing box (N lines tall), `<!-- write:N -->` = N wide handwriting lines (Year 2),
   short inline `________` blanks only for one-word/one-number answers.
 - After writing a new week, tick it off in the program file's status column.

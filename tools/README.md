@@ -32,6 +32,8 @@ So a printed sheet can always be matched to the exact source version (`git log -
 - Answer keys get a "Teacher copy" flag instead of name boxes.
 - `______` runs → answer blanks; lines of only underscores → full-width writing lines.
 - `> Working:` blockquotes → dashed working boxes.
+- `<!-- lines:N -->`, `<!-- work:N -->`, `<!-- draw:N -->` → ruled lines / working / drawing boxes; `<!-- write:N -->` → 15 mm handwriting lines (Year 2).
+- Year-specific print sizes: `body.year-02` (12.5 pt, 11 mm lines), `year-03` (11.5 pt, 9.5 mm), Year 4 (9 mm), `year-08` (8 mm).
 - Blockquotes starting with a `###` heading → reading-passage cards (serif type).
 - `## …Challenge`, `## …Connections` / `### …Connections`, `## …Fast-finisher` headings get distinct colours; the Fast-finisher bank starts on a new page.
 - Diagrams: any `![caption](diagrams/name.svg)` is embedded with its caption.

@@ -118,6 +118,7 @@ Size every answer space from the model answer in `answers.md` — never one gene
 - `<!-- lines:N -->` on its own line after the question → N ruled lines (invisible on GitHub).
 - `<!-- work:N -->` → a dashed working box N lines tall (maths calculations, factor trees).
 - `<!-- draw:N -->` → the same box labelled "Draw here" (drawing tasks).
+- `<!-- write:N -->` → N wide handwriting lines (15 mm, dashed midline) for Year 2 sentence answers.
 - Inline `________` only for one word / one number answers.
 
 | Answer type | Year 4 (≈7 words/line) | Year 8 (≈10 words/line) |
@@ -182,3 +183,41 @@ reasoning, and one question that asks *how the writer helps the reader understan
 
 **Answer key extras:** a *How to run it* note per part (read-aloud vs independent, prompts, what to do
 if stuck), misconceptions to listen for, and *What to record* in the student's notes file.
+
+## Year 2 Maths (young learners)
+Used for `worksheets/year-02/maths/`. Full WA Year 2 worksheets pitched at a typical-to-strong Year 2
+level with challenge. The Year 3 track's principles apply (explicit teaching, correct ideas, never
+sparse), adjusted for 7–8-year-olds.
+
+**Length:** core ≈ 50–60 min, plus a short **Challenge** and a **⚡ Keep going** bank (~25–30 min,
+⭐ → ⭐⭐⭐). Total ≈ 90 min. Page caps as usual; Year 2 pages hold less, so keep the core ≤ 16 pages.
+
+**Every week has this shape**
+| Part | ⏱ | What it does |
+|---|---|---|
+| A · Warm-up | 6–8 | Retrieval and **diagnosis** (earlier weeks not assumed mastered): 4–6 short items, "do what you can" |
+| B · Learn | 8–10 | One idea at a time: **I do** (worked example with a picture), **we do** (finish it together), **you do** (one to try) |
+| C · Practice | 20–25 | ⭐ → ⭐⭐ → ⭐⭐⭐, each item one idea; mix circle, shade, draw, match, tick, write a number |
+| 🔗 Connections | 5–8 | The new idea inside an earlier topic, with a picture |
+| D · Problem solving | 8–10 | 2–3 word problems with a "draw it" box; one "explain your thinking" with sentence-size space |
+| Challenge | 5–10 | Year 3 stretch from the program |
+| Self-check | 2 | 3–4 "I can…" statements with faces or ticks |
+
+**Writing and reading load:** instructions ≤ 12 words, bold the key word (**circle**, **draw**,
+**shade**). One question per line or table cell. Read-aloud is expected; vocabulary words appear in
+a small word box with a picture where possible.
+
+**Visual models every week:** ten frames, MAB (flats, longs, minis), number lines and hundred charts,
+part–part–whole boxes, arrays (dots), fraction strips and shapes, real **Australian coins and notes**
+(5c, 10c, 20c, 50c, $1, $2 coins; $5, $10, $20, $50, $100 notes — draw coins as labelled circles with
+the value printed clearly, sized by real relative size), analogue clocks with clear hands.
+Diagram labels **15–18 px**, strokes 2–3 px; leave white space around every diagram.
+
+**Answer space:** Year 2 lines are **11 mm** apart (≈ 4 words per line); use `<!-- write:N -->`
+(15 mm handwriting lines with a dashed midline) for sentence answers, `<!-- work:N -->` or
+`<!-- draw:N -->` (N × 11 mm) for drawing and working. Number answers go in roomy inline blanks
+(`______`, at least 6 underscores).
+
+**Answer key extras:** *How to run it* per part (what to say, which materials to have on the table —
+MAB, counters, coins, a clock), misconceptions to listen for (see `curriculum/year-02.md`), and
+*What to record* in the student's notes file (diagnostic results from the warm-up).

@@ -120,6 +120,8 @@ function toHtml(meta) {
   //   <!-- lines:N -->  -> N ruled writing lines
   //   <!-- work:N -->   -> blank working box N lines tall (maths)
   body = body.replace(/<!--\s*lines:(\d+)\s*-->/g, (_, n) => `<div class="lines${+n > 8 ? ' long' : ''}" style="--n:${n}">${'<div class="wline"></div>'.repeat(+n)}</div>`);
+  //   <!-- write:N -->  -> N wide handwriting lines (15 mm, dashed midline) for young writers
+  body = body.replace(/<!--\s*write:(\d+)\s*-->/g, (_, n) => `<div class="lines write">${'<div class="wline hw"></div>'.repeat(+n)}</div>`);
   body = body.replace(/<!--\s*draw:(\d+)\s*-->/g, (_, n) => `<div class="working" style="min-height:calc(${n} * var(--line))"><span>Draw here</span></div>`);
   body = body.replace(/<!--\s*work:(\d+)\s*-->/g, (_, n) => `<div class="working" style="min-height:calc(${n} * var(--line))"><span>Working</span></div>`);
   // Diagrams named *-large.svg print bigger (maps, diagrams students label)
