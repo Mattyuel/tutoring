@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 146" width="336" height="146" font-family="Inter, Arial, sans-serif">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a1a1a" stroke-width="2.2"/></pattern>
+<pattern id="xhatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><path d="M0 0V8M0 0H8" stroke="#1a1a1a" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="1.7" fill="#1a1a1a"/></pattern>
+</defs>
+<rect width="336" height="146" fill="#ffffff"/>
+<rect x="54" y="14" width="34" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<polygon points="76.1,31.0 76.0,29.9 75.6,28.8 75.0,27.8 74.2,27.0 73.2,26.4 72.1,26.0 71.0,25.9 69.9,26.0 68.8,26.4 67.8,27.0 67.0,27.8 66.4,28.8 66.0,29.9 65.9,31.0 66.0,32.1 66.4,33.2 67.0,34.2 67.8,35.0 68.8,35.6 69.9,36.0 71.0,36.1 72.1,36.0 73.2,35.6 74.2,35.0 75.0,34.2 75.6,33.2 76.0,32.1" fill="#262626" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<rect x="20" y="48" width="34" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<polygon points="47.5,65.0 47.3,62.7 46.5,60.4 45.2,58.4 43.6,56.8 41.6,55.5 39.3,54.7 37.0,54.5 34.7,54.7 32.4,55.5 30.4,56.8 28.8,58.4 27.5,60.4 26.7,62.7 26.5,65.0 26.7,67.3 27.5,69.6 28.8,71.6 30.4,73.2 32.4,74.5 34.7,75.3 37.0,75.5 39.3,75.3 41.6,74.5 43.6,73.2 45.2,71.6 46.5,69.6 47.3,67.3" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<polygon points="42.4,65.0 42.3,63.8 41.9,62.6 41.3,61.6 40.4,60.7 39.4,60.1 38.2,59.7 37.0,59.6 35.8,59.7 34.6,60.1 33.6,60.7 32.7,61.6 32.1,62.6 31.7,63.8 31.6,65.0 31.7,66.2 32.1,67.4 32.7,68.4 33.6,69.3 34.6,69.9 35.8,70.3 37.0,70.4 38.2,70.3 39.4,69.9 40.4,69.3 41.3,68.4 41.9,67.4 42.3,66.2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<rect x="54" y="48" width="34" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+
+<rect x="88" y="48" width="34" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<polygon points="101.6,76.9 108.4,76.9 108.4,68.4 116.9,68.4 116.9,61.6 108.4,61.6 108.4,53.1 101.6,53.1 101.6,61.6 93.1,61.6 93.1,68.4 101.6,68.4" fill="#262626" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<rect x="122" y="48" width="34" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="122" y="48" width="34" height="34" fill="#262626" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="54" y="82" width="34" height="34" fill="#fff" stroke="#1a1a1a" stroke-width="2"/>
+<polygon points="62.5,107.5 79.5,107.5 79.5,90.5 62.5,90.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<text x="88.0" y="136.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">net</text>
+<text x="178" y="71.0" font-size="22" fill="#1a1a1a">→</text>
+<polygon points="256.0,59.0 295.8,36.0 256.0,13.0 216.2,36.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<polygon points="262.0,32.5 260.5,31.9 258.8,31.4 256.9,31.2 255.1,31.2 253.2,31.4 251.5,31.9 250.0,32.5 248.8,33.4 248.0,34.4 247.6,35.5 247.6,36.5 248.0,37.6 248.8,38.6 250.0,39.5 251.5,40.1 253.2,40.6 255.1,40.8 256.9,40.8 258.8,40.6 260.5,40.1 262.0,39.5 263.2,38.6 264.0,37.6 264.4,36.5 264.4,35.5 264.0,34.4 263.2,33.4" fill="#262626" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<polygon points="216.2,82.0 256.0,105.0 256.0,59.0 216.2,36.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<polygon points="256.0,105.0 295.8,82.0 295.8,36.0 256.0,59.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<polygon points="271.9,88.9 279.9,84.3 279.9,72.8 289.9,67.0 289.9,57.9 279.9,63.6 279.9,52.1 271.9,56.7 271.9,68.2 262.0,74.0 262.0,83.2 271.9,77.4" fill="#262626" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round" />
+<text x="256.0" y="136.0" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">one view of the cube</text>
+</svg>

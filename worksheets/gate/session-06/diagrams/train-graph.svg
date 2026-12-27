@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 270" width="540" height="270" font-family="Inter, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<line x1="70.0" y1="225" x2="70.0" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="70.0" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">0</text>
+<line x1="123.75" y1="225" x2="123.75" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="123.75" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">1</text>
+<line x1="177.5" y1="225" x2="177.5" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="177.5" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">2</text>
+<line x1="231.25" y1="225" x2="231.25" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="231.25" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">3</text>
+<line x1="285.0" y1="225" x2="285.0" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="285.0" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">4</text>
+<line x1="338.75" y1="225" x2="338.75" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="338.75" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">5</text>
+<line x1="392.5" y1="225" x2="392.5" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="392.5" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">6</text>
+<line x1="446.25" y1="225" x2="446.25" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="446.25" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">7</text>
+<line x1="500.0" y1="225" x2="500.0" y2="35" stroke="#e6e6e6" stroke-width="1"/>
+<text x="500.0" y="242" text-anchor="middle" font-size="12" fill="#1a1a1a">8</text>
+<line x1="70" y1="225.0" x2="500" y2="225.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="229.0" text-anchor="end" font-size="12" fill="#1a1a1a">0</text>
+<line x1="70" y1="193.33333333333334" x2="500" y2="193.33333333333334" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="197.33333333333334" text-anchor="end" font-size="12" fill="#1a1a1a">50</text>
+<line x1="70" y1="161.66666666666669" x2="500" y2="161.66666666666669" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="165.66666666666669" text-anchor="end" font-size="12" fill="#1a1a1a">100</text>
+<line x1="70" y1="130.0" x2="500" y2="130.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="134.0" text-anchor="end" font-size="12" fill="#1a1a1a">150</text>
+<line x1="70" y1="98.33333333333334" x2="500" y2="98.33333333333334" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="102.33333333333334" text-anchor="end" font-size="12" fill="#1a1a1a">200</text>
+<line x1="70" y1="66.66666666666666" x2="500" y2="66.66666666666666" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="70.66666666666666" text-anchor="end" font-size="12" fill="#1a1a1a">250</text>
+<line x1="70" y1="35.0" x2="500" y2="35.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="62" y="39.0" text-anchor="end" font-size="12" fill="#1a1a1a">300</text>
+<line x1="70" y1="225" x2="500" y2="225" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="70" y1="225" x2="70" y2="35" stroke="#1a1a1a" stroke-width="1.8"/>
+<polyline points="70.0,225.0 177.5,161.7 231.2,161.7 338.8,66.7 500.0,66.7" fill="none" stroke="#262626" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="70.0" cy="225.0" r="3.5" fill="#262626"/>
+<circle cx="177.5" cy="161.7" r="3.5" fill="#262626"/>
+<circle cx="231.2" cy="161.7" r="3.5" fill="#262626"/>
+<circle cx="338.8" cy="66.7" r="3.5" fill="#262626"/>
+<circle cx="500.0" cy="66.7" r="3.5" fill="#262626"/>
+<text x="285.0" y="262" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">Time after leaving the mine (hours)</text>
+<text x="18" y="130.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a" transform="rotate(-90 18 130.0)">Distance from mine (km)</text>
+<text x="285.0" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">An ore train's trip to the port (made-up data)</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 598 110" width="598" height="110" font-family="Inter, Arial, sans-serif">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a1a1a" stroke-width="2.2"/></pattern>
+<pattern id="xhatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><path d="M0 0V8M0 0H8" stroke="#1a1a1a" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="1.7" fill="#1a1a1a"/></pattern>
+</defs>
+<rect width="598" height="110" fill="#ffffff"/>
+<polygon points="20.0,14.0 84.0,14.0 84.0,78.0 20.0,78.0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<line x1="52.0" y1="14.0" x2="52.0" y2="78.0" stroke="#1a1a1a" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M68.0,46.0 Q52.0,28.1 36.0,46.0" fill="none" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="36.0" y1="46.0" x2="37.5" y2="38.1" stroke="#1a1a1a" stroke-width="1.8"/>
+<line x1="36.0" y1="46.0" x2="43.6" y2="43.6" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="96" y="52.0" font-size="18" fill="#1a1a1a">→</text>
+<polygon points="118.0,14.0 150.0,14.0 150.0,78.0 118.0,78.0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<circle cx="130.8" cy="26.8" r="3.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="140.4" cy="58.8" r="3.5" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<line x1="198" y1="8" x2="198" y2="104" stroke="#bdbdbd" stroke-width="1.2"/>
+<polygon points="218.0,14.0 276.0,14.0 276.0,72.0 218.0,72.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<circle cx="229.6" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="238.3" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="247.0" y="92.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">A</text>
+<polygon points="294.0,14.0 352.0,14.0 352.0,72.0 294.0,72.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<circle cx="305.6" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="314.3" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="340.4" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="331.7" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="323.0" y="92.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">B</text>
+<polygon points="370.0,14.0 428.0,14.0 428.0,72.0 370.0,72.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<circle cx="381.6" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="390.3" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="416.4" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="407.7" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="399.0" y="92.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">C</text>
+<polygon points="446.0,14.0 504.0,14.0 504.0,72.0 446.0,72.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<circle cx="457.6" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="466.3" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="457.6" cy="60.4" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="466.3" cy="31.4" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="475.0" y="92.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">D</text>
+<polygon points="522.0,14.0 580.0,14.0 580.0,72.0 522.0,72.0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2" stroke-linejoin="round" />
+<circle cx="533.6" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="542.3" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="562.6" cy="25.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<circle cx="571.3" cy="54.6" r="3.2" fill="#fff" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="551.0" y="92.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">E</text>
+</svg>
