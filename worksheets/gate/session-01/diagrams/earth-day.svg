@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" width="700" height="150" font-family="Inter, Arial, sans-serif">
+<rect width="700" height="150" fill="#ffffff"/>
+<text x="350" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Earth's 4.5-billion-year history squeezed into one day</text>
+<rect x="40" y="66" width="620" height="24" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="40.0" y1="90" x2="40.0" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="40.0" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">00:00</text>
+<line x1="65.8" y1="90" x2="65.8" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="91.7" y1="90" x2="91.7" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="117.5" y1="90" x2="117.5" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="117.5" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">03:00</text>
+<line x1="143.3" y1="90" x2="143.3" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="169.2" y1="90" x2="169.2" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="195.0" y1="90" x2="195.0" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="195.0" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">06:00</text>
+<line x1="220.8" y1="90" x2="220.8" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="246.7" y1="90" x2="246.7" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="272.5" y1="90" x2="272.5" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="272.5" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">09:00</text>
+<line x1="298.3" y1="90" x2="298.3" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="324.2" y1="90" x2="324.2" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="350.0" y1="90" x2="350.0" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="350.0" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">12:00</text>
+<line x1="375.8" y1="90" x2="375.8" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="401.7" y1="90" x2="401.7" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="427.5" y1="90" x2="427.5" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="427.5" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">15:00</text>
+<line x1="453.3" y1="90" x2="453.3" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="479.2" y1="90" x2="479.2" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="505.0" y1="90" x2="505.0" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="505.0" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">18:00</text>
+<line x1="530.8" y1="90" x2="530.8" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="556.7" y1="90" x2="556.7" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="582.5" y1="90" x2="582.5" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="582.5" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">21:00</text>
+<line x1="608.3" y1="90" x2="608.3" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="634.2" y1="90" x2="634.2" y2="96" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="660.0" y1="90" x2="660.0" y2="102" stroke="#1a1a1a" stroke-width="2"/>
+<text x="660.0" y="118" text-anchor="middle" font-size="13" fill="#1a1a1a">24:00</text>
+<text x="40" y="58" text-anchor="start" font-size="13" font-weight="700" fill="#1a1a1a">Earth forms</text>
+<text x="660" y="58" text-anchor="end" font-size="13" font-weight="700" fill="#1a1a1a">Today (midnight)</text>
+<text x="350" y="142" text-anchor="middle" font-size="12" fill="#333">1 hour on this clock ≈ 187.5 million years · not to scale for events in the last second</text>
+</svg>
