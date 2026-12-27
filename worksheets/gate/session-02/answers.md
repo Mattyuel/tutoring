@@ -107,6 +107,7 @@ So here is my offer. Give us an opening date before the end of term. In return, 
 Unlock the gate. We will do the rest.
 
 **Band notes (/22)**
+
 | Criterion | Top band looks like (as in the model) | Middle band | Lower band |
 |---|---|---|---|
 | Ideas & originality /5 | a specific, realistic request (a *date*) plus an unexpected offer (a riders' committee); uses details from the picture as evidence (weeds, magpie, padlock) | a clear argument to open the park, with sensible but predictable reasons | "it's not fair" repeated; little use of the picture |

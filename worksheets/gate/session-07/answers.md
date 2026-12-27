@@ -125,6 +125,7 @@ He laughed, a short, surprised bark.
 The ribbon stayed exactly where it was while we argued about fertiliser, and nobody, not even the judge, dared to pick it up.
 
 **Band notes (/22)**
+
 | Criterion | Top band (as in the model) | Middle band | Lower band |
 |---|---|---|---|
 | Ideas & originality /5 | explains the *odd* detail (the ribbon on the ground) with a theme: winning versus owing; mentorship | "I won the prize" story with one twist | retells the picture |

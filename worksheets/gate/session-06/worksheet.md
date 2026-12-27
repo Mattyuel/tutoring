@@ -386,7 +386,7 @@ Time taken: ______ min Score: ______ / 12 Questions flagged: ______
 | **Anecdote** (a tiny true-sounding story) | *Last winter my uncle's tyre blew out forty kilometres from here…* |
 | **Strong close** (call to action, echo the opening) | *Keep the lights on. Put the letters back.* |
 
-![Picture prompt: an outback roadhouse with two old fuel bowsers and a sleeping dog; its tall roadside sign has lost about half its letters, leaving SPIN, DOWN, ROAD and scattered letters; three fallen letters lie in the red dirt; a hand-painted board leaning on a bowser says YES! WE'RE OPEN](diagrams/stimulus-roadhouse-sign-large.svg)
+![Picture prompt: an outback roadhouse with two old fuel bowsers and a sleeping dog; its tall roadside sign has lost about half its letters, leaving SPIN, DOWN, ROAD and scattered letters; three fallen letters lie in the dirt; a hand-painted board leaning on a bowser says YES! WE'RE OPEN](diagrams/stimulus-roadhouse-sign-large.svg)
 
 **Plan (4 min).** *Most people will argue "save the roadhouse". Push further: who is speaking, to whom, and what exactly should they do? What could the missing letters stand for?*
 

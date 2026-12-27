@@ -59,7 +59,7 @@ Branding (name, footer text, colours) lives in `brand.json`; layout in `workshee
 If `worksheet.md` contains `## ⚡ Fast-finisher bank` or `## ⚡ Keep going`, everything from that
 heading onwards is built as a separate **Extension Sheet** (`…-EX.pdf`) with its own masthead and ID;
 the core worksheet stops before it. The build prints each PDF's page count and warns (⚠) when a cap
-is exceeded: WS 16 · EX 8 · HW 4 · AK 10 (set in `PAGE_CAP` in `build.mjs`).
+is exceeded: WS 16 · EX 8 · HW 4 · AK 10 (set in `PAGE_CAP` in `build.mjs`; the GATE program uses HW 6 · AK 14, `PAGE_CAP_GATE`).
 
 ## Word List sheets
 A `## 📝 Word List` section (after the self-check) is split out of `worksheet.md` into its own

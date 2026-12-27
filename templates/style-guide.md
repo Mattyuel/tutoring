@@ -188,6 +188,7 @@ Markdown conventions the build relies on:
 - `# Year … — Week …` then `## Topic: …` (or `## Content text: …`) then `**Name:** …` line.
 - `> Working:` (alone in a blockquote) → working box. Reading passages = blockquote starting with `###`.
 - Headings containing *Challenge*, *Connections*, *Fast-finisher* get special styling.
+- **Leave a blank line before every table.** A table directly under a text line (e.g. `**Band notes**`) prints as raw `|` pipes.
 
 ## Formatting
 - Title block: Year, Subject, Week, Topic, Name/Date lines.

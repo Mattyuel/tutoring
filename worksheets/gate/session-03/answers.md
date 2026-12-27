@@ -97,6 +97,7 @@ The Garden Rescue Engine is a hand-cranked watering machine that delivers exactl
 **Why the sign says "DO NOT PRESS (yet)".** The large button is wired to an old drill motor that is meant to turn the wheel automatically, which in turn would let the whole machine run by itself. Unfortunately, in Test 6 the motor spun so fast that the can flipped over and soaked the cat. Until I have fitted a speed control, please use the crank. Once it works, the teacup can retire and the hose can go back to the tomatoes.
 
 **Band notes (/22)**
+
 | Criterion | Top band looks like (as in the model) | Middle band | Lower band |
 |---|---|---|---|
 | Ideas & originality /5 | a clear, original purpose that explains *every* part in the picture (wheel, pulleys, can, funnels, hose, teacup, button, missing bike wheel); a witty but logical reason for "(yet)" | a plausible purpose; most parts explained; "(yet)" mentioned | lists the parts or tells a story about building it; no clear purpose |

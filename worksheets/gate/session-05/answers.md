@@ -93,6 +93,7 @@ I am not sure the quote is completely true. A step in the wrong direction is sti
 On the last day of the third week, Pop reached the window. He did not look out at the view. He turned around, looked back down the hallway at all forty-one tiles, and said, "Look how far that is."
 
 **Band notes (/22)**
+
 | Criterion | Top band looks like (as in the model) | Middle band | Lower band |
 |---|---|---|---|
 | Ideas & originality /5 | a specific, real-feeling moment; goes beyond "never give up" to a new idea (progress only counts if it is *noticed*); questions the quote | a relevant personal story with a clear lesson | restates the quote or gives general advice |
