@@ -63,6 +63,7 @@ a) **26** (not 50: × before +) b) **963** c) **1.8** d) **47** (rule: × 2 + 1)
 **K3.** 13, 21, 34, 55 → 10th number **55**.
 
 ### Part E · Timed mini-test
+
 | Q | Ans | Why the others are wrong |
 |---|---|---|
 | E1 | **C** | Substitution: "botanists *grew new plants from* the tree". B is suggested by "sold" (**WP**); D, E **NIT**; A **OPP**. |
@@ -108,6 +109,7 @@ She looked straight up into my branches, and for a moment I was certain she coul
 So I am keeping it. I am good at waiting.
 
 **Band notes (/22)**
+
 | Criterion | Top band looks like (as in the model) | Middle band | Lower band |
 |---|---|---|---|
 | Ideas & originality /5 | unexpected viewpoint (the tree); a theme (patience, growing up) beyond "getting the ball down" | a clear story about retrieving the ball with one interesting twist | retells the picture; little development |
