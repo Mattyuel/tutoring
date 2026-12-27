@@ -34,10 +34,13 @@ const DOC_TYPES = {
   answers:   { code: 'AK', label: 'Answers & Teacher Notes' },
 };
 const EXTENSION = { code: 'EX', label: 'Extension Sheet' };
+const WORDLIST = { code: 'WL', label: 'Spelling & Vocabulary' };
 // Page caps (A4 pages). The build warns when a PDF goes over.
-const PAGE_CAP = { WS: 16, EX: 8, HW: 4, AK: 10 };
+const PAGE_CAP = { WS: 16, WL: 4, EX: 8, HW: 4, AK: 10 };
 // The fast-finisher / keep-going bank is split out of worksheet.md into its own Extension Sheet.
 const SPLIT_RE = /^## ⚡ (Fast-finisher bank|Keep going)/m;
+// The weekly Spelling & Vocabulary list (`## 📝 Word List`) also prints as its own sheet.
+const WORDLIST_RE = /^## 📝 Word List/m;
 const SUBJECTS = { maths: { code: 'MA', label: 'Mathematics' }, english: { code: 'EN', label: 'English' } };
 
 function collect(p) {
@@ -141,6 +144,7 @@ function toHtml(meta) {
   body = body.replace(/<h2>([^<]*Connections[\s\S]*?)<\/h2>/g, '<h2 class="conn">$1</h2>');
   body = body.replace(/<h3>([^<]*Connections[\s\S]*?)<\/h3>/g, '<h3 class="conn">$1</h3>');
   body = body.replace(/<h2>([^<]*Challenge[\s\S]*?)<\/h2>/g, '<h2 class="chal">$1</h2>');
+  body = body.replace(/<h2>(📝 Word List[\s\S]*?)<\/h2>/g, '<h2 class="wl">$1</h2>');
   // drop the plain <hr> separators; headings carry the structure
   body = body.replace(/<hr \/>/g, '');
 
@@ -161,13 +165,23 @@ const files = targets.flatMap(collect).sort();
 const jobs = files.flatMap(file => {
   const base = describe(file);
   if (base.doc.code !== 'WS') return [base];
-  const m = base.src.match(SPLIT_RE);
-  if (!m) return [base];
-  const core = base.src.slice(0, m.index).replace(/\n---\s*$/, '\n');
+  const ex = base.src.match(SPLIT_RE);
+  const wl = base.src.match(WORDLIST_RE);
+  if (!ex && !wl) return [base];
+  const cut = Math.min(ex ? ex.index : Infinity, wl ? wl.index : Infinity);
+  const core = base.src.slice(0, cut).replace(/\n---\s*$/, '\n');
   const titleBlock = base.src.slice(0, base.src.indexOf('**Name:**'));
   const nameLine = (base.src.match(/^\*\*Name:\*\*.*$/m) || [''])[0];
-  const ext = `${titleBlock}${nameLine}\n\n${base.src.slice(m.index)}`;
-  return [describe(file, { src: core }), describe(file, { src: ext, doc: EXTENSION })];
+  const head = `${titleBlock}${nameLine}\n\n`;
+  // a section runs from its heading to the next split heading (or the end)
+  const section = start => {
+    const ends = [ex && ex.index, wl && wl.index].filter(i => i != null && i > start);
+    return base.src.slice(start, ends.length ? Math.min(...ends) : undefined).replace(/\n---\s*$/, '\n');
+  };
+  const out = [describe(file, { src: core })];
+  if (wl) out.push(describe(file, { src: head + section(wl.index), doc: WORDLIST }));
+  if (ex) out.push(describe(file, { src: head + section(ex.index), doc: EXTENSION }));
+  return out;
 });
 
 function countPages(pdfPath) {

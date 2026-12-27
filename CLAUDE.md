@@ -79,6 +79,9 @@ materials/    Shared reading passages, fact sheets, images, data sets
    🌏 HASS information, ✍️ creative (story/poem/diary/script), 📣 persuasive (letter, ad, opinion,
    speech), procedure), with a "Compare the texts" task. The **main** text type rotates week to
    week (never the same type twice in a row) — see the tags in the English programs.
+   **Word list:** every English week also ends with a **15-word Spelling & Vocabulary list**
+   (meanings, usage sentences, a cloze passage and Look–Say–Cover–Write–Check), placed after the
+   self-check; the build prints it as its own sheet (`…-WL`). See the style guide's word-list section.
 6. **Australian English & WA context.** Australian spelling (colour, organise,
    metre), metric units, AUD, and WA places/examples where natural.
 7. **Accuracy matters.** Facts in reading passages must be correct. If unsure of a

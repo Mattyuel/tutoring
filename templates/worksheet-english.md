@@ -35,5 +35,9 @@
 ### Self-check
 
 ---
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+<!-- 15 words with meanings + usage sentences, cloze passage, Look·Say·Cover·Write·Check (see style guide) -->
+
+---
 ## ⚡ Fast-finisher bank ⏱ ~30–40 min
 <!-- 8–12 graded items (⭐⭐ → ⭐⭐⭐⭐). See style guide. -->

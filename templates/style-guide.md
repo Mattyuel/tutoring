@@ -113,6 +113,52 @@ Most questions should be ⭐⭐ or ⭐⭐⭐ for these students.
 - Model answers for English, plus *marking notes*: what a strong response includes.
 - *Teacher notes*: common misconceptions, how to extend, sources for facts.
 
+## Weekly Spelling & Vocabulary list (all English worksheets)
+Every English week (Years 3, 4 and 8 and any future year) ends with a **15-word list** in
+`worksheet.md`, placed **after the self-check and before the `## ⚡` bank**. The build prints it as
+its own **Spelling & Vocabulary sheet** (ID `…-WL`, cap 4 pages), so it never pushes the core
+worksheet over its page cap.
+
+**Choose the 15 words from this week's texts and spelling focus:**
+
+| Year | Spelling words | Vocabulary (topic + Tier 2) | Meanings | Cloze passage |
+|---|---|---|---|---|
+| 3 | ~8 from the week's spelling pattern | ~7 key words from the texts | child-friendly, ≤ 10 words | 80–120 words, 10 gaps |
+| 4 | ~6 pattern or tricky words | ~9 topic and Tier 2 words | plain, ≤ 12 words | 120–160 words, 10–12 gaps |
+| 8 | tricky letter strings within the list | 15 Tier 2/3 words from the text set (add a *Root/origin* column) | precise | 150–220 words, 12 gaps |
+
+**Exact format** (copy it):
+
+```markdown
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: <n> spelling words (<pattern>) and <n> words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **night** | the time when it is dark | We saw bright stars in the **night** sky. |
+…15 rows…
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** night · bright · …(the words used, shuffled)
+>
+> A short passage on this week's topic with numbered gaps: The sun went down and (1) __________ fell…
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| night | | | | |
+…all 15 words…
+```
+
+- Usage sentences use the word **in the sense taught**, link to the week's topic, and bold the word.
+- The cloze passage is **new text** (not copied from the week's texts) on the same topic, and its
+  gaps use list words only; give the word bank (Years 3–4) or omit it for Year 8 as a challenge
+  option ("try without the word bank first").
+- Put the cloze answers in `answers.md` under a `### Word List` heading (numbered), plus any
+  usage notes (e.g. homophones, tricky spellings to watch).
+
 ## Answer space
 Size every answer space from the model answer in `answers.md` — never one generic line.
 - `<!-- lines:N -->` on its own line after the question → N ruled lines (invisible on GitHub).

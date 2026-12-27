@@ -109,3 +109,7 @@ li.tick .box { display: inline-block; width: 11px; height: 11px; border: 1.5px s
 
 /* Extension sheet: the bank starts straight after the masthead */
 .doc-ex main h2.ff { break-before: auto; page-break-before: auto; margin-top: 4px; }
+
+/* Word list sheet: section heading straight after the masthead */
+.doc-wl main h2:first-child { margin-top: 4px; }
+main h2.wl { background: #374151; }
