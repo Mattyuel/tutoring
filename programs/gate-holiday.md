@@ -86,10 +86,11 @@ record in the student's notes).
 |---|---|---|---|---|---|---|
 | 07 | *Fireball over the Nullarbor*: story extract set at a remote roadhouse the night a fireball streaks overhead (✍️) + the Nullarbor's geography and history (🌏) + meteors, meteorites and how camera networks track them (🔬) | **Pacing**: 1 min per item, flag and return; choosing which items to skip | Mixed practice A: reading 20 items/20 min · QR 20/20 · AR 20/12 · writing; short strategy reviews between sets | Visual stimulus (a prize-winning giant pumpkin in a wheelbarrow, its ribbon lying on the ground) → free choice of form | 01–06 | ✅ written |
 | 08 | *Should Kids Have a Vote?* A debate pair: two opinion pieces (📣) + civics explainer on how WA elections work (🌏) + satirical short story (✍️) | **Error analysis**: own trap types from Sessions 1–7; checking strategies; last-minute accuracy | Mixed practice B: reading 20/20 · QR 20/20 · AR 20/12 · writing, then a traps clinic | Visual stimulus (a school hall where every chair faces the back wall) → **persuasive or narrative** | 01–07 | ✅ written |
-| 09 | **Full mock ASET** (original): 5 short texts of mixed types (main 🌏 + 🔬 ✍️ 📣 + a table-based text) | Test conditions, then a review | Sitting 1: Reading 35 items/35 min, Writing 25 min · break · Sitting 2: QR 35/35, AR 35/20 · score sheet, review by trap type, **plan for the weeks to the test** | Visual stimulus (a lunchbox left on a train seat with a note taped to the lid) | 01–08 | ⬜ planned |
+| 09 | **Full mock ASET** (original): 5 short texts of mixed types (main 🌏 + 🔬 ✍️ 📣 + a table-based text) | Test conditions, then a review | Sitting 1: Reading 35 items/35 min, Writing 25 min · break · Sitting 2: QR 35/35, AR 35/20 · score sheet, review by trap type, **plan for the weeks to the test** | Visual stimulus (a lunchbox left on a train seat with a note taped to the lid) | 01–08 | ✅ written |
 
 *The mock is a whole session (~2 h with a break). Session 9's Extension Sheet is a post-mock
-"fix-it" bank keyed to each section; the home set is a reflection and a second writing prompt.*
+"fix-it" bank keyed to each section; the home set is a reflection, a second writing prompt
+and a short timed set in each area.*
 
 ## Word list themes (15 words each, GATE-level Tier 2 and 3, with roots)
 S01 geology and biology (*photosynthesis, microbial, atmosphere…*) · S02 engineering and history
