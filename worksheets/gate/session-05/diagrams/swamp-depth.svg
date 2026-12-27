@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250" width="500" height="250" font-family="Inter, Arial, sans-serif">
+<rect width="500" height="250" fill="#ffffff"/>
+<text x="250.0" y="18" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Figure 1 · Water depth in one swamp (measured on the 15th)</text>
+<line x1="50" y1="186.0" x2="492" y2="186.0" stroke="#d0d0d0" stroke-width="1"/>
+<line x1="50" y1="166.5" x2="492" y2="166.5" stroke="#ededed" stroke-width="1"/>
+<line x1="50" y1="147.0" x2="492" y2="147.0" stroke="#d0d0d0" stroke-width="1"/>
+<line x1="50" y1="127.5" x2="492" y2="127.5" stroke="#ededed" stroke-width="1"/>
+<line x1="50" y1="108.0" x2="492" y2="108.0" stroke="#d0d0d0" stroke-width="1"/>
+<line x1="50" y1="88.5" x2="492" y2="88.5" stroke="#ededed" stroke-width="1"/>
+<line x1="50" y1="69.0" x2="492" y2="69.0" stroke="#d0d0d0" stroke-width="1"/>
+<line x1="50" y1="49.5" x2="492" y2="49.5" stroke="#ededed" stroke-width="1"/>
+<line x1="50" y1="30.0" x2="492" y2="30.0" stroke="#d0d0d0" stroke-width="1"/>
+<text x="43" y="191.0" text-anchor="end" font-size="13" fill="#1a1a1a">0</text>
+<text x="43" y="152.0" text-anchor="end" font-size="13" fill="#1a1a1a">10</text>
+<text x="43" y="113.0" text-anchor="end" font-size="13" fill="#1a1a1a">20</text>
+<text x="43" y="74.0" text-anchor="end" font-size="13" fill="#1a1a1a">30</text>
+<text x="43" y="35.0" text-anchor="end" font-size="13" fill="#1a1a1a">40</text>
+<line x1="50" y1="26" x2="50" y2="186" stroke="#1a1a1a" stroke-width="1.8"/><line x1="50" y1="186" x2="492" y2="186" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="66.0" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">J</text>
+<text x="103.3" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">F</text>
+<text x="140.5" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">M</text>
+<text x="177.8" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">A</text>
+<text x="215.1" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">M</text>
+<text x="252.4" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">J</text>
+<text x="289.6" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">J</text>
+<text x="326.9" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">A</text>
+<text x="364.2" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">S</text>
+<text x="401.5" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">O</text>
+<text x="438.7" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">N</text>
+<text x="476.0" y="204" text-anchor="middle" font-size="13" fill="#1a1a1a">D</text>
+<text x="271.0" y="222" text-anchor="middle" font-size="13" fill="#1a1a1a">Month (January to December)</text>
+<text x="17" y="108.0" text-anchor="middle" font-size="13" fill="#1a1a1a" transform="rotate(-90 17 108.0)">Water depth (cm)</text>
+<polyline points="66.0,186.0 103.3,186.0 140.5,186.0 177.8,186.0 215.1,166.5 252.4,108.0 289.6,49.5 326.9,30.0 364.2,49.5 401.5,88.5 438.7,147.0 476.0,186.0" fill="none" stroke="#1a1a1a" stroke-width="2.6"/>
+<polyline points="66.0,186.0 103.3,186.0 140.5,186.0 177.8,186.0 215.1,186.0 252.4,166.5 289.6,127.5 326.9,88.5 364.2,108.0 401.5,147.0 438.7,186.0 476.0,186.0" fill="none" stroke="#1a1a1a" stroke-width="2.2" stroke-dasharray="7 5"/>
+<circle cx="66.0" cy="186.0" r="4.5" fill="#262626"/>
+<circle cx="103.3" cy="186.0" r="4.5" fill="#262626"/>
+<circle cx="140.5" cy="186.0" r="4.5" fill="#262626"/>
+<circle cx="177.8" cy="186.0" r="4.5" fill="#262626"/>
+<circle cx="215.1" cy="166.5" r="4.5" fill="#262626"/>
+<circle cx="252.4" cy="108.0" r="4.5" fill="#262626"/>
+<circle cx="289.6" cy="49.5" r="4.5" fill="#262626"/>
+<circle cx="326.9" cy="30.0" r="4.5" fill="#262626"/>
+<circle cx="364.2" cy="49.5" r="4.5" fill="#262626"/>
+<circle cx="401.5" cy="88.5" r="4.5" fill="#262626"/>
+<circle cx="438.7" cy="147.0" r="4.5" fill="#262626"/>
+<circle cx="476.0" cy="186.0" r="4.5" fill="#262626"/>
+<rect x="62.0" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="99.3" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="136.5" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="173.8" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="211.1" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="248.4" y="162.5" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="285.6" y="123.5" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="322.9" y="84.5" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="360.2" y="104.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="397.5" y="143.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="434.7" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="472.0" y="182.0" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/>
+<rect x="60" y="30" width="200" height="48" fill="#fff" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="68" y1="44" x2="102" y2="44" stroke="#1a1a1a" stroke-width="2.6"/><circle cx="85" cy="44" r="4.5" fill="#262626"/><text x="110" y="48" font-size="13" fill="#1a1a1a">a wet year (solid line)</text>
+<line x1="68" y1="66" x2="102" y2="66" stroke="#1a1a1a" stroke-width="2.2" stroke-dasharray="7 5"/><rect x="81" y="62" width="8" height="8" fill="#fff" stroke="#1a1a1a" stroke-width="1.8"/><text x="110" y="70" font-size="13" fill="#1a1a1a">a dry year (dashed line)</text>
+<text x="250.0" y="242" text-anchor="middle" font-size="12" font-style="italic" fill="#333">Made-up data for practice. 0 cm = the swamp is dry.</text>
+</svg>

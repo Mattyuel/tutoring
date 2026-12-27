@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220" font-family="Inter, Arial, sans-serif">
+<rect width="420" height="220" fill="#ffffff"/>
+<text x="210.0" y="17" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">Rain at a Wheatbelt school (made-up data)</text>
+<line x1="48" y1="178.0" x2="410" y2="178.0" stroke="#d0d0d0" stroke-width="1"/>
+<text x="42" y="182.0" text-anchor="end" font-size="12" fill="#1a1a1a">0</text>
+<line x1="48" y1="163.2" x2="410" y2="163.2" stroke="#ededed" stroke-width="1"/>
+<line x1="48" y1="148.4" x2="410" y2="148.4" stroke="#d0d0d0" stroke-width="1"/>
+<text x="42" y="152.4" text-anchor="end" font-size="12" fill="#1a1a1a">20</text>
+<line x1="48" y1="133.6" x2="410" y2="133.6" stroke="#ededed" stroke-width="1"/>
+<line x1="48" y1="118.8" x2="410" y2="118.8" stroke="#d0d0d0" stroke-width="1"/>
+<text x="42" y="122.8" text-anchor="end" font-size="12" fill="#1a1a1a">40</text>
+<line x1="48" y1="104.0" x2="410" y2="104.0" stroke="#ededed" stroke-width="1"/>
+<line x1="48" y1="89.2" x2="410" y2="89.2" stroke="#d0d0d0" stroke-width="1"/>
+<text x="42" y="93.2" text-anchor="end" font-size="12" fill="#1a1a1a">60</text>
+<line x1="48" y1="74.4" x2="410" y2="74.4" stroke="#ededed" stroke-width="1"/>
+<line x1="48" y1="59.6" x2="410" y2="59.6" stroke="#d0d0d0" stroke-width="1"/>
+<text x="42" y="63.6" text-anchor="end" font-size="12" fill="#1a1a1a">80</text>
+<line x1="48" y1="44.8" x2="410" y2="44.8" stroke="#ededed" stroke-width="1"/>
+<line x1="48" y1="30.0" x2="410" y2="30.0" stroke="#d0d0d0" stroke-width="1"/>
+<text x="42" y="34.0" text-anchor="end" font-size="12" fill="#1a1a1a">100</text>
+<rect x="59.2" y="148.4" width="38" height="29.6" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="78.2" y="194" text-anchor="middle" font-size="12" fill="#1a1a1a">Apr</text>
+<rect x="119.5" y="104.0" width="38" height="74.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="138.5" y="194" text-anchor="middle" font-size="12" fill="#1a1a1a">May</text>
+<rect x="179.8" y="52.2" width="38" height="125.8" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="198.8" y="194" text-anchor="middle" font-size="12" fill="#1a1a1a">Jun</text>
+<rect x="240.2" y="44.8" width="38" height="133.2" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="259.2" y="194" text-anchor="middle" font-size="12" fill="#1a1a1a">Jul</text>
+<rect x="300.5" y="67.0" width="38" height="111.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="319.5" y="194" text-anchor="middle" font-size="12" fill="#1a1a1a">Aug</text>
+<rect x="360.8" y="118.8" width="38" height="59.2" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.6"/>
+<text x="379.8" y="194" text-anchor="middle" font-size="12" fill="#1a1a1a">Sep</text>
+<line x1="48" y1="26" x2="48" y2="178" stroke="#1a1a1a" stroke-width="1.8"/><line x1="48" y1="178" x2="410" y2="178" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="14" y="104.0" text-anchor="middle" font-size="12" fill="#1a1a1a" transform="rotate(-90 14 104.0)">Rainfall (mm)</text>
+<text x="229.0" y="214" text-anchor="middle" font-size="12" fill="#1a1a1a">Month</text>
+</svg>
