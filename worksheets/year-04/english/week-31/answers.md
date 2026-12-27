@@ -54,6 +54,14 @@ A strong response: opening statement; logical how/why sequence with cause-and-ef
 28. e.g. *First, he holds the north end of magnet 1 near one end of magnet 2. If they repel, that end of magnet 2 is also north, because like poles repel. If they attract, that end is south, so the north pole is the other end. After that, he checks the other end to make sure it does the opposite. Finally, he labels the north pole.* (Note: attraction alone is a weaker test — a magnet will also attract plain steel — so repulsion is the reliable sign. Strong students may mention this.)
 29. Yes — magnets are found in many places: fridges (¶1/¶5), compasses and Earth itself (¶4), speakers, scrapyards and recycling plants (¶5), trains (¶6) and even inside animals' senses (¶7). Accept a reasoned "partly" (e.g. maglev trains are only in a few places).
 
+### Word List
+**Cloze:** (1) carefully (2) Surprisingly (3) attract (4) repel (5) magnetic (6) gently (7) compass (8) friction (9) gradually (10) electromagnet (11) separate
+*Not used in the cloze:* quietly, especially, levitation, navigate.
+
+**Usage notes:**
+- *-ly* spellings: add *-ly* to the whole adjective, so *careful* → *care**ful**ly* (double *l*), *gradual* → *gradual**ly*** and *especial* → *especial**ly*** (double *l*). But *gentle* → *gently*: the *-le* changes to *-ly*.
+- *separate* is often misspelt *seperate*: "there's **a rat** in sep**a**r**a**te". Check that the student uses *attract*/*repel* for magnets, not *stick*/*push*, in the sentences.
+
 ---
 
 ## Fast-finisher bank

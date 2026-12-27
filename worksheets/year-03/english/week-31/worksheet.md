@@ -386,6 +386,55 @@ d) The stars come out at ______________. (**night** / **knight**)
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 8 spelling words (long **i**: *igh*, *i_e*, *y*) and 7 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **night** | the time when it is dark | When our side of the Earth faces away from the Sun, it is **night**. |
+| 2 | **bright** | full of light; shining strongly | The **bright** Sun lights up one half of the Earth. |
+| 3 | **sunlight** | the light that comes from the Sun | In the morning, our home turns into the **sunlight**. |
+| 4 | **sunrise** | when the Sun first appears in the morning | At **sunrise**, the Sun peeps over the horizon in the east. |
+| 5 | **shine** | to give out bright light | The Sun can only **shine** on half of the Earth at a time. |
+| 6 | **sky** | the space above the Earth where we see clouds | Stars twinkle in the dark night **sky**. |
+| 7 | **high** | far up above the ground | At lunchtime the Sun looks **high** above us. |
+| 8 | **midnight** | twelve o'clock at night | At **midnight**, Perth faces away from the Sun. |
+| 9 | **planet** | a huge, round object that travels around a star | The Earth is the **planet** we live on. |
+| 10 | **spin** | to turn around and around on the spot | The Earth takes about 24 hours to **spin** around once. |
+| 11 | **axis** | an imaginary line that something spins around | The Earth's **axis** goes from the North Pole to the South Pole. |
+| 12 | **sphere** | a round shape like a ball | The Earth is a giant **sphere**. |
+| 13 | **horizon** | where the land or sea seems to meet the sky | The Sun sank below the **horizon** in the west. |
+| 14 | **sunset** | when the Sun disappears in the evening | At **sunset**, our side of the Earth turns away from the Sun. |
+| 15 | **enormous** | very, very big | The Sun is an **enormous** ball of hot, glowing gas. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** sphere · enormous · bright · planet · axis · sunlight · high · sunrise · horizon · sky
+>
+> The Earth is the (1) __________ we live on. It is shaped like a ball, called a (2) __________. Every day it turns once around its (3) __________, an imaginary line from the North Pole to the South Pole. The Sun is an (4) __________ star, far away in space. When our side of the Earth faces the Sun, warm (5) __________ makes our day (6) __________. In the morning, the Sun peeps over the (7) __________ in the east. That is (8) __________. By lunchtime, the Sun looks (9) __________ in the (10) __________, but really it is the Earth that is moving!
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| night | | | | |
+| bright | | | | |
+| sunlight | | | | |
+| sunrise | | | | |
+| shine | | | | |
+| sky | | | | |
+| high | | | | |
+| midnight | | | | |
+| planet | | | | |
+| spin | | | | |
+| axis | | | | |
+| sphere | | | | |
+| horizon | | | | |
+| sunset | | | | |
+| enormous | | | | |
+
+---
+
 ## ⚡ Keep going ⏱ ~25 min
 *Extra practice and challenge. Do as many as you can.*
 

@@ -86,6 +86,14 @@ Watch for: invented statistics (*only 3 tortoises left!*); claims that go beyond
 25. *Only* tells the reader the number is shockingly small and adds worry; without it the sentence is neutral. Other words: *even* (*Scientists are even testing…*) shows surprise and effort; *still* (*still critically endangered*) shows the danger hasn't ended; *possibly* (*possibly fewer than 50*) shows the number is an estimate; *especially* points to the biggest threat.
 26. For: it is found nowhere else, so if it dies out it is gone forever; protecting swamps also helps other wildlife; people caused many of the threats, so we have a responsibility. Against: money and effort could help more species or other community needs; the drying climate may make success hard. Look for a clear view at the end, linking words (*On the other hand, However, Overall*) and fairness to both sides.
 
+### Word List
+**Cloze:** (1) endangered (2) extinct (3) habitat (4) seasonal (5) aestivate (6) introduced (7) predator (8) dangerous (9) precious (10) population (11) conservation (12) survival
+*Not used in the cloze:* disappear, objective, emotive. (Extra talk point: the cloze is mostly **objective**; the word *precious* adds a touch of emotive language.)
+
+**Usage notes:**
+- *disappear* = *dis-* + *appear* (one *s*, double *p*). Keep the *e* in *dangerous* (*danger* + *-ous*) but the *-ous* in *precious* follows *ci*.
+- *aestivate* is the Australian/British spelling (American *estivate*). Don't confuse it with *hibernate* (resting through cold). *Extinct* = gone everywhere; *endangered* = still alive but at risk.
+
 ---
 
 ## Fast-finisher bank

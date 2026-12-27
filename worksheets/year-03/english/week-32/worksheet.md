@@ -525,6 +525,55 @@ j) play → ______________ k) wrap → ______________ l) cry → ______________
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 8 spelling words (*-ed* endings) and 7 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **melted** | changed from solid to liquid as it got warm | Leo's ice block **melted** into a puddle on the hot tray. |
+| 2 | **heated** | made something hotter | The Sun **heated** the sand all morning. |
+| 3 | **warmed** | made or became a little warmer | Ruby **warmed** her cold hands on a mug of hot chocolate. |
+| 4 | **touched** | put a hand or skin on something | Leo **touched** the metal tray in the shady car park. |
+| 5 | **dripped** | fell in small drops | Water **dripped** off the tray onto the sand. |
+| 6 | **wrapped** | covered by folding something around it | Ruby **wrapped** her ice block in a thick tea towel. |
+| 7 | **trapped** | held in so it could not get out | A woolly jumper keeps air **trapped** close to your body. |
+| 8 | **dried** | made or became dry | The hot wind **dried** our wet towels quickly. |
+| 9 | **temperature** | how hot or cold something is | The **temperature** of the sea was 20 °C. |
+| 10 | **thermometer** | a tool that measures temperature | The **thermometer** showed that the air was 35 °C. |
+| 11 | **conductor** | a material that lets heat move through quickly | A metal tray is a good **conductor** of heat. |
+| 12 | **insulator** | a material that slows heat down | Foam is a good **insulator**, so the esky stays cold inside. |
+| 13 | **scorching** | very, very hot | On a **scorching** day, the dry sand burned Leo's feet. |
+| 14 | **friction** | rubbing between two things, which makes heat | When you rub your hands together, **friction** warms them up. |
+| 15 | **frozen** | so cold that it has turned into ice | Ruby's ice block was still **frozen** solid. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** wrapped · heated · melted · frozen · temperature · scorching · thermometer · touched · insulator · conductor
+>
+> On a (1) __________ summer day, Ava (2) __________ the metal slide at the park. Ouch! The Sun had (3) __________ it all morning. Metal is a (4) __________, so heat moved quickly from the slide into her hand. At home, Ava looked at the (5) __________ on the verandah. The (6) __________ was 38 °C! She took a (7) __________ water bottle out of the freezer and (8) __________ it in a thick towel. The towel was an (9) __________, so it slowed down the heat getting in. By the afternoon, the ice had (10) __________, but her water was still cool.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| melted | | | | |
+| heated | | | | |
+| warmed | | | | |
+| touched | | | | |
+| dripped | | | | |
+| wrapped | | | | |
+| trapped | | | | |
+| dried | | | | |
+| temperature | | | | |
+| thermometer | | | | |
+| conductor | | | | |
+| insulator | | | | |
+| scorching | | | | |
+| friction | | | | |
+| frozen | | | | |
+
+---
+
 ## ⚡ Keep going ⏱ ~25 min
 *Extra practice and challenge. Do as many as you can.*
 

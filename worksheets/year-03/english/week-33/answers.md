@@ -81,6 +81,15 @@
 
 **Marking notes:** places go in order from the smallest to the biggest · city, state, country and continent are used correctly (watch for "Perth, a state") · at least two real facts · Country is acknowledged · proper nouns have capitals and common nouns do not · sentence punctuation. Correct **one** capital-letter error and **one** *ar/or* spelling together rather than marking every error.
 
+### Word List
+**How to run it:** read the 15 words and meanings together, and have her say each sentence aloud. She does the cloze on her own, then Look · Say · Cover · Write · Check for any words she missed. Test the list in next week's warm-up.
+
+**Cloze answers:** (1) country · (2) continent · (3) large · (4) state · (5) capital · (6) Parliament · (7) north · (8) storm · (9) harbour · (10) shore
+
+**Usage notes:**
+- **Tricky spellings:** *harbour* has **ar** at the start and the Australian **our** at the end (like *colour*). *Shore* uses **ore** for the /or/ sound; *border* has **or** twice (b-or-d-er).
+- **Two meanings:** *capital* can mean the city where a government meets **or** a big letter. *country* (a nation) is different from *Country* with a capital C (the land an Aboriginal or Torres Strait Islander group belongs to). *Parliament* has a silent-ish **a** (par-li-a-ment): say it in four parts to spell it.
+
 ---
 
 ## Keep going

@@ -466,6 +466,55 @@ c) The dog wagged ______ tail. d) I think ______ fair to vote on it.
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 8 spelling words (contractions) and 7 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **don't** | short for **do not** | **Don't** forget your hat at lunchtime! |
+| 2 | **can't** | short for **cannot** | You **can't** see or feel UV rays. |
+| 3 | **it's** | short for **it is** (or it has) | **It's** important to wear a hat outside. |
+| 4 | **we're** | short for **we are** | **We're** writing a letter to the School Council. |
+| 5 | **they'll** | short for **they will** | If the council votes yes, **they'll** change the hat rule. |
+| 6 | **shouldn't** | short for **should not** | You **shouldn't** play in the sun without a hat. |
+| 7 | **won't** | short for **will not** | If we wear hats all year, we **won't** forget them. |
+| 8 | **you're** | short for **you are** | **You're** safer from sunburn when you wear a hat. |
+| 9 | **rule** | what people in a group must or must not do | Our school has a "no hat, no play" **rule**. |
+| 10 | **law** | a rule for everyone, made by a parliament | In WA, it is the **law** that bike riders wear a helmet. |
+| 11 | **parliament** | a group chosen by voters to make laws | A **parliament** votes on new laws. |
+| 12 | **council** | a group chosen by voters to run a local area | Our local **council** decides where dogs can run off the lead. |
+| 13 | **opinion** | what someone thinks or feels | "Hats look silly" is an **opinion**, not a fact. |
+| 14 | **persuade** | to try to make someone agree with you | Zara wrote a letter to **persuade** the School Council. |
+| 15 | **invisible** | cannot be seen | UV rays are **invisible**, but they can still burn your skin. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** it's · law · opinion · don't · can't · invisible · won't · rule · parliament · persuade
+>
+> At Zara's school, "no hat, no play" is a school (1) __________. It is not a (2) __________, because a (3) __________ did not make it. Zara's (4) __________ is that everyone should wear a hat all year. She wants to (5) __________ the School Council to change the rule. "UV rays are (6) __________, so you (7) __________ see them or feel them," she writes. "In Perth, UV is strong for most of the year, and (8) __________ easy to get sunburnt on a cool day. If we (9) __________ wear hats in winter, we could get burnt. If we wear them all year, we (10) __________ forget them in Term 4!"
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| don't | | | | |
+| can't | | | | |
+| it's | | | | |
+| we're | | | | |
+| they'll | | | | |
+| shouldn't | | | | |
+| won't | | | | |
+| you're | | | | |
+| rule | | | | |
+| law | | | | |
+| parliament | | | | |
+| council | | | | |
+| opinion | | | | |
+| persuade | | | | |
+| invisible | | | | |
+
+---
+
 ## ⚡ Keep going ⏱ ~25 min
 *Extra practice and challenge. Do as many as you can.*
 

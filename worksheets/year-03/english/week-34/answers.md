@@ -91,6 +91,15 @@
 
 **Marking notes:** a clear opinion at the start · at least two reasons joined with *because* · some evidence or an example · a contraction with the apostrophe in the right place · a call to action · letter layout (*Dear … / Yours sincerely*). Praise any sentence that answers the other side (*I know … but …*), because that is a sophisticated move. Correct **one** apostrophe error and **one** sentence-boundary error together rather than marking every error. *(The model's "My teacher says" is an opinion, so if she spots that, praise her.)*
 
+### Word List
+**How to run it:** read the 15 words and meanings together, and have her say each sentence aloud. She does the cloze on her own, then Look · Say · Cover · Write · Check for any words she missed. Test the list in next week's warm-up.
+
+**Cloze answers:** (1) rule · (2) law · (3) parliament · (4) opinion · (5) persuade · (6) invisible · (7) can't · (8) it's · (9) don't · (10) won't
+
+**Usage notes:**
+- **Homophones to watch:** *it's* (it is) / *its* (belonging to it); *you're* (you are) / *your* (belonging to you). Test: can you say the two long words? Then use the apostrophe.
+- **Tricky spellings:** the apostrophe goes **where the letters were taken out** (*don't*, not *do'nt*). *Won't* is the odd one out: it comes from *will not*. *Can't* comes from *cannot* (one word). *Parliament* has a silent-ish **a** (par-li-a-ment).
+
 ---
 
 ## Keep going

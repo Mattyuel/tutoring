@@ -460,6 +460,55 @@ d) Cows live on a f____m. e) WA is a l____ge state. f) Who scored the m____ goal
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 8 spelling words (*ar*, *or* and *ore*) and 7 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **north** | the direction to the top of most maps | Darwin is a long way **north** of Perth. |
+| 2 | **border** | where one state or country ends | A dashed line on the map shows a **border**. |
+| 3 | **storm** | wild weather with strong wind and rain | A huge **storm** rolled into Darwin. |
+| 4 | **port** | a place where ships load and unload | Big ships come into the **port** at Fremantle. |
+| 5 | **harbour** | calm water where boats stay safely | Mia rode a ferry across the **harbour** in Sydney. |
+| 6 | **large** | big | Western Australia is a very **large** state. |
+| 7 | **farm** | land for crops or farm animals | My uncle has a sheep **farm** near Albany. |
+| 8 | **shore** | the land along the edge of the sea | We found shells on the **shore**. |
+| 9 | **city** | a big place where many people live | Perth is a **city**, not a state. |
+| 10 | **state** | one of the six big parts of Australia | WA is the largest **state**. |
+| 11 | **territory** | part of Australia with its own government, not a state | The ACT is a small **territory** inside New South Wales. |
+| 12 | **capital** | the city where a government meets | Canberra is the **capital** of Australia. |
+| 13 | **country** | a land with its own laws and flag | Australia is a **country**. |
+| 14 | **continent** | one of the seven huge areas of land on Earth | Australia is an island **continent**. |
+| 15 | **Parliament** | a group chosen by voters to make laws | WA's **Parliament** meets in Perth. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** storm · Parliament · large · state · shore · continent · north · capital · harbour · country
+>
+> Australia is a (1) __________ with its own laws and flag. It is also a (2) __________, with ocean all around it. Western Australia is a very (3) __________ (4) __________ on the west side. Its (5) __________ city is Perth, where WA's (6) __________ meets to make laws. A long way to the (7) __________ is Darwin. Darwin is in the Northern Territory, which is a territory, not a state. In the wet season, a wild (8) __________ can roll in on a hot afternoon. Ships sail into Darwin's busy (9) __________, and people walk along the (10) __________ to watch the sun set over the sea.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| north | | | | |
+| border | | | | |
+| storm | | | | |
+| port | | | | |
+| harbour | | | | |
+| large | | | | |
+| farm | | | | |
+| shore | | | | |
+| city | | | | |
+| state | | | | |
+| territory | | | | |
+| capital | | | | |
+| country | | | | |
+| continent | | | | |
+| Parliament | | | | |
+
+---
+
 ## ⚡ Keep going ⏱ ~25 min
 *Extra practice and challenge. Do as many as you can.*
 

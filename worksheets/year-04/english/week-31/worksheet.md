@@ -298,6 +298,55 @@ b) *The magnet pulled only the steel cans.*
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 6 spelling words (adverbs ending in -ly, including -ally and -fully) and 9 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **carefully** | in a careful way, so nothing goes wrong | Mia **carefully** hung one paper clip at a time from the magnet. |
+| 2 | **gradually** | slowly, a little bit at a time | The compass needle **gradually** turned until it pointed north. |
+| 3 | **surprisingly** | in a way you did not expect | **Surprisingly**, a magnet does not attract an aluminium drink can. |
+| 4 | **quietly** | making very little noise | A fridge magnet **quietly** holds the shopping list all day long. |
+| 5 | **gently** | softly, without much force | Tap the compass **gently** so the needle can swing freely. |
+| 6 | **especially** | more than usual; most of all | A compass is **especially** useful on cloudy nights. |
+| 7 | **attract** | to pull something towards itself | Magnets **attract** iron, nickel, cobalt and most kinds of steel. |
+| 8 | **repel** | to push something away | Two north poles **repel** each other. |
+| 9 | **compass** | a tool with a magnetic needle that shows north | The bushwalkers checked their **compass** before they left the track. |
+| 10 | **magnetic** | able to pull on iron; to do with magnets | Earth's **magnetic** field stretches around the whole planet. |
+| 11 | **electromagnet** | a magnet that works only while electricity flows through it | The crane's **electromagnet** dropped the scrap metal when the power went off. |
+| 12 | **levitation** | rising or floating in the air | Maglev trains use magnetic **levitation** to float above the track. |
+| 13 | **navigate** | to find your way from place to place | For hundreds of years, sailors have used compasses to **navigate** at sea. |
+| 14 | **separate** | to split things apart into groups | Magnets help recycling plants **separate** steel cans from aluminium cans. |
+| 15 | **friction** | a force that slows things down when surfaces rub | A maglev train has very little **friction** because it does not touch the track. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** gradually · repel · friction · carefully · compass · separate · attract · electromagnet · gently · surprisingly · magnetic
+>
+> On Saturday, Zoe and her grandad tested magnets in the shed. First, Grandad (1) __________ tipped a box of odds and ends onto the bench. (2) __________, the magnet did not pick up the copper wire or the aluminium foil, because magnets (3) __________ only some metals, such as iron, nickel and most steel. Next, Zoe pushed two north poles together and felt them (4) __________ each other. Then she put a paper clip on some cardboard and moved a magnet underneath. The clip followed, because (5) __________ force can work through cardboard. After that, Zoe sprinkled iron filings near the magnet and tapped the paper (6) __________, so the filings lined up neatly. Finally, they made a simple (7) __________ by floating a magnetised needle on a cork in a bowl of water. The water kept (8) __________ low, so the needle (9) __________ turned until it pointed roughly north. Grandad explained that a scrapyard crane uses an (10) __________ to lift heavy loads, and that recycling plants use strong magnets to (11) __________ steel cans from aluminium ones.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| carefully | | | | |
+| gradually | | | | |
+| surprisingly | | | | |
+| quietly | | | | |
+| gently | | | | |
+| especially | | | | |
+| attract | | | | |
+| repel | | | | |
+| compass | | | | |
+| magnetic | | | | |
+| electromagnet | | | | |
+| levitation | | | | |
+| navigate | | | | |
+| separate | | | | |
+| friction | | | | |
+
+---
+
 ## ⚡ Fast-finisher bank ⏱ ~35 min
 *Keep going! ⭐⭐⭐⭐ = very challenging.*
 

@@ -73,6 +73,14 @@ A strong response: goal; complete list with amounts; numbered, correctly ordered
 29. e.g. *Bake at 200 °C for 25–30 minutes, until the damper has risen and sounds hollow when you tap the bottom.* Better because it gives a temperature, a time range **and** a test you can check, so a beginner knows exactly when to stop.
 30. "Natural" does not mean safe: ¶2 says only some wattle seeds are safe to eat, others can make people sick and many look alike, so you need expert knowledge. Processing is not always bad: ¶6 shows roasting and grinding make wattleseed easier to eat and more useful, and ¶3 shows Aboriginal peoples have processed seeds into flour for thousands of years. Strong answers also notice Jack's sweeping words *all* and *always*.
 
+### Word List
+**Cloze:** (1) procedure (2) ingredient (3) equipment (4) millilitre (5) harvest (6) brittle (7) processed (8) knead (9) temperature (10) centimetre (11) knowledge
+*Not used in the cloze:* natural, property, colonisation, archaeologist.
+
+**Usage notes:**
+- *knead* (work dough) and *need* are homophones; the silent *k* also appears in *knowledge*, *knife* and *knock*. Australian spelling ends metric units in *-re*: *centimetre*, *millilitre*, *litre*, *metre* (not *-er*).
+- *equipment* has no plural *s* (not *equipments*); *archaeologist* keeps the *ae*. A raw seed is *natural*; roasted and ground wattleseed is *processed* (Text 1 ¶6).
+
 ---
 
 ## Fast-finisher bank

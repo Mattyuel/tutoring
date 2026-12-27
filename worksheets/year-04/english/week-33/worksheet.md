@@ -318,6 +318,55 @@ Use **facts from Text 2**: your appeal can be emotive, but every fact must be tr
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 6 spelling words (-ous, -tion, -al and the prefix dis-) and 9 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **precious** | very valuable and important | Foxes can dig up the tortoises' **precious** eggs. |
+| 2 | **dangerous** | likely to cause harm | Foxes are **dangerous** to tortoises of every age. |
+| 3 | **conservation** | protecting nature so that it lasts | Perth Zoo's breeding program is important **conservation** work. |
+| 4 | **population** | the number of one kind of animal living in a place | By the late 1980s, the wild **population** had fallen to a few dozen. |
+| 5 | **disappear** | to stop existing or go out of sight | Without help, the Western Swamp Tortoise could **disappear** forever. |
+| 6 | **survival** | staying alive | Protected swamps give the tortoise a better chance of **survival**. |
+| 7 | **endangered** | at risk of dying out | The Western Swamp Tortoise is critically **endangered**. |
+| 8 | **extinct** | no longer living anywhere | Some scientists once thought the tortoise might be **extinct**. |
+| 9 | **habitat** | the place where an animal or plant naturally lives | Small, shallow, seasonal swamps are the tortoise's **habitat**. |
+| 10 | **predator** | an animal that hunts and eats other animals | The fox is a **predator** that hunts tortoises. |
+| 11 | **introduced** | brought to a place by people | Foxes were **introduced** to Australia by people. |
+| 12 | **seasonal** | happening only at certain times of the year | The swamp is **seasonal**: it fills in winter and dries by summer. |
+| 13 | **aestivate** | to rest, inactive, through a hot, dry time | In summer, the tortoises **aestivate** under leaf litter. |
+| 14 | **objective** | based on facts, without strong feelings | A science report uses **objective** language. |
+| 15 | **emotive** | chosen to stir up the reader's feelings | *Cunning foxes* is an **emotive** phrase. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** survival · seasonal · extinct · population · dangerous · endangered · aestivate · habitat · conservation · introduced · precious · predator
+>
+> The Western Swamp Tortoise is a small reptile found only in Western Australia, and it is critically (1) __________. For many years, some scientists thought it might be (2) __________, until living tortoises were found near Perth in 1953. Its (3) __________ is a few small, shallow swamps north-east of Perth. These swamps are (4) __________, so they fill with rain in winter and dry out by summer. When the water is gone, the tortoises (5) __________ in holes or under leaf litter until the rains return. The fox, an (6) __________ (7) __________, is (8) __________ to tortoises and can dig up their (9) __________ eggs. By the late 1980s, the wild (10) __________ was only a few dozen. Since then, Perth Zoo and government (11) __________ scientists have raised young tortoises and released hundreds into protected swamps. The tortoise's (12) __________ is still not certain, but every release gives it a better chance.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| precious | | | | |
+| dangerous | | | | |
+| conservation | | | | |
+| population | | | | |
+| disappear | | | | |
+| survival | | | | |
+| endangered | | | | |
+| extinct | | | | |
+| habitat | | | | |
+| predator | | | | |
+| introduced | | | | |
+| seasonal | | | | |
+| aestivate | | | | |
+| objective | | | | |
+| emotive | | | | |
+
+---
+
 ## ⚡ Fast-finisher bank ⏱ ~35 min
 *Keep going! ⭐⭐⭐⭐ = very challenging.*
 

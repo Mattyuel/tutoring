@@ -341,6 +341,55 @@ a) *a bit of salt* → ________ b) *a hot oven* → ________ c) *bake it for a w
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 6 spelling words (silent k, and measurement words ending in -re and -ture) and 9 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **knead** | to press, fold and push dough with your hands | **Knead** the dough gently for about 30 seconds, until smooth. |
+| 2 | **knowledge** | what people know and understand | Aboriginal **knowledge** of wattles has been passed down for generations. |
+| 3 | **centimetre** | a small unit of length; 100 make one metre | Cut a cross about one **centimetre** deep across the top of the damper. |
+| 4 | **millilitre** | a small unit for liquids; 1000 make one litre | The short way to write **millilitre** is mL. |
+| 5 | **temperature** | how hot or cold something is | Preheat the oven to a **temperature** of 200 °C. |
+| 6 | **ingredient** | one of the foods that go into a recipe | Ground wattleseed is the special **ingredient** in this damper. |
+| 7 | **procedure** | a set of ordered steps for doing or making something | A recipe is a **procedure** for cooking food. |
+| 8 | **equipment** | the tools you need to do a job | Check that you have all the **equipment** before you start cooking. |
+| 9 | **brittle** | hard but easily cracked or snapped | Roasting makes wattle seeds crisp and **brittle**. |
+| 10 | **natural** | coming straight from nature, not changed by people | A raw wattle seed is a **natural** material. |
+| 11 | **processed** | changed by people to make it more useful | Ground wattleseed is a **processed** material. |
+| 12 | **property** | a feature of a material, such as how hard it is | Hardness is one **property** of a raw wattle seed. |
+| 13 | **colonisation** | when people from another country take over land | After British **colonisation**, large areas of land were cleared for farms. |
+| 14 | **archaeologist** | a scientist who studies things people left long ago | An **archaeologist** can learn about the past from an old grindstone. |
+| 15 | **harvest** | to gather seeds or crops when they are ready | Some Aboriginal businesses **harvest** and sell wattleseed. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** temperature · harvest · procedure · knowledge · equipment · knead · brittle · ingredient · millilitre · processed · centimetre
+>
+> On Friday, our class followed a (1) __________ to make wattleseed pikelets. First, we checked that every (2) __________ was on the bench: self-raising flour, an egg, milk, sugar and a little ground wattleseed. Then we set out the (3) __________: a bowl, a whisk, measuring spoons and a jug marked in mL, which is short for (4) __________. Our teacher had bought the wattleseed from an Aboriginal business. People there (5) __________ seeds only from kinds of wattle that are safe to eat. The seeds had already been roasted until they were dark and (6) __________, then ground into a fine powder, so they were now a (7) __________ material. We did not need to (8) __________ anything, because pikelet batter is runny, not a dough. An adult kept the frying pan at a medium (9) __________ so the pikelets would not burn. Each pikelet rose until it was about one (10) __________ thick. We also learnt that the (11) __________ of which wattles are safe has been passed down by Aboriginal peoples for thousands of years.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| knead | | | | |
+| knowledge | | | | |
+| centimetre | | | | |
+| millilitre | | | | |
+| temperature | | | | |
+| ingredient | | | | |
+| procedure | | | | |
+| equipment | | | | |
+| brittle | | | | |
+| natural | | | | |
+| processed | | | | |
+| property | | | | |
+| colonisation | | | | |
+| archaeologist | | | | |
+| harvest | | | | |
+
+---
+
 ## ⚡ Fast-finisher bank ⏱ ~35 min
 *Keep going! ⭐⭐⭐⭐ = very challenging.*
 

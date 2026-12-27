@@ -113,3 +113,9 @@ li.tick .box { display: inline-block; width: 11px; height: 11px; border: 1.5px s
 /* Word list sheet: section heading straight after the masthead */
 .doc-wl main h2:first-child { margin-top: 4px; }
 main h2.wl { background: #374151; }
+/* Word list sheet: compact word table so the list + cloze + LSCWC fit on 2 pages */
+.doc-wl table { font-size: 9pt; margin: 6px 0; }
+.doc-wl th, .doc-wl td { padding: 3px 6px; }
+.doc-wl blockquote { margin: 6px 0; padding: 6px 12px; }
+.doc-wl td { height: calc(var(--line) * 0.85); }
+body.year-03.doc-wl table, body.year-02.doc-wl table { font-size: 10.5pt; }

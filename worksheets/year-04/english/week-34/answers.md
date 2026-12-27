@@ -134,6 +134,14 @@ Twenty minutes later, the three of them were rolling along the road again. As th
 28. e.g. *"We're not going anywhere," Jai said firmly. "People find you faster if you stay still." / My stomach twisted. It was all my fault. Then I spotted a tall, chunky pillar. / "What if I climb that one?" I asked. "I'd be able to see the car park."* Check: first person (*I, my*), Ella's feelings shown, new paragraph per speaker, punctuation inside the marks.
 29. *"Next time," she said, "I'll take my photos from the track."* Ella's own words show she has learnt, so the reader works it out for themselves. It is less "preachy" than a narrator telling us the lesson, and it ends on a hopeful, realistic note.
 
+### Word List
+**Cloze:** (1) whispered (2) pinnacle (3) limestone (4) weather (5) erode (6) fragile (7) climb (8) dusk (9) crouching (10) admitted (11) torchlight (12) whistle
+*Not used in the cloze:* custodian, dialogue, resolution.
+
+**Usage notes:**
+- *weather* (verb, to wear rock away; noun, rain and sunshine) is a homophone of *whether*. Weathering breaks rock down where it stands; erosion carries the pieces away.
+- Silent letters: *whis**t**le*, *clim**b***, *tor**ch**l**igh**t*. *admit* → *admitted*: double the *t* before *-ed* (short vowel, stressed last syllable). *dialogue* ends in *-gue*. *Custodian* takes a capital in *Traditional Custodians*.
+
 ---
 
 ## Fast-finisher bank

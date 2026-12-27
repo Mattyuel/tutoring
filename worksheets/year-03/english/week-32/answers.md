@@ -91,6 +91,15 @@
 
 **Marking notes:** orientation (when, where, who) · events in order with time words · a correct **why** (heat moves from hot to cold; conductor vs insulator) · ≥2 *because / so / as a result* · past tense throughout · sentence punctuation. Pick **one** spelling (ideally an *-ed* word) to correct together rather than marking every error.
 
+### Word List
+**How to run it:** read the 15 words and meanings together, and have her say each sentence aloud. She does the cloze on her own, then Look · Say · Cover · Write · Check for any words she missed. Test the list in next week's warm-up.
+
+**Cloze answers:** (1) scorching · (2) touched · (3) heated · (4) conductor · (5) thermometer · (6) temperature · (7) frozen · (8) wrapped · (9) insulator · (10) melted
+
+**Usage notes:**
+- **Rules for -ed:** *dripped*, *wrapped* and *trapped* double the last letter (short vowel + one consonant); *dried* changes **y** to **i**. *Melted* and *heated* end in /id/ because the base word ends in **t**.
+- **Tricky spellings:** *thermometer* (therm + o + meter: "therm" means heat) and *temperature* (say all four parts: tem-per-a-ture). *Frozen* is the irregular past form of *freeze* (not *freezed*). Science words: *conductor* and *insulator* both end in **or**.
+
 ---
 
 ## Keep going

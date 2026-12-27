@@ -81,6 +81,15 @@
 
 **Marking notes:** opening answers the question · correct explanation of day **and** night · ≥4 word-bank words · a *because*/*so* reason · sentence punctuation · makes sense when re-read. Pick **one** spelling to correct together rather than marking every error. The diagram should show the Sun, the Earth, the lit/dark halves and a spin arrow, with labels.
 
+### Word List
+**How to run it:** read the 15 words and meanings together, and have her say each sentence aloud. She does the cloze on her own, then Look · Say · Cover · Write · Check for any words she missed. Test the list in next week's warm-up.
+
+**Cloze answers:** (1) planet · (2) sphere · (3) axis · (4) enormous · (5) sunlight · (6) bright · (7) horizon · (8) sunrise · (9) high · (10) sky
+
+**Usage notes:**
+- **Homophones:** *night* / *knight* and *right* / *write* (Part G Q26) sound the same but mean different things; ask her to use each one in a sentence.
+- **Tricky spellings:** in *bright*, *high*, *sunlight* and *midnight* the **gh** is silent. *Sunrise*, *sunlight*, *sunset* and *midnight* are **compound words**: spell them in two parts (sun + rise). Watch for *sphere* (ph says /f/) and *horizon* (one r).
+
 ---
 
 ## Keep going

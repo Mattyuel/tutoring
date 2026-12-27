@@ -413,6 +413,55 @@ Title: ______________________________________________
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: 6 spelling words (silent letters, wh, tch, igh and doubling before -ed) and 9 words from our texts.*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 1 | **whistle** | a small tool you blow to make a loud, high sound | Jai blew three loud blasts on his **whistle**. |
+| 2 | **climb** | to go up something using your hands and feet | Never **climb** the fragile limestone pillars. |
+| 3 | **whispered** | spoke very softly | "Just one more," Ella **whispered**. |
+| 4 | **admitted** | said something true, even though it was hard to say | "I'm not sure which way to go," Ella **admitted**. |
+| 5 | **torchlight** | the light from a torch | A beam of **torchlight** swept across the pillars. |
+| 6 | **crouching** | bending your knees to get low to the ground | Ella was **crouching** in the sand to take a photo. |
+| 7 | **pinnacle** | a tall, thin, pointed pillar of rock | Each limestone **pinnacle** rises out of the yellow sand. |
+| 8 | **limestone** | a fairly soft rock made mostly of lime, often from shells | The Pinnacles are made of **limestone**. |
+| 9 | **fragile** | easily broken | The pillars are **fragile**, so visitors must not lean on them. |
+| 10 | **weather** | to break down or wear away rock where it stands | Rain can slowly **weather** limestone along its cracks. |
+| 11 | **erode** | to carry away loose rock, soil or sand | Strong winds **erode** the loose sand around the pillars. |
+| 12 | **dusk** | the time just after sunset, when the sky darkens | By **dusk**, the sky had faded from gold to grey. |
+| 13 | **custodian** | a person who looks after and protects something | The Yued Noongar people are the Traditional **Custodians** of this Country. |
+| 14 | **dialogue** | the words characters say to each other | Start a new paragraph for each new speaker in **dialogue**. |
+| 15 | **resolution** | the part of a story where the problem is solved | In the **resolution**, a ranger finds the cousins safe. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once.
+
+> **Word bank:** dusk · climb · limestone · torchlight · whispered · fragile · erode · whistle · pinnacle · admitted · weather · crouching
+>
+> "Look at that one!" Noah (1) __________, pointing at a (2) __________ shaped like a giant thumb. He and his grandma were walking among the pillars in Nambung National Park. A sign explained that the pillars are made of (3) __________, a fairly soft rock. Over many thousands of years, rain helped to (4) __________ the rock along its cracks, and the wind began to (5) __________ the loose sand around it. Because the pillars are (6) __________, visitors must never (7) __________ them or lean on them. As (8) __________ fell, the sky turned from orange to pink. Noah was (9) __________ beside the track for one last photo when he realised he could hardly see. "I'm a bit scared," he (10) __________. Grandma switched on her torch, and by its (11) __________ they followed the marked path back to the car park. Noah kept his (12) __________ in his pocket, just in case.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| whistle | | | | |
+| climb | | | | |
+| whispered | | | | |
+| admitted | | | | |
+| torchlight | | | | |
+| crouching | | | | |
+| pinnacle | | | | |
+| limestone | | | | |
+| fragile | | | | |
+| weather | | | | |
+| erode | | | | |
+| dusk | | | | |
+| custodian | | | | |
+| dialogue | | | | |
+| resolution | | | | |
+
+---
+
 ## ⚡ Fast-finisher bank ⏱ ~35 min
 *Keep going! ⭐⭐⭐⭐ = very challenging.*
 
