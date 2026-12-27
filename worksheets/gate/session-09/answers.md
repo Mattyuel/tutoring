@@ -16,6 +16,7 @@
 ## Worksheet (the mock)
 
 ### Reading Comprehension
+
 | Q | Ans | Why it is right | Why the others are wrong |
 |---|---|---|---|
 | 1 | **C** | "released … so that he could hunt them" (¶1) | A, B, E **NIT**; D is a *result* of the release, not the reason (**WP**) |
@@ -90,6 +91,7 @@ I wave back with the apple. I eat it first.
 *Other strong angles:* the note's writer; the lunchbox's point of view; a lost-property officer's report that turns personal; a persuasive "stop being suspicious of kindness" piece. Avoid "bomb scare" plots unless handled with real originality.
 
 ### Quantitative Reasoning
+
 | Q | Ans | Working | Why the others are wrong |
 |---|---|---|---|
 | 1 | **B** | 4 008 − 1 009 = 3 008 − 9 = **2 999** | A, E: borrowing slips; C forgot the 1 000; D off by 100 (**UNIT**) |
@@ -190,6 +192,7 @@ I wave back with the apple. I eat it first.
 **Reading fix-it.** X1 **C** (A, B, D, E: other objects; *straws* is the word in the text, **WP**) · X2 **A** (D **OPP**; B, C, E don't fit "water is ___ where it lives") · X3 **B** (A is the grooves' job, **TBI/WP**; C, D, E **NIT**) · X4 **C** (colour change is never mentioned, **NIT**) · X5 **E** (*just as specialised* = as unusual as its drinking method in paragraph 2) · X6 **D** ("every predator" is **EXT**: the text says *may*) · X7 **A** (B, C, E **NIT**; D: birds are one detail) · X8 **B** (the paragraph covers diet and defence).
 
 **Quantitative fix-it.**
+
 | Q | Ans | Working · distractors |
 |---|---|---|
 | X9 | **B** | ¾ of 120 = 90; ⅖ of 90 = **36** · E stopped at 90 (**PC**); C, A, D slips |

@@ -529,6 +529,7 @@ Fill each gap with a word from the list. Use each word only once. **Challenge:**
 > In the space gallery, we watched a film of a meteor, (5) __________ with heat, tracing a curved (6) __________ across the night sky. "A rare (7) __________," the narrator said, "but small grains of space dust (8) __________ on Earth every single day." The weather room was darker: a screen showed (9) __________ storm clouds and the (10) __________ wind of a cyclone. Last came a gallery about voting. We learned that in a (11) __________ every voter answers the same question, and that you must be 18 to be (12) __________ to vote. We still argued about that all the way home.
 
 ### Look · Say · Cover · Write · Check
+
 | Word | Write it | ✓ | Write it again | ✓ |
 |---|---|---|---|---|
 | photosynthesis | | | | |
