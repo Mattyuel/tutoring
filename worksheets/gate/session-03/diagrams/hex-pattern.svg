@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 105" width="540" height="105" font-family="Inter, Arial, sans-serif">
+<rect width="540" height="105" fill="#fff"/>
+<polygon points="93.9,58.0 80.0,66.0 66.1,58.0 66.1,42.0 80.0,34.0 93.9,42.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<text x="80" y="94" text-anchor="middle" font-size="13" fill="#1a1a1a">1 hexagon: 6 sticks</text>
+<polygon points="253.9,58.0 240.0,66.0 226.1,58.0 226.1,42.0 240.0,34.0 253.9,42.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="281.6,58.0 267.7,66.0 253.9,58.0 253.9,42.0 267.7,34.0 281.6,42.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<text x="254" y="94" text-anchor="middle" font-size="13" fill="#1a1a1a">2 hexagons: 11 sticks</text>
+<polygon points="423.9,58.0 410.0,66.0 396.1,58.0 396.1,42.0 410.0,34.0 423.9,42.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="451.6,58.0 437.7,66.0 423.9,58.0 423.9,42.0 437.7,34.0 451.6,42.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="479.3,58.0 465.4,66.0 451.6,58.0 451.6,42.0 465.4,34.0 479.3,42.0" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round"/>
+<text x="438" y="94" text-anchor="middle" font-size="13" fill="#1a1a1a">3 hexagons: 16 sticks</text>
+</svg>
