@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" font-family="Inter, Arial, sans-serif">
+<rect width="300" height="200" fill="#ffffff"/>
+<line x1="150" y1="100" x2="228.0" y2="100.0" stroke="#1a1a1a" stroke-width="2.4"/>
+<line x1="150" y1="100" x2="102.0" y2="38.5" stroke="#1a1a1a" stroke-width="2.4"/>
+<line x1="150" y1="100" x2="88.5" y2="148.0" stroke="#1a1a1a" stroke-width="2.4"/>
+<line x1="150" y1="100" x2="175.4" y2="173.8" stroke="#1a1a1a" stroke-width="2.4"/>
+<circle cx="150" cy="100" r="3.5" fill="#1a1a1a"/>
+<text x="164.9" y="74.4" text-anchor="middle" font-size="14" font-weight="600" fill="#1a1a1a">128°</text>
+<polygon points="150,100 141.4,89.0 130.3,97.6 139.0,108.6" fill="none" stroke="#1a1a1a" stroke-width="1.4" stroke-linejoin="round"/>
+<text x="140.3" y="137.6" text-anchor="middle" font-size="14" font-weight="600" fill="#1a1a1a">x</text>
+<text x="177.7" y="124.7" text-anchor="middle" font-size="14" font-weight="600" fill="#1a1a1a">x</text>
+<text x="292" y="192" text-anchor="end" font-size="12" font-weight="400" fill="#1a1a1a" font-style="italic">not to scale</text>
+</svg>
