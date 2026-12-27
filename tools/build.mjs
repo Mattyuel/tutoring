@@ -42,6 +42,10 @@ const SPLIT_RE = /^## ⚡ (Fast-finisher bank|Keep going)/m;
 // The weekly Spelling & Vocabulary list (`## 📝 Word List`) also prints as its own sheet.
 const WORDLIST_RE = /^## 📝 Word List/m;
 const SUBJECTS = { maths: { code: 'MA', label: 'Mathematics' }, english: { code: 'EN', label: 'English' } };
+// GATE / ASET holiday program: worksheets/gate/session-NN/ -> ID GATE-S01-WS.
+// Longer home sets (chosen by the family) and distractor-by-distractor answer keys get larger caps.
+const GATE = { code: 'GT', label: 'GATE · ASET prep', sessions: 9, perWeek: 3 };
+const PAGE_CAP_GATE = { ...PAGE_CAP, HW: 6, AK: 14 };
 
 function collect(p) {
   const abs = path.resolve(ROOT, p);
@@ -56,6 +60,7 @@ function collect(p) {
 function describe(file, override = {}) {
   // worksheets/year-08/maths/week-01/worksheet.md
   const rel = path.relative(ROOT, file).split(path.sep);
+  if (rel[1] === 'gate') return describeGate(file, rel, override);
   const [, yearDir, subjectDir, weekDir, name] = rel;
   const year = yearDir.replace('year-', '');
   const week = weekDir.replace('week-', '');
@@ -65,6 +70,19 @@ function describe(file, override = {}) {
   const rev = createHash('sha1').update(src).digest('hex').slice(0, 6);
   const id = `Y${year}-${subject.code}-W${week}-${doc.code}`;
   return { file, rel: rel.join('/'), year, week, subject, doc, src, rev, id };
+}
+
+function describeGate(file, rel, override) {
+  // worksheets/gate/session-01/worksheet.md
+  const [, , sessionDir, name] = rel;
+  const session = sessionDir.replace('session-', '');
+  const doc = override.doc || DOC_TYPES[path.basename(name, '.md')];
+  const src = override.src ?? fs.readFileSync(file, 'utf8');
+  const rev = createHash('sha1').update(src).digest('hex').slice(0, 6);
+  const n = Number(session);
+  const chip = `Session ${n} of ${GATE.sessions} · Week ${Math.ceil(n / GATE.perWeek)}`;
+  return { file, rel: rel.join('/'), year: '06', yearLabel: 'Year 5–6', week: session, weekChip: chip,
+    subject: GATE, doc, src, rev, id: `GATE-S${session}-${doc.code}`, gate: true };
 }
 
 function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
@@ -107,9 +125,9 @@ function toHtml(meta) {
   <header class="masthead">
     <div class="brandbar">
       <span class="brand">${esc(BRAND.name)}</span>
-      <span class="chip year">Year ${Number(meta.year)}</span>
+      <span class="chip year">${meta.yearLabel || `Year ${Number(meta.year)}`}</span>
       <span class="chip subject">${meta.subject.label}</span>
-      <span class="chip week">Term ${Math.ceil(Number(meta.week) / 10)} · Week ${(Number(meta.week) - 1) % 10 + 1}</span>
+      <span class="chip week">${meta.weekChip || `Term ${Math.ceil(Number(meta.week) / 10)} · Week ${(Number(meta.week) - 1) % 10 + 1}`}</span>
       <span class="chip doctype">${meta.doc.label}</span>
       <span class="docid"><span class="idlabel">ID</span> ${meta.id}<span class="rev">rev ${meta.rev}</span></span>
     </div>
@@ -153,7 +171,7 @@ function toHtml(meta) {
 <base href="${base}"><title>${meta.id} — ${esc(title.replace(/<[^>]+>/g, ''))}</title>
 <style>:root{--accent:${BRAND.colours[meta.subject.code]};--accent-soft:${BRAND.colours[meta.subject.code + '_soft']};}</style>
 <style>${CSS}</style></head>
-<body class="doc-${meta.doc.code.toLowerCase()} year-${meta.year}">${header}<main>${body}</main></body></html>`;
+<body class="doc-${meta.doc.code.toLowerCase()} year-${meta.year}${meta.gate ? ' gate' : ''}">${header}<main>${body}</main></body></html>`;
 }
 
 // createRequire so a globally installed playwright also resolves
@@ -209,7 +227,7 @@ for (const meta of jobs) {
   if (keepHtml) fs.copyFileSync(htmlPath, path.join(outDir, `${meta.id}.html`));
   fs.unlinkSync(htmlPath);
   const pages = countPages(out);
-  const cap = PAGE_CAP[meta.doc.code];
+  const cap = (meta.gate ? PAGE_CAP_GATE : PAGE_CAP)[meta.doc.code];
   const warn = cap && pages > cap ? `  ⚠ over the ${cap}-page cap` : '';
   console.log(`✔ ${meta.id}  rev ${meta.rev}  ${pages} pp${warn}  →  ${path.relative(ROOT, out)}`);
 }

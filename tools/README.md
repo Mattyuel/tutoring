@@ -25,6 +25,12 @@ Y08-MA-W01-WS  rev 2d50fd
 └── year level
 ```
 
+**GATE holiday program** (`worksheets/gate/session-NN/`) uses `GATE-S01-WS` (`-WL`, `-EX`, `-HW`,
+`-AK`), with masthead chips *Year 5–6 · GATE · ASET prep · Session N of 9 · Week W*, the `GT`
+colour in `brand.json`, Year 4 print sizes (`body.year-06.gate`), and caps HW 6 · AK 14
+(`PAGE_CAP_GATE`): longer home sets and distractor-by-distractor answer keys. Output:
+`dist/gate/session-NN/`.
+
 So a printed sheet can always be matched to the exact source version (`git log -S` or compare the rev to a rebuild).
 
 ## What the pass does
@@ -38,6 +44,14 @@ So a printed sheet can always be matched to the exact source version (`git log -
 - `## …Challenge`, `## …Connections` / `### …Connections`, `## …Fast-finisher` headings get distinct colours; the Fast-finisher bank starts on a new page.
 - Diagrams: any `![caption](diagrams/name.svg)` is embedded with its caption.
 - Footer on every page: brand · ID · rev · page X of Y.
+
+## Abstract-reasoning diagrams (GATE)
+`tools/gate_ar.py` draws greyscale puzzles: `sequence`, `matrix`, `odd_one_out`, `analogy`,
+`figure_row`, built from `Item(kind, x, y, r, fill, rot, flip)` marks in a 100 × 100 cell (fills:
+white, light, mid, dark, hatch, cross, dots). Each session keeps a `diagrams/make.py` (run it from
+the repo root: `python3 worksheets/gate/session-NN/diagrams/make.py`) that builds the SVGs and calls
+`check_unique(answer, options, 'C')`, which compares what is *drawn* (so a square turned 90° counts as
+the same figure) and fails if the intended answer isn't the only match or two options look alike.
 
 Branding (name, footer text, colours) lives in `brand.json`; layout in `worksheet.css`.
 

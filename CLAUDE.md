@@ -26,6 +26,13 @@ work pitched *at or above* year level, never below.
   lots of drawing and circling. Largest print (12.5 pt, 11 mm lines; `<!-- write:N -->` = 15 mm
   handwriting lines). Follows the style guide's *Year 2 Maths* section. Tutoring starts at **Week 1** (runs in
   order, independent of the other tracks); earlier weeks are **not** assumed mastered (warm-ups are diagnostic).
+- **GATE holiday program** (`programs/gate-holiday.md`, `curriculum/gate-aset.md`, `worksheets/gate/session-NN/`):
+  9 × 90-min sessions (3 weeks × 3, January 2027) preparing a Year 6 student for WA's **ASET** (Reading
+  Comprehension, Communicating Ideas in Writing, Quantitative Reasoning, Abstract Reasoning), expected
+  Term 1 2027. Sessions run in order, independent of the week numbers; skill lessons → timed mixed
+  practice → full mock (Session 9). Longer home sets (~45 min, cap 6 pp). Original material only (never
+  imitate real ASET or commercial items). Abstract-reasoning SVGs are drawn with `tools/gate_ar.py`
+  from each session's `diagrams/make.py`, which asserts each answer is unique. Next to write: see the program's status column.
 
 ## Route the request → read these docs first
 
@@ -39,9 +46,11 @@ work pitched *at or above* year level, never below.
 | Reading passages, images, reference facts, reusable texts | `materials/README.md` | `materials/` |
 | Homework or answer keys | `templates/style-guide.md` (Homework & Answers sections) | same `week-NN/` folder as the worksheet |
 | Diagrams for a worksheet | `templates/style-guide.md` (Diagrams section), existing `worksheets/**/diagrams/*.svg` for style | `worksheets/year-XX/<subject>/week-NN/diagrams/` |
+| The GATE / ASET holiday program (sessions, test info) | `curriculum/gate-aset.md`, `programs/gate-holiday.md`, the previous session in `worksheets/gate/`, `templates/style-guide.md` | `worksheets/gate/session-NN/` (IDs `GATE-S01-WS`…) |
 | Printing / PDFs / branding / document IDs | `tools/README.md` | run `node tools/build.mjs`, output in `dist/` |
 
 `XX` is the two-digit year level (`02`, `03`, `04`, `08`). `<subject>` is `maths` or `english`.
+The GATE program is the exception: `worksheets/gate/session-NN/` (no year or subject folder).
 
 ## Repository map
 
@@ -50,6 +59,7 @@ curriculum/   WA Curriculum (SCSA) summaries per year level, all learning areas
 programs/     40-week full-year scope & sequence per year + subject (the "spine")
 templates/    Style guide + Markdown templates for worksheets, homework, answers, notes
 worksheets/   Finished work: year-XX/<subject>/week-NN/{worksheet,homework,answers}.md + diagrams/
+              (GATE program: gate/session-NN/, same three files)
 tools/        Publish pass: build.mjs (Markdown → branded A4 PDF with unique IDs), CSS, brand
 dist/         Generated PDFs (rebuild, don't hand-edit)
 students/     Per-student notes (private — keep this repo private)
