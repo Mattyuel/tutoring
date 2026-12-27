@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280" width="440" height="280" font-family="Inter, Arial, sans-serif">
+<rect width="440" height="280" fill="#fff"/>
+<rect x="10" y="228" width="380" height="12" fill="#e6e6e6"/><line x1="10" y1="228" x2="390" y2="228" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="60" y1="228" x2="227.4" y2="28.5" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="8 5"/>
+<line x1="300" y1="228" x2="227.4" y2="28.5" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="8 5"/>
+<path d="M117.4,22.5 L221.4,28.5" stroke="#9a9a9a" stroke-width="7" stroke-linecap="round"/>
+<circle cx="227.4" cy="28.5" r="9" fill="#262626"/>
+<text x="243.4" y="34.5" font-size="18" font-weight="700" fill="#1a1a1a">F (fireball)</text>
+<rect x="46" y="212" width="28" height="16" rx="2" fill="#262626"/><circle cx="60" cy="220" r="4.5" fill="#fff"/>
+<text x="60" y="260" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">Camera 1</text>
+<path d="M100.0,228.0 A40,40 0 0 0 85.7,197.4" fill="none" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="120" y="216" text-anchor="middle" font-size="17" fill="#1a1a1a">50°</text>
+<rect x="286" y="212" width="28" height="16" rx="2" fill="#262626"/><circle cx="300" cy="220" r="4.5" fill="#fff"/>
+<text x="300" y="260" text-anchor="middle" font-size="17" font-weight="700" fill="#1a1a1a">Camera 2</text>
+<path d="M260.0,228.0 A40,40 0 0 1 286.3,190.4" fill="none" stroke="#1a1a1a" stroke-width="1.8"/>
+<text x="240" y="216" text-anchor="middle" font-size="17" fill="#1a1a1a">70°</text>
+<text x="180" y="262" text-anchor="middle" font-size="14" fill="#333">← far apart →</text>
+<text x="434" y="272" text-anchor="end" font-size="13" fill="#555">not to scale</text></svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 542 154" width="542" height="154" font-family="Inter, Arial, sans-serif">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a1a1a" stroke-width="2.2"/></pattern>
+<pattern id="xhatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><path d="M0 0V8M0 0H8" stroke="#1a1a1a" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="1.7" fill="#1a1a1a"/></pattern>
+</defs>
+<rect width="542" height="154" fill="#ffffff"/>
+<rect x="10" y="8.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="33.0" cy="31.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="56" y="8.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="76.5" cy="31.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="81.5" cy="31.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="102" y="8.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="119.9" cy="31.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="125.0" cy="31.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="130.1" cy="31.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="10" y="54.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="30.5" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="35.5" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="56" y="54.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="76.5" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="81.5" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="102" y="54.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="117.4" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="122.5" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="127.5" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="132.6" cy="77.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="10" y="100.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="27.9" cy="123.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="33.0" cy="123.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<circle cx="38.1" cy="123.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="56" y="100.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="79.0" cy="123.0" r="1.8" fill="#1a1a1a" stroke="none"/>
+<rect x="102" y="100.0" width="46" height="46" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<text x="125.0" y="129.44" text-anchor="middle" font-size="21" font-weight="800" fill="#1a1a1a">?</text>
+<line x1="166" y1="8" x2="166" y2="146" stroke="#bdbdbd" stroke-width="1.4"/>
+<rect x="184" y="36.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="200.5" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="209.5" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="218.5" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="227.5" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<text x="214.0" y="116.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">A</text>
+<rect x="256" y="36.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="277.0" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="286.0" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="295.0" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<text x="286.0" y="116.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">B</text>
+<rect x="328" y="36.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="353.5" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="362.5" cy="66.0" r="3.0" fill="#1a1a1a" stroke="none"/>
+<text x="358.0" y="116.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">C</text>
+<rect x="400" y="36.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="421.0" cy="61.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="430.0" cy="61.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="439.0" cy="61.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="425.5" cy="70.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="434.5" cy="70.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<text x="430.0" y="116.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">D</text>
+<rect x="472" y="36.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<circle cx="493.0" cy="61.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="502.0" cy="61.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="511.0" cy="61.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="493.0" cy="70.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="502.0" cy="70.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<circle cx="511.0" cy="70.5" r="3.0" fill="#1a1a1a" stroke="none"/>
+<text x="502.0" y="116.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">E</text>
+</svg>
