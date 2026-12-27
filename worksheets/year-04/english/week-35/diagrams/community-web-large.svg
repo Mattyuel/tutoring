@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="700" height="520" fill="#ffffff"/>
+<defs><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#9a9a9a" stroke-width="2"/></pattern></defs>
+<line x1="350" y1="262" x2="350.0" y2="72.0" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="262" x2="566.5" y2="167.0" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="262" x2="566.5" y2="357.0" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="262" x2="350.0" y2="452.0" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="262" x2="133.5" y2="357.0" stroke="#333" stroke-width="2"/>
+<line x1="350" y1="262" x2="133.5" y2="167.0" stroke="#333" stroke-width="2"/>
+<ellipse cx="350.0" cy="72.0" rx="118" ry="58" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="350.0" y="48.0" text-anchor="middle" font-weight="700" font-size="14" fill="#1a1a1a">Family</text>
+<line x1="262.0" y1="78.0" x2="438.0" y2="78.0" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="262.0" y1="102.0" x2="438.0" y2="102.0" stroke="#9a9a9a" stroke-width="1"/>
+<ellipse cx="566.5" cy="167.0" rx="118" ry="58" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="566.5" y="143.0" text-anchor="middle" font-weight="700" font-size="14" fill="#1a1a1a">School</text>
+<line x1="478.5" y1="173.0" x2="654.5" y2="173.0" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="478.5" y1="197.0" x2="654.5" y2="197.0" stroke="#9a9a9a" stroke-width="1"/>
+<ellipse cx="566.5" cy="357.0" rx="118" ry="58" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="566.5" y="333.0" text-anchor="middle" font-weight="700" font-size="14" fill="#1a1a1a">Club or team</text>
+<line x1="478.5" y1="363.0" x2="654.5" y2="363.0" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="478.5" y1="387.0" x2="654.5" y2="387.0" stroke="#9a9a9a" stroke-width="1"/>
+<ellipse cx="350.0" cy="452.0" rx="118" ry="58" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="350.0" y="428.0" text-anchor="middle" font-weight="700" font-size="13" fill="#1a1a1a">Cultural or faith community</text>
+<line x1="262.0" y1="458.0" x2="438.0" y2="458.0" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="262.0" y1="482.0" x2="438.0" y2="482.0" stroke="#9a9a9a" stroke-width="1"/>
+<ellipse cx="133.5" cy="357.0" rx="118" ry="58" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="133.5" y="333.0" text-anchor="middle" font-weight="700" font-size="14" fill="#1a1a1a">Neighbourhood</text>
+<line x1="45.5" y1="363.0" x2="221.5" y2="363.0" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="45.5" y1="387.0" x2="221.5" y2="387.0" stroke="#9a9a9a" stroke-width="1"/>
+<ellipse cx="133.5" cy="167.0" rx="118" ry="58" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<ellipse cx="133.5" cy="167.0" rx="118" ry="58" fill="none" stroke="#1a1a1a" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="133.5" y="143.0" text-anchor="middle" font-weight="700" font-size="13" fill="#1a1a1a">Another group: ________</text>
+<line x1="45.5" y1="173.0" x2="221.5" y2="173.0" stroke="#9a9a9a" stroke-width="1"/>
+<line x1="45.5" y1="197.0" x2="221.5" y2="197.0" stroke="#9a9a9a" stroke-width="1"/>
+<circle cx="350" cy="262" r="62" fill="#262626" stroke="#1a1a1a" stroke-width="2"/>
+<text x="350" y="254" text-anchor="middle" font-weight="800" font-size="16" fill="#ffffff">Name:</text>
+<line x1="308" y1="282" x2="392" y2="282" stroke="#ffffff" stroke-width="1.5"/>
+<text x="688" y="510" text-anchor="end" font-size="12" font-style="italic" fill="#333">One person, many groups</text>
+</svg>

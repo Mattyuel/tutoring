@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210" width="700" height="210" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="700" height="210" fill="#ffffff"/>
+<text x="40" y="58" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Strip 1</text>
+<rect x="90" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="148" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="206" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="264" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="322" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="380" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="438" y="30" width="58" height="50" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="496" y="30" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="554" y="30" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="612" y="30" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="90" y="100" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">0</text>
+<text x="670" y="100" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">1 whole</text>
+<text x="40" y="153" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">Strip 2</text>
+<rect x="90" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="148" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="206" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="264" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="322" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="380" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="438" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="496" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="554" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="612" y="125" width="58" height="50" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="90" y="195" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">0</text>
+<text x="670" y="195" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">1 whole</text>
+</svg>
