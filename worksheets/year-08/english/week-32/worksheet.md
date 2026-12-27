@@ -406,6 +406,57 @@ Which is most accurate? How do the other two mislead? In Report 3, what does the
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: Tier 2 and Tier 3 words from the free-press text, the North Beach reports, the opinion column and the poem. Tricky letter strings to watch: **-cracy** (democracy), **-ence** not *-ance* (independence, prominence), **-ible** (accessible), **rr** (corruption), **-our-** (journalist), **-sion** (erosion), **-tion** (constitution, consultation).*
+
+| # | Word | Root/origin | Meaning | Use it in a sentence |
+|---|---|---|---|---|
+| 1 | **democracy** | Greek *dēmos*, the people + *-kratia*, rule or power | a system of government in which citizens choose their leaders, usually by voting | In a **democracy**, voters need accurate news to judge the people they elect. |
+| 2 | **constitution** | Latin *constituere*, to set up or establish | the set of basic rules that sets up a country's system of government | Australia's **Constitution** contains no written guarantee of a free press. |
+| 3 | **implied** | Latin *implicare*, to fold in or entwine | not stated in words, but following logically from what is stated | The High Court found that a freedom of political communication is **implied** by the Constitution. |
+| 4 | **defamation** | Latin *diffamare*, to spread an evil report (*dis-* + *fama*, report, reputation) | publishing something untrue that damages a person's reputation | A newspaper can be sued for **defamation** if it publishes false claims that harm someone's good name. |
+| 5 | **independence** | Latin *in-*, not + *dependere*, to hang from | freedom from control by another person or group | The ABC and SBS operate under laws designed to protect their editorial **independence**. |
+| 6 | **journalist** | French *journal*, from Latin *diurnalis*, daily | a person who gathers, checks and reports news | A careful **journalist** attributes every claim to a named source. |
+| 7 | **corruption** | Latin *corrumpere*, to break up, spoil (*com-* + *rumpere*, to break) | dishonest or illegal behaviour by people in power, often for personal gain | Reports of police **corruption** in Queensland helped prompt the Fitzgerald Inquiry. |
+| 8 | **framing** | Old English *framian*, to be useful, make progress (the source of *frame*) | the way choices about what to include and stress make a story seem to be about one thing rather than another | The **framing** of Report 1 turns a council decision into a story of conflict with residents. |
+| 9 | **prominence** | Latin *prominere*, to jut out | the state of being easy to notice or given importance | Report 3 gives the Shire President's view **prominence** by quoting her in the second paragraph. |
+| 10 | **bias** | French *biais*, a slant or slope | a slant that favours one side or view over others, often unfairly | Choosing quotes from only one side of a debate is a common source of **bias**. |
+| 11 | **erosion** | Latin *erodere*, to gnaw away (*e-*, away + *rodere*, to gnaw) | the gradual wearing away of land by water, wind or ice | Shire surveys show that **erosion** moved the front of the dune back about 12 metres between 2010 and 2025. |
+| 12 | **advocate** | Latin *advocare*, to call to one's aid (*ad-*, to + *vocare*, to call) | *(noun)* a person who publicly supports a cause or speaks for a group | As a disability **advocate**, Sam Okafor spoke up for people who use the ACROD bays. |
+| 13 | **consultation** | Latin *consultare*, to discuss or take advice | the process of asking people for their views before making a decision | The Shire's **consultation** received 412 written submissions about the car park. |
+| 14 | **accessible** | Latin *accedere*, to come near (*ad-*, to + *cedere*, to go) | able to be reached, entered or used, including by people with a disability | Keeping a drop-off zone at the beach entrance helps keep North Beach **accessible**. |
+| 15 | **perspective** | Latin *perspicere*, to look through (*per-* + *specere*, to look) | a particular point of view from which something is seen or told | The poem tells the story from the **perspective** of the dune itself. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once. **Challenge:** cover the word bank and try without it first. *(The Tuart Bay story is fictional.)*
+
+> **Word bank:** erosion · implied · perspective · democracy · accessible · journalist · constitution · advocate · prominence · independence · framing · defamation
+>
+> In a (1) __________, citizens need reliable information before they vote. Australia's (2) __________ has no written guarantee of free speech, but since 1992 the High Court has held that a freedom of political communication is (3) __________ by it. That freedom has limits: someone who publishes damaging falsehoods about a person can still be sued for (4) __________. Public broadcasters are expected to keep their editorial (5) __________ from the government that funds them.
+>
+> In the fictional town of Tuart Bay, a council vote to close a beach car park because of dune (6) __________ was reported in three very different ways. One report gave a café owner's complaint the most (7) __________; another quoted a coastal scientist first. Each (8) __________ made choices about which facts to include and in what order, and the pattern of those choices, the (9) __________ of the story, shaped what readers thought the story was about. A local disability (10) __________ said that keeping parking bays and a drop-off zone at the beach entrance would help the beach stay (11) __________. A careful reader compares several accounts, notices whose voices are missing, and asks how the story would look from a different (12) __________.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| democracy | | | | |
+| constitution | | | | |
+| implied | | | | |
+| defamation | | | | |
+| independence | | | | |
+| journalist | | | | |
+| corruption | | | | |
+| framing | | | | |
+| prominence | | | | |
+| bias | | | | |
+| erosion | | | | |
+| advocate | | | | |
+| consultation | | | | |
+| accessible | | | | |
+| perspective | | | | |
+
+---
+
 ## ⚡ Fast-finisher bank ⏱ ~35 min
 *Work through in order. ⭐⭐⭐⭐ = Year 9–10 level.*
 

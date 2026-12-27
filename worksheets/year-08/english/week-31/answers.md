@@ -80,6 +80,17 @@
 21. Choices that shape the view: the order puts *No serious injuries* in the lead and ends the official section with the Shire President's positive quote, framing the response as a success; the vivid freight-train simile from Tom Walsh adds drama; official sources outnumber residents; the criticism about storm-surge information is unattributed (*some residents*) and placed after the Shire President. Strong answers conclude that it is still **fair** because claims are attributed, figures are exact, criticism is included and the reader can judge — objectivity is a matter of degree.
 22. In Report A the agent is either unknown or obvious (no injuries reported *to authorities*), the claim is factual and time-limited, and nothing is being blamed. In Report B ¶6 the passive hides the people making an accusation and the people being accused, so it insinuates blame without evidence.
 
+### Word List
+**Cloze answers:** (1) meteorology (2) cyclone (3) monsoonal (4) catchment (5) infrastructure (6) evacuate (7) humidity (8) catastrophic (accept *Catastrophic*, as the name of the rating) (9) volunteer (10) objective (11) attribution (12) sensationalise
+*Not used in the cloze:* hazard, emergency, omission.
+
+**Usage and spelling notes**
+- **meteorology** is often misspelt *meterology*: say all five syllables, *me-te-or-ol-o-gy*. It shares its Greek root *meteōron* (a thing high in the air) with *meteor*.
+- **omission** comes from *omit*: one *m*, double *s* (compare *admit → admission*). **attribution** keeps the double *t* of *attribute*.
+- **sensationalise**: use the Australian *-ise* ending (*-ize* is American). *Sensational* (shocking, exciting) and *sensitive* are not interchangeable.
+- **objective** (based on checkable facts) is the opposite of **subjective** (based on personal feelings). As a noun, *objective* also means a goal, so check which sense is meant.
+- **hazard / disaster** (see ¶1 and Part E): a hazard is what *could* cause harm; it becomes a disaster only when it meets exposed, unprepared people.
+
 ---
 
 ## Fast-finisher bank — answers & marking notes

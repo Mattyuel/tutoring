@@ -92,6 +92,17 @@ Missing: **Sam Okafor** and **Ben Carter**. Both have mixed or satisfied views t
 23. Framing in Report 2 (any two): the headline metaphor *steps back from the edge* and *save*; leading with erosion; the photo of collapsed bitumen; two supportive named experts against unnamed "some residents"; opposition placed low (¶6); vague *Experts say* in ¶7; the 5–4 vote and 240 opposed submissions left out. Bias we agree with is harder to see because it matches what we already believe (**confirmation bias**): it feels like "just the facts", so we don't question it, while bias against our view stands out as unfair.
 24. e.g. *True sentences can still build a false impression, because bias lies in which facts are chosen, how they are ordered and what is left out. Report 1 never mentions the 12 metres of erosion or the ACROD bays, so its accurate sentences add up to a council acting without reason.*
 
+### Word List
+**Cloze answers:** (1) democracy (2) Constitution (capital *C* when it names Australia's Constitution) (3) implied (4) defamation (5) independence (6) erosion (7) prominence (8) journalist (9) framing (10) advocate (11) accessible (12) perspective
+*Not used in the cloze:* corruption, bias, consultation.
+
+**Usage and spelling notes**
+- **independence** and **prominence** end in *-ence*, not *-ance* (compare *independent*, *prominent*: the *e* in the adjective carries over). **accessible** ends in *-ible* and has *cc* and *ss*.
+- **bias** is the noun; the adjective is **biased** (*a biased report*, not *a bias report*). The verb *to bias* also gives *biased*.
+- **advocate** is pronounced differently as a noun (*AD-vo-kut*, a person) and a verb (*AD-vo-kate*, to argue for), but it is spelt the same way.
+- **implied / inferred:** a writer or text *implies* (suggests without saying), while a reader *infers* (works it out). The Constitution *implies* the freedom; the High Court *inferred* it.
+- **defamation** comes from *defame*: the *e* is dropped before *-ation*.
+
 ---
 
 ## Fast-finisher bank: answers and marking notes

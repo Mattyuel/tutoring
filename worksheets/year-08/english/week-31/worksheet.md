@@ -293,6 +293,57 @@ Which of the 5Ws + H is **not** answered, and why is that acceptable in a first 
 
 ---
 
+## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
+*This week's 15 words: Tier 2 and Tier 3 words from the hazards text and the news reports. Tricky letter strings to watch: **-eo-** and **-ology** (meteorology), **ph** (catastrophic), **y** for /ai/ (cyclone), **-ency** (emergency), **-eer** (volunteer), **tt** (attribution), **one m, two s** (omission), **-ise** (sensationalise).*
+
+| # | Word | Root/origin | Meaning | Use it in a sentence |
+|---|---|---|---|---|
+| 1 | **hazard** | Old French *hasard*, a game of dice (probably from Arabic) | a natural event or condition that could cause harm to people or property | A storm surge is a serious **hazard** on the low-lying Pilbara coast. |
+| 2 | **meteorology** | Greek *meteōron*, thing high in the air + *-logia*, study | the science of the atmosphere, especially for forecasting weather | Forecasters trained in **meteorology** track cyclones from the moment they form over the sea. |
+| 3 | **cyclone** | Greek *kyklos*, circle | a severe tropical storm in which winds spiral around a calm centre (the eye) | The **cyclone** weakened once it crossed the coast and lost its supply of warm, moist air. |
+| 4 | **monsoonal** | Portuguese *monção*, from Arabic *mawsim*, season | having a strongly wet season and a strongly dry season each year | The Kimberley's **monsoonal** climate means almost all of its rain falls between about November and April. |
+| 5 | **catchment** | English *catch* (from Latin *captare*, to try to seize) + *-ment* | the whole area of land that drains into one river | Days of heavy rain over the Fitzroy River's **catchment** sent the river to a record height. |
+| 6 | **humidity** | Latin *humidus*, moist | the amount of water vapour in the air | High temperatures, low **humidity** and strong winds together create the most dangerous fire weather. |
+| 7 | **infrastructure** | Latin *infra*, below + *structura*, a building | the shared systems a community depends on, such as roads, bridges and power lines | The flood damaged vital **infrastructure**, including the Great Northern Highway bridge. |
+| 8 | **evacuate** | Latin *e-*, out + *vacuus*, empty | to move people away from a dangerous place to somewhere safer | Police asked residents of the hills suburbs to **evacuate** before the fire front arrived. |
+| 9 | **catastrophic** | Greek *katastrophē*, an overturning | causing sudden, extreme damage; the highest Fire Danger Rating | On a **catastrophic** fire-danger day, the advice is to leave bushfire risk areas for your survival. |
+| 10 | **emergency** | Latin *emergere*, to rise out (of water) | a serious, unexpected and dangerous situation that needs immediate action | An **Emergency** Warning is the highest of the three warning levels used during a bushfire. |
+| 11 | **volunteer** | French *volontaire*, from Latin *voluntas*, will or choice | a person who freely offers to do work without being paid | Each **volunteer** in the local brigade trains for months before attending a fire. |
+| 12 | **objective** | Latin *obiectum*, something thrown in front (*ob-* + *iacere*, to throw) | based on facts that can be checked, not on personal feelings or opinions | An **objective** report lets readers weigh the facts and judge for themselves. |
+| 13 | **attribution** | Latin *attribuere*, to assign (*ad-*, to + *tribuere*, to give) | stating who said or supplied a fact, figure or quotation | Clear **attribution** such as "DFES said" lets readers check where a claim came from. |
+| 14 | **omission** | Latin *omittere*, to let go (*ob-* + *mittere*, to send) | something left out, or the act of leaving it out | The **omission** of the fact that no one was seriously injured made Report B more alarming. |
+| 15 | **sensationalise** | Latin *sensus*, feeling (from *sentire*, to feel) + *-ation*, *-al*, *-ise* | to present events in a shocking way to provoke strong feelings and attract attention | Headlines such as "TERROR IN THE NIGHT" **sensationalise** a cyclone instead of reporting it. |
+
+### Cloze passage
+Fill each gap with a word from the list. Use each word only once. **Challenge:** cover the word bank and try without it first.
+
+> **Word bank:** humidity · objective · evacuate · cyclone · attribution · infrastructure · sensationalise · catchment · meteorology · volunteer · monsoonal · catastrophic
+>
+> Every year from November to April, forecasters who specialise in (1) __________ watch the warm seas off northern Western Australia. When a (2) __________ forms, it can bring destructive winds, a storm surge and very heavy rain. In the Kimberley, which has a (3) __________ climate, that rain can drain from a huge river (4) __________ into one river within days. Roads, bridges and power lines, a region's (5) __________, may be damaged, and whole communities may have to (6) __________. In the south-west the danger is different. Hot days with low (7) __________ and strong winds dry out grass and scrub, so a fire can spread quickly. On the worst days, the Fire Danger Rating may reach the (8) __________ level. Many of the people who respond are not paid at all: each (9) __________ in a bushfire brigade or the SES gives up time to protect others.
+>
+> Reporters covering these events face a test of their own. An (10) __________ report tells readers what happened, and careful (11) __________ shows them who supplied each fact. A report that chooses to (12) __________ the event with words such as "monster" and "terror" may attract clicks, but it can spread fear and make it harder for people to act calmly on official warnings.
+
+### Look · Say · Cover · Write · Check
+| Word | Write it | ✓ | Write it again | ✓ |
+|---|---|---|---|---|
+| hazard | | | | |
+| meteorology | | | | |
+| cyclone | | | | |
+| monsoonal | | | | |
+| catchment | | | | |
+| humidity | | | | |
+| infrastructure | | | | |
+| evacuate | | | | |
+| catastrophic | | | | |
+| emergency | | | | |
+| volunteer | | | | |
+| objective | | | | |
+| attribution | | | | |
+| omission | | | | |
+| sensationalise | | | | |
+
+---
+
 ## ⚡ Fast-finisher bank ⏱ ~40 min
 *Work through in order. ⭐⭐⭐⭐ = Year 9–10 level.*
 
