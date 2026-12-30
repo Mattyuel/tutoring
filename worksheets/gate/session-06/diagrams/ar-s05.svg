@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 193" width="604" height="193" font-family="Inter, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 604 193" width="483" height="154" font-family="Inter, Arial, sans-serif">
 <defs>
 <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
 <rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a1a1a" stroke-width="2.2"/></pattern>
@@ -43,18 +43,18 @@
 <line x1="160.5" y1="163.6" x2="136.6" y2="149.8" stroke="#1a1a1a" stroke-width="2" marker-end="url(#ah)"/>
 <text x="174.5" y="185.6" text-anchor="middle" font-size="12" font-weight="700" fill="#1a1a1a">SIDE</text>
 <line x1="200.5472" y1="8" x2="200.5472" y2="185" stroke="#bdbdbd" stroke-width="1.2"/>
-<rect x="224.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
+<rect x="256.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="224.5472" y="89.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="240.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="256.5472" y="89.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
-<rect x="224.5472" y="57.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
+<rect x="256.5472" y="57.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="240.5472" y="89.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <text x="248.5" y="179.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">A</text>
-<rect x="332.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
+<rect x="300.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="300.5472" y="89.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="316.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="332.5472" y="89.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
-<rect x="332.5472" y="57.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
+<rect x="300.5472" y="57.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <rect x="316.5472" y="89.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>
 <text x="324.5" y="179.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">B</text>
 <rect x="408.5472" y="73.5" width="16" height="16" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.6"/>

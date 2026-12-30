@@ -1,5 +1,8 @@
 """Session 6 abstract-reasoning diagrams: SPATIAL reasoning (nets of cubes, paper folding and hole
-punching, views of cube stacks), plus retrieval puzzles from Sessions 3-5 drawn with tools/gate_ar.py.
+punching, views of cube stacks), plus retrieval puzzles from Sessions 1-5 drawn with tools/gate_ar.py.
+File names: ar-d1..d5 graded Part D; ar-s01..s12 the AR Sprint (printed order S1..S12 is s01, s02, s04,
+s03, s06, s08, s05, s07, s10, s12, s09, s11); ar-t* mini-test; ar-g1 challenge; ar-x* Extension;
+ar-h* home set.
 Run from the repo root:
     python3 worksheets/gate/session-06/diagrams/make.py
 
@@ -18,6 +21,7 @@ the answer letters, which must match answers.md.
 import itertools
 import math
 import os
+import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..', '..'))
@@ -669,14 +673,14 @@ N_ZIG = [((0, 0), 'blank', 0), ((0, 1), 'blank', 0), ((1, 1), 'blank', 0), ((2, 
 N_BAD_ROW = [((0, 0), 'blank', 0), ((1, 0), 'blank', 0), ((2, 0), 'blank', 0), ((3, 0), 'blank', 0), ((4, 0), 'blank', 0), ((2, 1), 'blank', 0)]
 N_BAD_SQ = [((0, 0), 'blank', 0), ((1, 0), 'blank', 0), ((0, 1), 'blank', 0), ((1, 1), 'blank', 0), ((2, 1), 'blank', 0), ((2, 2), 'blank', 0)]
 assert not is_cube_net([c for c, _, _ in N_BAD_L])   # shape with a 2x2 block -> overlap
-net_row_puzzle_mv('D', 'B', 'ar-d1', [N_CROSS, N_STAIR, N_ZIG, N_BAD_L, N_T], 'D')
+net_row_puzzle_mv('D', 'B', 'ar-s01', [N_CROSS, N_STAIR, N_ZIG, N_BAD_L, N_T], 'D')
 
 # ---------- D2: which face is opposite the star?  (a row of four with flaps)
 D2NET = [((0, 0), 'tri', 0), ((0, 1), 'dot', 0), ((1, 1), 'ring', 0), ((2, 1), 'plus', 0), ((3, 1), 'square', 0),
          ((2, 2), 'dark', 0)]
 # opposite the triangle face?
 assert opposite(D2NET, (0, 0)) == (2, 2)  # 'dark'
-net_opposite_puzzle('ar-d2', D2NET, (0, 0), ['ring', 'plus', 'dot', 'square', 'dark'], 'E')
+net_opposite_puzzle('ar-d1', D2NET, (0, 0), ['ring', 'plus', 'dot', 'square', 'dark'], 'E')
 
 # ---------- D3: which cube can be made from this net? (symmetric symbols)
 D3NET = [((1, 0), 'dot', 0), ((0, 1), 'ring', 0), ((1, 1), 'plus', 0), ((2, 1), 'square', 0), ((2, 2), 'dark', 0),
@@ -694,15 +698,15 @@ d3_opts = [
     good,
     {'top': ('plus', None), 'left': ('blank', None), 'right': ('dot', None)},      # opposite pair together
 ]
-net_to_cube_puzzle_mv('D', 'A', 'ar-d3', D3NET, d3_opts, 'D')
+net_to_cube_puzzle_mv('D', 'A', 'ar-d2', D3NET, d3_opts, 'D')
 
 # ---------- D4: one fold, one hole
-fold_puzzle('ar-d4', [F(H, (0.5, 0.1))], [(0.25, 0.25)],
+fold_puzzle('ar-s03', [F(H, (0.5, 0.1))], [(0.25, 0.25)],
             [[(0.25, 0.25), (0.75, 0.25)], [(0.25, 0.75)], [(0.25, 0.25), (0.25, 0.75)],
              [(0.25, 0.25), (0.75, 0.75)], [(0.75, 0.25), (0.75, 0.75)]], 'C')
 
 # ---------- D5: two folds (bottom up, then right over left), one hole near the fold corner
-d5_true = fold_puzzle('ar-d5', [F(H, (0.5, 0.1)), F(V, (0.1, 0.25))], [(0.4, 0.15)],
+d5_true = fold_puzzle('ar-d3', [F(H, (0.5, 0.1)), F(V, (0.1, 0.25))], [(0.4, 0.15)],
                       [[(0.4, 0.15), (0.6, 0.15), (0.4, 0.85), (0.6, 0.85)][:2],
                        [(0.1, 0.15), (0.9, 0.15), (0.1, 0.85), (0.9, 0.85)],
                        [(0.4, 0.15), (0.6, 0.15), (0.4, 0.35), (0.6, 0.35)],
@@ -710,7 +714,7 @@ d5_true = fold_puzzle('ar-d5', [F(H, (0.5, 0.1)), F(V, (0.1, 0.25))], [(0.4, 0.1
                        [(0.4, 0.15), (0.4, 0.85)]], 'D')
 
 # ---------- D6: diagonal fold, then fold in half again (two holes punched)
-fold_puzzle_mv('C', 'A', 'ar-d6', [F(D2, (0.1, 0.1)), F(D1, (0.2, 0.05))], [(0.5, 0.2)],
+fold_puzzle_mv('C', 'A', 'ar-s09', [F(D2, (0.1, 0.1)), F(D1, (0.2, 0.05))], [(0.5, 0.2)],
             [[(0.5, 0.2), (0.8, 0.5), (0.5, 0.8), (0.2, 0.5)][:2],
              [(0.5, 0.2), (0.5, 0.8)],
              [(0.5, 0.2), (0.8, 0.5), (0.5, 0.8), (0.2, 0.5)],
@@ -722,14 +726,14 @@ D7 = {(0, 0): 2, (0, 1): 1, (0, 2): 3, (1, 0): 1, (2, 0): 1, (2, 1): 2}
 v7 = views(D7)
 d7_opts = [(v7['front'], True), (mirror(v7['top']), False), (v7['top'], False),
            (grid(['###', '#..', '#..']), False), (grid(['###', '#.#', '##.']), False)]
-stack_puzzle_mv('C', 'E', 'ar-d7', D7, 'top', d7_opts, 'C')
+stack_puzzle_mv('C', 'B', 'ar-d4', D7, 'top', d7_opts, 'C')
 
 # ---------- D8: cube stack, view from the SIDE (right)
 D8 = {(0, 0): 3, (1, 0): 2, (2, 0): 1, (0, 1): 2, (0, 2): 1, (1, 1): 1}
 v8 = views(D8)
 d8_opts = [(v8['front'], True), (v8['right'], True), (elev(['..#', '..#', '###']), True),
            (elev(['..#', '###', '###']), True), (elev(['.#.', '.##', '###']), True)]
-stack_puzzle('ar-d8', D8, 'right', d8_opts, 'B')
+stack_puzzle_mv('B', 'A', 'ar-s05', D8, 'right', d8_opts, 'B')
 
 # ---------- D9: oriented symbols: which cube can be made? (arrow + half-shaded face)
 D9NET = [((0, 0), 'arrow', 0), ((0, 1), 'dot', 0), ((1, 1), 'half', 0), ((2, 1), 'ring', 0), ((3, 1), 'blank', 0),
@@ -744,7 +748,7 @@ d9_opts = [
     {'top': ('arrow', g9['top'][1]), 'left': ('half', g9['left'][1]), 'right': ('blank', None)},  # opposite of right face
     {'top': g9['top'], 'left': g9['right'], 'right': g9['left']},                                 # mirror swap
 ]
-net_to_cube_puzzle('ar-d9', D9NET, d9_opts, 'C')
+net_to_cube_puzzle('ar-d5', D9NET, d9_opts, 'C')
 
 # ---------- Part E mini-test AR
 # E9: opposite faces in a 'stairs' net
@@ -863,8 +867,8 @@ for sp in goodx:
         picked.append(sp)
 bad = {'top': picked[0]['top'], 'left': picked[0]['right'], 'right': picked[0]['left']}
 assert view_sig(bad) not in vx
-x3_opts = [picked[0], picked[1], picked[2], bad, picked[3]]
-net_to_cube_puzzle('ar-x3', XN, x3_opts, 'D', mode='cannot')
+x3_opts = [picked[0], picked[1], bad, picked[2], picked[3]]
+net_to_cube_puzzle('ar-x3', XN, x3_opts, 'C', mode='cannot')
 
 # ---------- Home set AR (timed): spatial + retrieval
 # H1: not a net
@@ -936,5 +940,218 @@ check_unique(ans9, h9_opts, 'C')
 ANSWERS['ar-h9'] = 'C'
 save(P('ar-h9.svg'), matrix(g9m, h9_opts, size=58))
 
-for k, v_ in ANSWERS.items():
+
+# =====================================================================================
+# REVISION (30 Dec 2026): AR Sprint (12 in 7 min), extra Extension and Home puzzles
+# =====================================================================================
+
+
+def shrink(name, max_w=330, k=None):
+    """Print a puzzle smaller (sprint size): scale the svg's width/height, keep its viewBox."""
+    path = P(name + '.svg')
+    t = open(path).read()
+    m = re.search(r'<svg [^>]*?width="([\d.]+)" height="([\d.]+)"', t)
+    w, h = float(m.group(1)), float(m.group(2))
+    f = k if k is not None else min(1.0, max_w / w)
+    t = t.replace(f'width="{m.group(1)}" height="{m.group(2)}"', f'width="{w * f:.0f}" height="{h * f:.0f}"', 1)
+    open(path, 'w').write(t)
+
+
+def put(options, ans_index, letter):
+    """Move the option at ans_index to the given letter (swap)."""
+    o, _ = mv(options, LET[ans_index], letter)
+    return o
+
+
+# ---------- Sprint S2 (file ar-s02; S01 series): an arrow turns 45 degrees clockwise each step;
+# shading cycles white -> light -> dark
+SH = ['white', 'light', 'dark']
+s02_frames = [[Item('arrow', r=30, fill=SH[i % 3], rot=45 * i)] for i in range(4)]
+s02_ans = [Item('arrow', r=30, fill=SH[4 % 3], rot=180)]
+s02_opts = [[Item('arrow', r=30, fill='dark', rot=180)],      # turn right, shading wrong (1R)
+            [Item('arrow', r=30, fill='light', rot=135)],     # shading right, did not turn (1R)
+            [Item('arrow', r=30, fill='light', rot=0)],       # back at the start
+            s02_ans,
+            [Item('arrow', r=30, fill='light', rot=225)]]     # turned one step too far
+check_unique(s02_ans, s02_opts, 'D')
+ANSWERS['ar-s02'] = 'D'
+save(P('ar-s02.svg'), sequence(s02_frames, s02_opts, size=62))
+
+# ---------- Sprint S3 (file ar-s04; S02 matrix, one rule each way): each row has one circle, square,
+# triangle; shading is fixed along each row (white, hatch, dark)
+SHP = ['circle', 'square', 'triangle']
+RF = ['white', 'hatch', 'dark']
+s04 = [[[Item(SHP[(r + c) % 3], r=24, fill=RF[r])] for c in range(3)] for r in range(3)]
+s04_ans = s04[2][2]
+s04[2][2] = None
+assert s04_ans[0].kind == 'square'
+s04_opts = [[Item('square', r=24, fill='hatch')], [Item('triangle', r=24, fill='dark')],
+            [Item('circle', r=24, fill='dark')], [Item('square', r=24, fill='white')], s04_ans]
+check_unique(s04_ans, s04_opts, 'E')
+ANSWERS['ar-s04'] = 'E'
+save(P('ar-s04.svg'), matrix(s04, s04_opts, size=54))
+
+# ---------- Sprint S5 (file ar-s06; S03 odd one out): number of dots = number of sides, except one
+SIDES = {'triangle': 3, 'square': 4, 'pentagon': 5, 'hexagon': 6}
+
+
+def dots_in(shape, n, fill='white'):
+    out = [Item(shape, r=40, fill=fill)]
+    rad = 0 if n == 1 else 13
+    for k in range(n):
+        a = math.radians(-90 + 360 * k / n)
+        out.append(Item('dot', 50 + rad * math.cos(a), 54 + rad * math.sin(a), 4.2, 'dark'))
+    return out
+
+
+s06 = [('square', 4), ('triangle', 3), ('hexagon', 5), ('pentagon', 5), ('hexagon', 6)]
+odd = [LET[i] for i, (sh, n) in enumerate(s06) if SIDES[sh] != n]
+assert odd == ['C']
+ANSWERS['ar-s06'] = 'C'
+save(P('ar-s06.svg'), odd_one_out([dots_in(sh, n) for sh, n in s06], size=66))
+
+# ---------- Sprint S8 (file ar-s07; spatial): which face is opposite the triangle? (row of four, flaps)
+S07NET = [((0, 1), 'ring', 0), ((1, 1), 'dot', 0), ((2, 1), 'plus', 0), ((3, 1), 'square', 0), ((1, 0), 'tri', 0),
+          ((3, 2), 'dark', 0)]
+assert is_cube_net([c for c, _, _ in S07NET])
+s07_sym = {c: s_ for c, s_, _ in S07NET}[opposite(S07NET, (1, 0))]
+s07_opts = [x for x in ['ring', 'dot', 'plus', 'square', 'dark'] if x != s07_sym][:4] + [s07_sym]
+net_opposite_puzzle('ar-s07', S07NET, (1, 0), s07_opts, 'E')
+
+# ---------- Sprint S6 (file ar-s08; S04 rotation): a half turn
+s08_a = [Item('flag', r=30, fill='dark')]
+s08_b = [Item('flag', r=30, fill='dark', rot=180)]
+s08_c = [Item('L', r=30, fill='light')]
+s08_ans = [Item('L', r=30, fill='light', rot=180)]
+s08_opts = [[Item('L', r=30, fill='light', flip=True)],            # mirror in a vertical line (MIR)
+            s08_ans,
+            [Item('L', r=30, fill='light', rot=90)],               # quarter turn only
+            [Item('L', r=30, fill='light', flip=True, rot=180)],   # mirror in a horizontal line (MIR)
+            [Item('L', r=30, fill='light', rot=270)]]              # quarter turn the other way
+check_unique(s08_ans, s08_opts, 'B')
+ANSWERS['ar-s08'] = 'B'
+save(P('ar-s08.svg'), analogy(s08_a, s08_b, s08_c, s08_opts, size=62))
+
+# ---------- Sprint S9 (file ar-s10; S05 overlay): the third box keeps only the lines the first two SHARE
+s10rows = [({0, 45, 90}, {45, 90, 135}), ({0, 90}, {0, 135}), ({45, 90, 135}, {0, 45, 135})]
+g10 = [[lines_cell(a), lines_cell(b), lines_cell(a & b)] for a, b in s10rows]
+s10_ans = lines_cell(s10rows[2][0] & s10rows[2][1])
+assert {i.rot for i in s10_ans} == {45, 135}
+g10[2][2] = None
+s10_opts = [lines_cell({0, 45, 90, 135}),          # all the lines (union)
+            lines_cell({0, 90}),                   # lines in only one box (the S05 'cancel' rule)
+            lines_cell({135}),
+            s10_ans,
+            lines_cell({45})]
+check_unique(s10_ans, s10_opts, 'D')
+ANSWERS['ar-s10'] = 'D'
+save(P('ar-s10.svg'), matrix(g10, s10_opts, size=54))
+
+# ---------- Sprint S12 (file ar-s11; spatial): which cube can be made from this T-shaped net?
+S11NET = [((0, 0), 'ring', 0), ((1, 0), 'dot', 0), ((2, 0), 'square', 0), ((1, 1), 'plus', 0), ((1, 2), 'dark', 0),
+          ((1, 3), 'blank', 0)]
+sym11 = {c: s_ for c, s_, _ in S11NET}
+opp11 = {s_: sym11[opposite(S11NET, c)] for c, s_ in sym11.items()}
+assert opp11['ring'] == 'square' and opp11['dot'] == 'dark' and opp11['plus'] == 'blank', opp11
+g11 = view_spec(S11NET, find_rot(S11NET, (1, 1), (0, 0)))      # plus on top, ring at the front-left
+s11_opts = [{'top': ('dot', None), 'left': ('dark', None), 'right': ('ring', None)},     # opposite pair together
+            {'top': g11['top'], 'left': g11['right'], 'right': g11['left']},          # mirror image
+            g11,
+            {'top': ('plus', None), 'left': ('ring', None), 'right': ('square', None)},  # opposite pair together
+            {'top': ('blank', None), 'left': ('plus', None), 'right': ('dot', None)}]    # opposite pair together
+net_to_cube_puzzle('ar-s11', S11NET, s11_opts, 'C')
+
+# ---------- Sprint S10 (file ar-s12; S05 two-rule matrix): number of squares grows along each row;
+# shading fixed per row
+
+
+def n_squares(n, fill):
+    xs = {1: [50], 2: [32, 68], 3: [20, 50, 80]}[n]
+    return [Item('square', x, 50, 13, fill) for x in xs]
+
+
+RF12 = ['white', 'dots', 'dark']
+g12 = [[n_squares(c + 1, RF12[r]) for c in range(3)] for r in range(3)]
+s12_ans = g12[2][1]
+g12[2][1] = None
+s12_opts = [n_squares(3, 'dark'), s12_ans, n_squares(2, 'dots'), n_squares(1, 'dark'), n_squares(2, 'white')]
+check_unique(s12_ans, s12_opts, 'B')
+ANSWERS['ar-s12'] = 'B'
+save(P('ar-s12.svg'), matrix(g12, s12_opts, size=54))
+
+# ---------- Extension X10 (stars 2): one fold, two holes
+x4_true = fold_puzzle('ar-x4', [F(H, (0.5, 0.9))], [(0.2, 0.6), (0.7, 0.85)],
+                      [[(0.2, 0.6), (0.7, 0.85), (0.2, 0.4), (0.7, 0.15)],
+                       [(0.2, 0.6), (0.7, 0.85), (0.8, 0.6), (0.3, 0.85)],
+                       [(0.2, 0.6), (0.7, 0.85)],
+                       [(0.2, 0.6), (0.7, 0.85), (0.2, 0.15), (0.7, 0.4)],
+                       [(0.2, 0.6), (0.7, 0.85), (0.8, 0.4), (0.3, 0.15)]], 'A')
+
+# ---------- Extension X14 (stars 4): three rules at once. Across each row the shape gains one side;
+# down each column the shading changes (white, hatch, dark); the small dot moves one corner clockwise
+# along every row AND every column (position = row + column).
+SHX = ['triangle', 'square', 'pentagon']
+FX = ['white', 'hatch', 'dark']
+CORN = [(15, 15), (85, 15), (85, 85), (15, 85)]   # clockwise from top-left
+
+
+def x5cell(r, c, shape=None, fill=None, corner=None):
+    shape = shape or SHX[c]
+    fill = fill or FX[r]
+    corner = (r + c) % 4 if corner is None else corner
+    return [Item(shape, 50, 51, 27, fill), Item('dot', CORN[corner][0], CORN[corner][1], 7.5, 'dark')]
+
+
+g_x5 = [[x5cell(r, c) for c in range(3)] for r in range(3)]
+x5_ans = g_x5[2][2]
+g_x5[2][2] = None
+x5_opts = [x5cell(2, 2, corner=3),                   # shape and shading right, dot wrong (1R)
+           x5cell(2, 2, fill='hatch'),               # shading wrong (1R)
+           x5cell(2, 2, shape='square'),             # shape wrong (1R)
+           x5cell(2, 2, corner=2, shape='hexagon'),  # took 'gains a side' one step too far
+           x5_ans]
+x5_opts = put(x5_opts, 4, 'B')
+check_unique(x5_ans, x5_opts, 'B')
+ANSWERS['ar-x5'] = 'B'
+save(P('ar-x5.svg'), matrix(g_x5, x5_opts, size=62))
+
+# ---------- Home 3 (file ar-h10; S01 series): a dot moves one corner clockwise; the shape alternates
+h10_frames = [x5cell(0, 0, shape=('circle' if i % 2 == 0 else 'square'), fill='light', corner=i % 4) for i in range(4)]
+h10_ans = x5cell(0, 0, shape='circle', fill='light', corner=0)
+h10_opts = [x5cell(0, 0, shape='square', fill='light', corner=0),     # shape wrong (1R)
+            x5cell(0, 0, shape='circle', fill='light', corner=2),     # dot did not move on
+            x5cell(0, 0, shape='circle', fill='dark', corner=0),      # shading changed for no reason
+            h10_ans,
+            x5cell(0, 0, shape='circle', fill='light', corner=1)]     # dot moved two steps
+check_unique(h10_ans, h10_opts, 'D')
+ANSWERS['ar-h10'] = 'D'
+save(P('ar-h10.svg'), sequence(h10_frames, h10_opts, size=62))
+
+# ---------- Home 8 (file ar-h11; S02 matrix): number of dots per row is 1, 2, 3; shape fixed per column
+
+
+def dots_shape(shape, n):
+    out = [Item(shape, 50, 50, 34, 'white')]
+    xs = {1: [50], 2: [40, 60], 3: [35, 50, 65]}[n]
+    out += [Item('dot', x, 54, 4.2, 'dark') for x in xs]
+    return out
+
+
+COLS11 = ['circle', 'hexagon', 'diamond']
+g_h11 = [[dots_shape(COLS11[c], r + 1) for c in range(3)] for r in range(3)]
+h11_ans = g_h11[2][0]
+g_h11[2][0] = None
+h11_opts = [h11_ans, dots_shape('circle', 2), dots_shape('hexagon', 3), dots_shape('diamond', 3), dots_shape('circle', 1)]
+check_unique(h11_ans, h11_opts, 'A')
+ANSWERS['ar-h11'] = 'A'
+save(P('ar-h11.svg'), matrix(g_h11, h11_opts, size=54))
+
+# ---------- sprint sizes (the sprint is printed a little smaller)
+for nm in ['ar-s01', 'ar-s03', 'ar-s05', 'ar-s07', 'ar-s09', 'ar-s11']:
+    shrink(nm, k=0.8)
+for nm in ['ar-s02', 'ar-s04', 'ar-s06', 'ar-s08', 'ar-s10', 'ar-s12']:
+    shrink(nm, max_w=330)
+
+
+for k, v_ in sorted(ANSWERS.items()):
     print(k, v_)

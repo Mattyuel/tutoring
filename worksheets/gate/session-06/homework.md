@@ -3,44 +3,32 @@
 
 **Name:** ______________________ **Due:** ____________
 
-*Do the parts in order. Parts 2 and 3 are timed: stop when the time is up, then finish untimed in a different pen so you can see both scores.*
+*Do the parts in order. Parts 3, 4 and 5 are timed: stop when the time is up, finish untimed in a different pen, and record both scores. Log every wrong answer on your Error Log (GATE-S01-EL) with its trap code.*
 
-## 1 · Spelling & vocabulary ⏱ ~12 min
+## 1 · Rewrite one paragraph ⏱ 8 min
+Your tutor has marked your Part F speech and the model speech in the answer key. Choose the paragraph the feedback points to (often the **opening** or the **close**). Find **one thing** the model does that your paragraph doesn't: a sharper hook, a rhetorical question, an anecdote, an echo of the opening in the close. Rewrite your paragraph using it. Don't copy the model's words.
 
-**1. Look · Say · Cover · Write · Check** the eight trickiest words from the list. Say the syllables aloud as you write: *in·fra·struc·ture*.
+The feature I am borrowing: ____________________________________________
 
-| Word | Write it | ✓ | Write it again | ✓ | Once more, without looking | ✓ |
-|---|---|---|---|---|---|---|
-| infrastructure | | | | | | |
-| commodity | | | | | | |
-| revenue | | | | | | |
-| volatile | | | | | | |
-| fluctuate | | | | | | |
-| autonomous | | | | | | |
-| prosperity | | | | | | |
-| locomotive | | | | | | |
+<!-- lines:9 -->
 
-**2. Dictation.** Ask someone at home to read the two sentences on the answer sheet aloud, slowly, twice. Write them without looking, then check.
+## 2 · Spelling from memory ⏱ 6 min
+**a)** Ask someone at home to read your **12 list words** in a mixed order, then your **3 My words**. Write each one from memory. Then check against your Word List and fix any mistake by writing it correctly once beside it.
+
+| | | |
+|---|---|---|
+| 1. | 6. | 11. |
+| 2. | 7. | 12. |
+| 3. | 8. | 13. *(my word)* |
+| 4. | 9. | 14. *(my word)* |
+| 5. | 10. | 15. *(my word)* |
+
+**b) Dictation.** They read the two sentences from the answer key slowly, twice. Write them without looking, then check.
 
 <!-- lines:4 -->
 
-**3. Word families.** Each group shares a Latin or Greek root. Write what the root means, then add one more word of your own.
-
-| Root | Words | Root means… | One more word |
-|---|---|---|---|
-| *port* | export, import, transport, portable | | |
-| *struct* | infrastructure, construct, structure | | |
-| *nom* (Greek *nomos*) | economy, autonomous, astronomy | | |
-| *flu / fluct* | fluctuate, fluid, influence | | |
-
-**4.** Choose the best word for each gap: *volatile · diversify · revenue · autonomous*
-a) The robot vacuum is fully ______________: it cleans the house on its own.
-b) The farmer decided to ______________ by growing olives as well as wheat.
-c) Ticket sales are the theatre's main source of ______________.
-d) The weather in the mountains is ______________, so pack a raincoat even if it is sunny.
-
-## 2 · Quantitative Reasoning ⏱ 10 min (timed)
-*Circle the letter. No calculator. Questions 6–8 revisit Sessions 3–5.*
+## 3 · Quantitative Reasoning ⏱ 10 min (timed)
+*Circle the letter. No calculator. The questions are mixed: decide what kind each one is.*
 
 **1.** (40 s) A car travels 45 km in 30 minutes. What is its average speed?
 **A** 90 km/h · **B** 22.5 km/h · **C** 15 km/h · **D** 135 km/h · **E** 1.5 km/h
@@ -48,23 +36,23 @@ d) The weather in the mountains is ______________, so pack a raincoat even if it
 **2.** (45 s) \$84 is shared between Mia and Kai in the ratio 3 : 4. How much does Kai get?
 **A** \$12 · **B** \$36 · **C** \$48 · **D** \$56 · **E** \$63
 
-**3.** (1 min) Which packet of muesli is the best buy?
-**A** 500 g for \$4.50 · **B** 750 g for \$6.00 · **C** 1 kg for \$7.50 · **D** 1.2 kg for \$8.40 · **E** 2 kg for \$13.00
-
-**4.** (1 min) On a house plan with scale 1 : 50, a bedroom measures 9 cm by 7 cm. What is the real floor area?
-**A** 63 m² · **B** 15.75 m² · **C** 157.5 m² · **D** 31.5 m² · **E** 0.63 m²
-
-**5.** (1 min) A bus travels 250 km in 3 hours 20 minutes. What is its average speed?
-**A** 78.1 km/h · **B** 83.3 km/h · **C** 70 km/h · **D** 75 km/h · **E** 80 km/h
-
-**6.** (45 s) *(S3)* What comes next? 2, 6, 12, 20, 30, ____
+**3.** (45 s) What comes next? 2, 6, 12, 20, 30, ____
 **A** 42 · **B** 40 · **C** 36 · **D** 44 · **E** 50
 
-**7.** (1 min) *(S4)* A tank measures 2 m by 1.5 m by 0.8 m. How many litres does it hold when full?
+**4.** (1 min) Which packet of muesli is the best buy?
+**A** 500 g for \$4.50 · **B** 750 g for \$6.00 · **C** 1 kg for \$7.50 · **D** 1.2 kg for \$8.40 · **E** 2 kg for \$13.00
+
+**5.** (1 min) A tank measures 2 m by 1.5 m by 0.8 m. How many litres does it hold when full?
 **A** 240 · **B** 24 000 · **C** 2 400 · **D** 4.3 · **E** 24
 
-**8.** (1 min) *(S5)* Two fair coins are tossed. What is the probability of getting **exactly one** head?
+**6.** (1 min) On a house plan with scale 1 : 50, a bedroom measures 9 cm by 7 cm. What is the real floor area?
+**A** 63 m² · **B** 15.75 m² · **C** 157.5 m² · **D** 31.5 m² · **E** 0.63 m²
+
+**7.** (1 min) Two fair coins are tossed. What is the probability of getting **exactly one** head?
 **A** ¼ · **B** ⅓ · **C** ¾ · **D** ⅛ · **E** ½
+
+**8.** (1 min) A bus travels 250 km in 3 hours 20 minutes. What is its average speed?
+**A** 78.1 km/h · **B** 83.3 km/h · **C** 70 km/h · **D** 75 km/h · **E** 80 km/h
 
 **9.** (1 min) The price of a tonne of ore is \$100. It rises by 20%, then falls by 20%. What is the new price?
 **A** \$100 · **B** \$96 · **C** \$104 · **D** \$80 · **E** \$120
@@ -73,40 +61,57 @@ d) The weather in the mountains is ______________, so pack a raincoat even if it
 
 Score in 10 min: ______ / 9  After finishing untimed: ______ / 9
 
-## 3 · Abstract Reasoning ⏱ 6 min (timed)
-*Circle the letter. About 40 seconds each. Puzzles 7–9 revisit Sessions 3–5.*
+## 4 · AR Sprint ⏱ 7 min for 11 puzzles (timed)
+*About 35 s each. For every puzzle: cover the options → name the rule (one word in the margin) → sketch → match.*
 
-**1.** Which is **not** a net of a cube?
-![Home puzzle 1: five arrangements of six squares, A to E](diagrams/ar-h1.svg)
+| |
+|---|
+| **1.** Which is **not** a net of a cube?<br>![Home puzzle 1: five arrangements of six squares, A to E](diagrams/ar-h1.svg) |
 
-**2.** Which face is **opposite** the face with the ring?
-![Home puzzle 2: a net with six faces, and five single faces A to E](diagrams/ar-h2.svg)
+| |
+|---|
+| **2.** Which face is **opposite** the face with the ring?<br>![Home puzzle 2: a net with six faces, and five single faces A to E](diagrams/ar-h2.svg) |
 
-**3.** What does the paper look like unfolded?
-![Home puzzle 3: a square folded in half from right to left and punched twice; five unfolded squares A to E](diagrams/ar-h3.svg)
+| |
+|---|
+| **3.** What comes next?<br>![Home puzzle 3: a shape with a small dot in one corner, four steps, then options A to E](diagrams/ar-h10.svg) |
 
-**4.** Which cube can be made from this net?
-![Home puzzle 4: a net with six faces and five cubes A to E](diagrams/ar-h4.svg)
+| |
+|---|
+| **4.** What does the paper look like unfolded?<br>![Home puzzle 4: a square folded in half from right to left and punched twice; five unfolded squares A to E](diagrams/ar-h3.svg) |
 
-**5.** Which is the view of this stack from the **top**? *(Front at the bottom of each view.)*
-![Home puzzle 5: a stack of cubes with front and side arrows, and five grid views A to E](diagrams/ar-h5.svg)
+| |
+|---|
+| **5.** Which cube can be made from this net?<br>![Home puzzle 5: a net with six faces and five cubes A to E](diagrams/ar-h4.svg) |
 
-**6.** What does the paper look like unfolded?
-![Home puzzle 6: a square folded in half sideways, then from the bottom up, then punched; five unfolded squares A to E](diagrams/ar-h6.svg)
+| |
+|---|
+| **6.** The first pair shows a change. Make the same change to the third figure.<br>![Home puzzle 6: a dark triangle becomes a white square; a white pentagon becomes which of A to E?](diagrams/ar-h7.svg) |
 
-**7.** *(S3 analogy)* The first pair shows a change. Make the same change to the third figure.
-![Home puzzle 7: a dark triangle becomes a white square; a white pentagon becomes which of A to E?](diagrams/ar-h7.svg)
+| |
+|---|
+| **7.** Which is the view of this stack from the **top**? *(Front at the bottom of each view.)*<br>![Home puzzle 7: a stack of cubes with front and side arrows, and five grid views A to E](diagrams/ar-h5.svg) |
 
-**8.** *(S4 rotation)* The first pair shows a change. Make the same change to the third figure.
-![Home puzzle 8: an arrow turns a quarter turn; an L-shape becomes which of A to E?](diagrams/ar-h8.svg)
+| |
+|---|
+| **8.** Which figure completes the matrix?<br>![Home puzzle 8: a 3 by 3 matrix of shapes with dots inside, one missing, options A to E](diagrams/ar-h11.svg) |
 
-**9.** *(S5 overlay)* In each row, the first two boxes combine to make the third. Which figure completes the matrix?
-![Home puzzle 9: a 3 by 3 matrix of lines through the centre, one missing, options A to E](diagrams/ar-h9.svg)
+| |
+|---|
+| **9.** What does the paper look like unfolded?<br>![Home puzzle 9: a square folded in half sideways, then from the bottom up, then punched; five unfolded squares A to E](diagrams/ar-h6.svg) |
 
-Score in 6 min: ______ / 9  After finishing untimed: ______ / 9
+| |
+|---|
+| **10.** The first pair shows a change. Make the same change to the third figure.<br>![Home puzzle 10: an arrow turns a quarter turn; an L-shape becomes which of A to E?](diagrams/ar-h8.svg) |
 
-## 4 · Reading ⏱ ~10 min
-🔬 *A science text about what happens to the ore after it leaves WA.*
+| |
+|---|
+| **11.** In each row, the first two boxes combine to make the third. Which figure completes the matrix?<br>![Home puzzle 11: a 3 by 3 matrix of lines through the centre, one missing, options A to E](diagrams/ar-h9.svg) |
+
+Score in 7 min: ______ / 11  After finishing untimed: ______ / 11
+
+## 5 · Reading ⏱ 10 min (timed)
+🔬 *A science text about what happens to the ore after it leaves WA. Skim the paragraph jobs first.*
 
 > ### From Rock to Steel
 > **¶1** Iron ore is not iron. It is rock containing iron combined with oxygen, in minerals such as hematite. To make useful metal, the oxygen has to be pulled away.
@@ -129,19 +134,13 @@ Score in 6 min: ______ / 9  After finishing untimed: ______ / 9
 **4.** (1 min) What would most likely happen if too much carbon were left in the metal?
 **A** It would float like slag. · **B** It would turn back into ore. · **C** It would become a gas. · **D** It would be lighter. · **E** It would be more brittle.
 
-**5.** (1 min) Which word best describes the structure of the whole text?
+**5.** (1 min) Which best describes the structure of the whole text?
 **A** a process explained in order, ending with a look to the future · **B** a story told by one character · **C** two opinions compared · **D** a list of unrelated facts · **E** a set of instructions for the reader to follow
 
-**6.** ⭐⭐⭐ The last sentence links this text to Session 6's main text. Explain the link, and say why the writer uses the word "may".
+**6.** (1 min) In the last sentence, the word *may* shows that the writer is
+**A** certain that green steel is already cheap · **B** worried that the ore trains will stop · **C** being careful, because the new methods might not become cheap enough · **D** sure that the Pilbara mines will close · **E** suggesting that coal is better than hydrogen
 
-<!-- lines:4 -->
+**7.** (1 min) How does this text connect to Text 1 of Session 6, *From Pilbara to Port*?
+**A** It retells Text 1 from a train driver's point of view. · **B** It explains what happens to the ore after the journey in Text 1 ends. · **C** It argues against everything in Text 1. · **D** It gives the history of the Pilbara railways. · **E** It describes the same port as Text 1.
 
-## 5 · Writing ⏱ ~10 min
-**The other side.** Imagine someone at the same meeting wants the **opposite** of what your Part F speech asked for (for example, "let the roadhouse close and spend the money elsewhere").
-a) Write the **opening** of their speech (hook + first argument, about 100 words). Use direct address and one rhetorical question.
-
-<!-- lines:9 -->
-
-b) Now improve the **last line** of your own Part F speech so that it echoes your opening or gives a clear call to action.
-
-<!-- lines:2 -->
+Score in 10 min: ______ / 7  After finishing untimed: ______ / 7

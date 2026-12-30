@@ -1,227 +1,252 @@
 # GATE Holiday Program — Session 6 · Answers & Teacher Notes
 
-**Trap codes** used in the distractor notes: **OPP** opposite · **EXT** too extreme · **TBI** true but irrelevant · **NIT** not in the text · **WP** wrong part (wrong paragraph or text) · **PC** partial calculation (stopped a step early) · **ORD** wrong order of steps · **WU** wrong unit or unit not converted · **1R** obeys only one of the rules · **MIR** mirror image instead of the real thing · **OPF** shows two opposite faces together (impossible on a cube).
+**Trap codes** (as on the Error Log, GATE-S01-EL): **OPP** opposite of the text · **EXT** too extreme · **TBI** true but irrelevant · **NIT** not in the text · **WP** wrong part · **MQ** misread the question · **VOC** did not know a word · **PC** partial calculation · **ORD** wrong order of operations or steps · **UNIT** wrong unit or place-value slip · **1R** AR: obeys one rule only · **MIR** AR: mirror image mistaken for a turn (or the reverse) · **TIME** ran out of time · **GRID** wrong line on the grid.
+*Spatial items:* a cube that shows **two opposite faces together**, or a "touching" face chosen as the opposite face, is logged as **1R** (one rule kept, the other broken).
 
 ## Worksheet
 
-### Part A · Warm-up
-a) **9** (4*n* = 36) b) **2 m²** (2.5 × 0.8; convert 80 cm to 0.8 m first) c) **⅜** d) **D**: A, B, C, E are the same flag turned 0°, 90°, 180°, 270°; D is a **mirror image** (it can't be made by turning). e) Read aloud: **relentless** f) **legislation** g) **ominous** h) **translocation**
-*Record:* e and f (*relentless*: single *l* in the middle, double *s* in *-less*; *legislation*: *-tion*, not *-shun*); whether the student spots the mirror in d without turning the page.
+### Part A · Warm-up & re-test
+a) **11**. Undo in reverse order: 35 + 9 = 44, 44 ÷ 4 = 11. *Trap:* 6.5 comes from (35 − 9) ÷ 4, undoing in the wrong order (**ORD**).
+b) **0.54 m²**. 1.2 × 0.45. *Trap:* 54 from 1.2 × 45 with the units mixed (**UNIT**).
+c) **⅝** (2 hatched + 3 white = 5 of 8). *Trap:* ⅜ is P(dark) (**MQ**: missed "not").
+d) **D**. A, B, C, E are the same flag turned 0°, 90°, 180°, 270°; D is a **mirror image** (no turn makes it). *Trap:* choosing a turned flag (**MIR**).
+e) Tutor's choice from the Error Log: rewrite one logged item with new numbers or a new figure and the same trap.
+f) Spelling: tutor's choice of 3 words from Session 5's Word List or the student's My words. Note misspellings for the next Word List.
+g) *Sentence combining, model answers* (accept any correct, fluent version that keeps all the information):
+1. *At night, an ore train more than two kilometres long crosses the Pilbara, carrying tens of thousands of tonnes of ore.* (or *Carrying tens of thousands of tonnes of ore, a train more than two kilometres long crosses the Pilbara at night.*)
+2. *When China's steel mills slowed down, demand for iron ore fell and its price dropped sharply.* (or *…demand for iron ore fell, so its price dropped sharply.*)
+
+*Look for:* no repeated subject ("It… It…"), a joining word that shows the link (*when, so, carrying*), correct commas after an opening clause or phrase.
 
 ### Part B · Reading (timed set)
-**R1. B** ¶2 ("The story begins billions of years ago… iron… settled on the sea floor"). A **WP** (hook); C, D are later steps; E is economics.
-**R2. D** "one company has run many of its ore trains with no driver on board". A, B, C **NIT**; E **WP**: the *ore* goes to China (¶6), by ship, not the trains.
-**R3. A** a hook (a picture of a train you could walk beside for half an hour) + "its journey… is one of the most important trips" previews the text. B, D **NIT**; C **NIT** (no argument); E **EXT/NIT**: "more than two kilometres" is not an exact length, and nothing says it is the longest train.
-**R4. C** signal words *First* (¶3), *Next* (¶4), *Finally* (¶5): a process. A is ¶7's shape at most (**WP**); B "one company" is mentioned once; D is Text 3 (**WP**); E is Text 2's job, not Text 1's.
-**R5. E** substitution: "the price of iron ore is *likely to change suddenly*" + the next sentences describe price swings; glossary confirms. A is the *chemistry* meaning (volatile liquids, explosives): true elsewhere, wrong here (**TBI**); B **TBI** (ore is valuable, but that's not this word); C **OPP**; D **NIT**.
-**R6. A** *As a result* links the cause (price swings) to the effect (income fluctuates). C *However* signals **contrast** with ¶6; B, D are time phrases; E begins the concluding sentence.
-**R7. D** "a share of the ore's value… in return for the right to dig up a resource that belongs to the community". A is a different meaning of the word (**TBI**); B **NIT** (companies pay it); C, E **NIT**.
-**R8. B** royalties → state revenue → schools, hospitals, roads: the link between mining and everyday life. A **NIT** (the *government* pays for them); C **NIT**; D **OPP/NIT**; E **WP** (steel uses are the first sentence of ¶6).
-**R9. E** circular structure: the train from ¶1 returns, now carrying "a share of the state's future". A **NIT**; B **NIT**; C there is no "next text" in the article; D **EXT**: the paragraph says prices rise *and* fall.
+**R1. B** ¶2: "The story begins billions of years ago… iron… settled on the sea floor". A **WP** (the hook); C, D **WP** (later steps); E **WP** (economics).
+**R2. D** "one company has run many of its ore trains with no driver on board". A, B, C **NIT**; E **WP**: the *ore* goes to China (¶6) by ship, not the trains.
+**R3. A** a hook (a train you could walk beside for half an hour) + "its journey… is one of the most important trips" previews the text. B, D **NIT**; C **NIT** (no argument); E **EXT**: "more than two kilometres" is not an exact length, and nothing says it is the longest train.
+**R4. C** *First* (¶3), *Next* (¶4), *Finally* (¶5): the steps of a process in time order. A **WP** (¶7 is the closest to a problem); B **NIT** ("one company" is mentioned once); D **NIT** (no single person); E **WP** (that is Text 2's job, not Text 1's).
+**R5. E** substitution: "the price of iron ore is *likely to change suddenly*", and the next sentences describe price swings. A the chemistry meaning (volatile liquids): true elsewhere, wrong here (**TBI**/**VOC**); B **TBI** (ore is valuable, but not this word); C **OPP**; D **NIT**.
+**R6. A** *As a result* links the cause (price swings) to the effect (income fluctuates). B, D time phrases (**TBI**); C *However* signals **contrast** with ¶6 (**MQ**: a signal word, but the wrong kind); E begins the concluding sentence (**WP**).
+**R7. D** "a share of the ore's value… in return for the right to dig up a resource that belongs to the community". A a different meaning of the word (**VOC**/**TBI**); B **NIT** (companies pay it, not workers); C, E **NIT**.
+**R8. B** royalties → state revenue → schools, hospitals, roads: the link between mining and everyday life. A **NIT** (the *government* pays for them); C **NIT**; D **OPP**; E **WP** (steel's uses are in the first sentence of ¶6).
+**R9. E** circular structure: the train from ¶1 returns, now carrying "a share of the state's future". A, B **NIT**; C **NIT** (the article has no "next text"); D **EXT**: the paragraph says prices rise *and* fall.
 **R10. C** ¶7 is about prices rising and falling. A = ¶2, B = ¶5, D = ¶3, E = ¶6 (**WP** each). *Teach:* match the heading to the paragraph's **job**, not to one word.
-**R11. A** "using today's royalties to build the industries of tomorrow… Let's make sure our town does [last]". B **EXT/OPP** (the writer is proud of mining); C, D **NIT**; E **OPP** (wants the town to survive).
-**R12. E** can be checked: iron ore is not replaced by nature. A "foolish" and B "should" are judgements; C is a **prediction** (no one can check it today); D is a feeling. *Teach:* modal verbs (*should*), judgement adjectives (*foolish*) and predictions are opinion signals.
-**R13. B** "don't put all your eggs in one basket" twisted to fit mining. A **literal** reading; C **NIT**; D it is a command, not a question; E no expert is quoted.
-**R14. D** Text 2 praises mining ("I am proud", "Iron ore built our schools") but stresses jobs lost, dust and running out; Text 1 gives benefits *and* risks calmly. A **EXT** (Text 2 lists benefits); B **NIT/OPP**; C **false**: Text 2 mentions "today's royalties"; E **OPP**.
-**R15. C** the front is round the bend while the tail is still on a bridge far behind: the train's length. A, B, D, E **NIT**.
-**R16. A** "Clever. Safe, probably." (grudging) then "I wonder who'll notice the first pink light… I wonder if the train will": uneasy about what is lost without people. B **EXT** (no anger: he admits they are clever and safe); C **OPP**; D **OPP** (he thinks about it); E **NIT**.
-**R17. E** Text 1: "Most of the ore is sold to China… steel for buildings, bridges"; Text 2: "the steel mills of China"; Text 3: "someone… a long way from here… on a bridge made from this rock". A Text 1 is third person; B **EXT** (none argues this); C only Text 1; D only Text 3 (**WP**).
-**R18. D** "Three a.m., and the Pilbara is black…" present tense, one night run. B/E: Text 2 is first person but argues across years, not one moment; A, C Text 1 is third person.
+**R11. A** "using today's royalties to build the industries of tomorrow… Let's make sure our town does [last]". B **EXT** (the writer is proud of mining); C, D **NIT**; E **OPP** (wants the town to survive).
+**R12. E** can be checked: iron ore is not replaced by nature. A "foolish" and B "should" are judgements; C is a prediction; D is a feeling (all **MQ**: opinions). *Teach:* modal verbs (*should*), judgement adjectives (*foolish*) and predictions signal opinion.
+**R13. B** "don't put all your eggs in one basket", twisted to fit mining. A a literal reading (**VOC**); C **NIT**; D **MQ**: it is a command, not a question; E **NIT** (no expert is quoted).
+**R14. D** Text 2 praises mining ("I am proud", "Iron ore built our schools") but stresses lost jobs, dust and running out; Text 1 gives benefits *and* risks calmly. A **EXT** (Text 2 lists benefits); B **OPP**; C **OPP**: Text 2 mentions "today's royalties"; E **OPP**.
+**R15. C** Text 1 ¶7: "depending so heavily on one commodity carries a risk"; Text 2: "put all our eggs in one ore truck". A **WP** (only Text 2 is first person); B **EXT**; D **WP** (only Text 2 mentions dust); E **NIT** (Text 1 gives a royalty rate, not prices; Text 2 gives no figures).
 
-*Letter spread R1–R18:* A 4 · B 3 · C 3 · D 4 · E 4.
-*Pace target:* 18 in 18 min. Under 14 correct or more than 3 unanswered at the bell → spend Session 7's pacing review on the "skeleton skim" (4 min max) and on flagging.
+*Letter spread R1–R15:* A 3 · B 3 · C 3 · D 3 · E 3. *Pace target:* 15 in 15 min, about 3 min of skimming. Under 11 correct, or more than 2 blank at the bell → in S07's pacing lesson, practise the 2-minute skeleton skim and flagging.
 
-**R19.** *Model labels:* ¶1 hooks the reader; introduces the journey · ¶2 background: how ore formed · ¶3 step 1: mining · ¶4 step 2: rail · ¶5 step 3: the port · ¶6 why it matters: buyers, royalties · ¶7 warns of a risk; concludes (price swings; circles back to the train). Accept any label naming the job (verb + topic).
-**R20.** *Model:* **Similar:** both fear that something valuable could be lost when the boom or the technology changes: the letter-writer fears jobs and towns ("the towns that empty"), the driver fears people's place in the work ("I wonder who'll notice the first pink light"). **Different:** the letter-writer's worry is economic and public, and she proposes a solution ("build the industries of tomorrow"); the driver's is personal and quiet, and he offers no solution, only a question. *Marking:* 1 similarity + quote (2) · 1 difference + quote (2).
-**R21.** a) *export*: to carry/send goods out (of a country) b) *import*: to bring goods in c) *transport*: to carry across (from one place to another) d) *infrastructure*: the basic structures built "below" or underneath a community's activity (roads, rail, ports) e) *revenue*: money that **comes back** (in), i.e. income f) *fluctuate*: to rise and fall like waves g) **portable**.
-**R22.** *Model table:*
-
-| | Text 1 | Text 2 | Text 3 |
-|---|---|---|---|
-| Purpose | to inform/explain the ore's journey and why it matters | to persuade readers and leaders to diversify | to let the reader feel one driver's experience; to reflect |
-| Structure | hook → background → process steps (first, next, finally) → effects → risk → circular close | personal credentials → concession ("I am proud") → "But" problems → call to action | one moment (3 a.m.) → reflection → worry → resolution with a twist |
-| Viewpoint | balanced: valuable but risky | proud but worried; wants change | personal pride, unease about automation |
-| Feature | facts and figures ("more than 200 tonnes"); signal words; glossary | rhetorical question ("who pays?"), rule of three ("our washing, our cars and our children's lungs"), twisted saying | simile ("black as the inside of a pocket"; "like a shove from a giant"), short fragments ("Clever. Safe, probably.") |
+**W1 (Word power).** a) *export*: to carry or send goods out of a country b) *import*: to bring goods in c) *transport*: to carry across, from place to place d) *infrastructure*: the basic structures "below" a community's activity (roads, rail, ports) e) *revenue*: money that **comes back** in, i.e. income f) *fluctuate*: to rise and fall like waves g) **portable**.
 
 ### Part C · Quantitative Reasoning
-**C1. C** 350 ÷ 100 = 3.5 lots of 60 L = **210 L**. A 180 = 3 × 60 (ignored the half, **PC**); B guess; D 600 = 60 × 10; E 21 (place value, ÷ 10).
-**C2. A** 2 h 15 min = 2.25 h; 80 × 2.25 = **180 km**. B 172 = 80 × 2.15 (treated 15 min as 0.15 h, **WU**); C 160 = 2 h only (**PC**); D, E guesses.
-**C3. D** per litre: A \$6.40 · B \$6.00 · C \$5.20 · **D \$4.90** · E \$5.60 (4 × 375 mL = 1.5 L). Trap: E looks like a "multi-buy deal".
-**C4. B** 1 + 2 + 4 = 7 parts; 350 ÷ 7 = 50 kg per part; sand = 2 parts = **100 kg**. A one part (cement, **PC**); C 350 ÷ 3 (counted the ratio *terms*, not parts); D gravel (**WP**); E half.
-**C5. E** 4.5 × 2 000 000 cm = 9 000 000 cm = 90 000 m = **90 km**. A, B, D: unit conversion slips by a power of ten (**WU**); C 45 km (used 1 : 1 000 000).
-**C6. A** steepest section: 3 h → 5 h, 100 km → 250 km: 150 km in 2 h = **75 km/h**. B 50 km/h is the first section; C 150 is a distance, not a speed (**PC**); D 125 = 250 ÷ 2 (wrong distance); E 31.25 = 250 ÷ 8 (average including stops).
-**C7. E** They close the gap at 75 + 50 = 125 km/h; 400 ÷ 125 = 3.2 h = 3 h **12 min** → **12:12 pm**. A treated 3.2 h as 3 h 20 min (**WU**); B = 400 ÷ 50 (only the loaded train moving); D = 400 ÷ 75 ≈ 5 h 20 min (only the empty train); C = 3 h, rounded.
-**C8. D** boys : girls = 3*k* : 5*k*. After: 3*k* + 6 = 5*k* → *k* = 3 → girls **15** (boys 9 → 15 ✓). A 9 = boys before (**WP**); B 24 = everyone before; C 30 = everyone after; E 12 = 6 × 2.
-**C9. B** 180 000 × US\$100 = US\$18 000 000. Each A\$1 buys only US\$0.60, so A\$ = 18 000 000 ÷ 0.6 = **A\$30 million**. A multiplied by 0.6 (**OPP** direction); C forgot to convert (**PC**); D, E place-value slips.
-*Spread:* A 2 · B 2 · C 1 · D 2 · E 2.
+**C1. A** 2 h 15 min = 2.25 h; 80 × 2.25 = **180 km**. B 172 = 80 × 2.15, treating 15 min as 0.15 h (**UNIT**); C 160 = 2 h only (**PC**); D 200 = 80 × 2.5 (**UNIT**: 15 min read as half an hour); E 120 = 80 × 1.5 (misread the time, **MQ**).
+**C2. D** per litre: A \$6.40 · B \$6.00 · C \$5.20 · **D \$4.90** · E \$5.60 (4 × 375 mL = 1.5 L). E looks like a "multi-buy deal" but is dearer per litre (**PC**: didn't finish the comparison); A–C: compare cost per litre, not cost per item (**UNIT**: mL vs L).
+**C3. B** 1 + 2 + 4 = 7 parts; 350 ÷ 7 = 50 kg per part; sand = 2 parts = **100 kg**. A one part, i.e. the cement (**PC**); C 350 ÷ 3, counted the ratio *terms*, not the parts (**ORD**); D the gravel (**WP**); E half the mix (**MQ**).
+**C4. C** steepest section: 3 h → 5 h, 100 km → 250 km: 150 km in 2 h = **75 km/h**. A 50 km/h is the first section (**WP**); B 150 is a distance, not a speed (**PC**); D 125 = 250 ÷ 2 (wrong distance, **WP**); E 31.25 = 250 ÷ 8, the average including stops (**MQ**: "fastest").
+**C5. E** The trains close the gap at 75 + 50 = 125 km/h; 400 ÷ 125 = 3.2 h = 3 h **12 min** → **12:12 pm**. A treats 3.2 h as 3 h 20 min (**UNIT**); B = 400 ÷ 50, only the loaded train moving (**PC**); C = 3 h, rounded (**PC**); D = 400 ÷ 75 ≈ 5 h 20 min, only the empty train (**PC**).
+**C6. D** boys : girls = 3*k* : 5*k*. After: 3*k* + 6 = 5*k* → *k* = 3 → girls **15** (boys 9 + 6 = 15 ✓). A 9 = boys before (**WP**); B 24 = everyone before (**MQ**); C 30 = everyone after (**MQ**); E 12 = 6 × 2 (**PC**).
+**M1. B** brackets first: 48 ÷ 4 = 12; then left to right: 12 × 3 = 36; + 5 = **41**. A 9 = 48 ÷ (4 × 3) + 5, multiplied before dividing (**ORD**); C 7 = ignored the brackets (**ORD**); D 96 = 12 × (3 + 5), added before multiplying (**ORD**); E 36 stopped before + 5 (**PC**).
+**M2. E** 75% of \$80 = \$60, then 90% of \$60 = **\$54**. A \$52 adds the discounts (35% off: **ORD**, the second discount is off the *sale* price); B \$60 stopped after one discount (**PC**); C \$26 is the total saved (**MQ**); D \$72 used only the 10% (**PC**).
+**M3. A** first term 4, add 3 each time: 4 + 3 × 19 = **61** (or 3*n* + 1). B 60 = 3 × 20 (**PC**: forgot the +1); C 64 = 4 + 3 × 20 (off by one step, **ORD**); D 80 = 4 × 20 (**ORD**: multiplied the first term); E 62 = 2 × the 10th term (31), doubling a non-proportional pattern (**PC**).
+**M4. C** 50 × 40 × 30 = 60 000 cm³; 1 000 cm³ = 1 L → **60 L**. A, B, D power-of-ten slips (**UNIT**); E 120 = 50 + 40 + 30 (**ORD**: added the edges).
+**M5. A** totals: 5 × 17 = 85 and 4 × 15 = 60, so the new number is 85 − 60 = **25**. B 17 is the new mean (**MQ**); C 2 is the change in the mean (**PC**); D 85 is the new total (**PC**); E 16 is the mean of the two means (**ORD**).
+**M6. B** the rest = ⅗; driven = ¼ of ⅗ = 3⁄20 of the class = 6 → class = 6 × 20⁄3 = **40** (check: 16 bus, 24 rest, 18 walk, 6 driven ✓). A 24 = the rest (**PC**); C 16 = bus riders (**WP**); D 30 assumes the 6 driven are ⅕ of the class (**ORD**); E 18 = walkers (**WP**).
+**K1. C** Year 1: 7.5% of \$40 m = \$3 m. Year 2: same ore, worth \$20 m → \$1.5 m. Less by **\$1.5 million**. A \$3 m is year 1's royalty (**PC**/**MQ**: "how much less"); B \$20 m is the fall in the ore's *value* (**WP**); D \$0.75 m halved twice (**ORD**); E \$6 m doubled instead of halved (**OPP**).
+*Spread C1–K1 (13 items):* A 3 · B 3 · C 3 · D 2 · E 2.
 
 ### Part D · Abstract Reasoning
-*All answers are computed by `diagrams/make.py` (nets folded in code; holes unfolded by reflection; stack views from the height map).*
-**D1. B** It has a 2 × 2 block of squares: four faces round one corner overlap when folded. A (cross), C, D (zigzag/staircase), E (T with a long tail) are all real cube nets.
-**D2. E** (dark). In the middle row "dot · ring · plus · square" skip one: dot ↔ plus, ring ↔ square. The triangle sits above the dot and the dark square below the plus; folding, the triangle and dark square end up opposite (check in the code: they are the two faces left over). A–D are all faces adjacent to the triangle.
-**D3. A** dot on top, plus at the front, small square on the right: three faces that all touch, in the right order. Opposites in this net: dot ↔ dark, ring ↔ square, plus ↔ blank. D shows dot + dark (**OPF**); B shows square + ring (**OPF**); E plus + blank (**OPF**); C has the right three faces but with plus and square swapped round the corner (**MIR**).
-**D4. C** the bottom half folds up onto the top half, so the hole is mirrored across the horizontal fold: (left, top) and (left, bottom). A mirrors across a vertical line (wrong fold line); B shows only the mirrored hole; D diagonal; E wrong side.
-**D5. D** unfold the second fold (sideways) first: the hole near the fold gets a twin just across it; then unfold the first fold: both get twins in the bottom half → **four holes**, two near the top, two near the bottom, all near the centre line. A forgot the first fold (**PC**); B holes at the corners (measured from the wrong edge); C all near the top; E only one column.
-**D6. A** four holes in a diamond: the punch (top centre) is reflected across the second diagonal fold to the left middle, then both are reflected across the first diagonal fold to the bottom centre and right middle. C two holes only (**PC**); B, D wrong reflections; E holes in the corners.
-**D7. E** top view: a full back row of three, then one square on the left, then two on the left (front). A is the front view; B the mirror image of the top view (**MIR**); C, D extra or missing squares.
-**D8. B** side view (from the right): columns of 1, 2, 3 rising to the right (the tallest column is at the back, which is on your right when you stand at the SIDE arrow). A is the front view (which here is its mirror image, **MIR**); C, D, E have extra or missing cubes.
-**D9. C** arrow on top pointing towards the ring face, half-shaded face at the front with the dark half on the correct side, ring on the right. A arrow reversed; B shaded half turned a quarter; D shows blank with the half-shaded face (**OPF**: they are opposite); E ring and shaded face swapped (**MIR**).
-*Spread:* A 2 · B 2 · C 2 · D 1 · E 2.
+*Every answer is computed by `diagrams/make.py` (nets folded in code; holes unfolded by reflection; stack views from the height map).*
+**Worked example:** ring ↔ plus, blank ↔ dark, dot ↔ square; the cube (dot, blank, plus) has no opposite pair, so it is possible.
+**D1. E** (dark). Row of four, dot · ring · plus · square: skip one → dot ↔ plus, ring ↔ square. The triangle and dark faces are the pair left over, so they are opposite. A ring, B plus, C dot, D square all touch the triangle when folded (**1R**). *Rule: NET · skip one.*
+**D2. A** dot on top, plus at the front, square on the right: three faces that all touch, in the right order. Opposites in this net: dot ↔ dark, ring ↔ square, plus ↔ blank. B shows square + ring, D dot + dark, E plus + blank: opposite faces together (**1R**); C has the right three faces with two swapped round the corner (**MIR**). *Rule: CUBE · opposites, then order.*
+**D3. D** unfold the second (sideways) fold first: the hole gets a twin across the vertical line; then unfold the first fold: both get twins in the bottom half → **four holes**. A undid only the second fold (**PC**); B holes measured from the wrong edge (**MIR**); C mirrored across the wrong line (**MIR**); E undid only the first fold (**PC**). *Rule: FOLD · last fold first.*
+**D4. B** top view: front at the bottom. A is the front view (**MQ**: wrong viewpoint); C is the top view's mirror image (**MIR**); D a square missing, E an extra square (**PC**). *Rule: TOP · one square per column.*
+**D5. C** arrow on top pointing towards the ring face, half-shaded face at the front with the dark half on the correct side, ring on the right. A arrow reversed (**MIR**); B shaded half turned a quarter (**1R**); D shows blank with the half-shaded face, which are opposite (**1R**); E ring and shaded face swapped round the corner (**MIR**). *Rule: CUBE · direction marks.*
+*Spread D1–D5:* A 1 · B 1 · C 1 · D 1 · E 1.
 
-### 🔗 Connections
-**K1.** a) 2 400 m ÷ 240 = **10 m** b) 240 × 110 = **26 400 t** c) 180 000 ÷ 26 400 ≈ 6.8 → **7 trainloads** (6 is not enough).
-**K2.** 7.5% of \$40 million = **\$3 million** (10% = \$4m, 2.5% = \$1m, so 7.5% = \$3m). If the price halves, the same ore is worth \$20m → royalty **\$1.5 million**: the state's income halves too.
-**K3.** a) **10** cubes (columns 3, 2, 1, 2, 1, 1) b) 10 × 27 = **270 cm³** c) 6 × 25 = **150 cm²**.
+**AR Sprint** (7 min, 12 puzzles; ASET pace ≈ 35 s each)
+
+| S | Ans | Rule | Why the others are wrong |
+|---|---|---|---|
+| 1 | **B** | NET | B contains a 2 × 2 block, which can't fold. A cross, C zigzag, D staircase and E T-shape are all real nets (**1R**: "looks odd" is not the rule). |
+| 2 | **D** | SERIES: turn 45° + shading cycle | Next is a half turn (180°), light. A right turn, wrong shading (**1R**); B right shading, no turn (**1R**); C back at the start; E one step too far (**PC**). |
+| 3 | **E** | MATRIX: each shape once per row; shading fixed per row | Row 3 needs a dark square. A, D wrong shading (**1R**); B, C repeat a shape already in the row (**1R**). |
+| 4 | **C** | FOLD | The bottom half folds up, so the hole is mirrored across the horizontal fold. A mirrored across a vertical line (**MIR**); B only the twin (**PC**); D diagonal partner (**MIR**); E wrong side (**MIR**). |
+| 5 | **C** | ODD ONE OUT: dots = sides | C is a hexagon with 5 dots. A 4/4, B 3/3, D 5/5, E 6/6 all match (**1R** if only shape or only count was checked). |
+| 6 | **B** | TURN 180° | The flag makes a half turn, so the L does too. A, D are mirror images (**MIR**); C, E quarter turns (**PC**). |
+| 7 | **A** | SIDE view | From the SIDE arrow the columns are 1, 2, 3 rising towards the back. B is the front view (**MQ**); C, D, E have extra or missing cubes (**PC**). |
+| 8 | **E** | NET · skip one | Row of four ring · dot · plus · square → ring ↔ plus, dot ↔ square; the triangle and dark faces are left over. A–D all touch the triangle (**1R**); B (dot) is directly next to it in the net. |
+| 9 | **D** | OVERLAY: keep shared lines | Row 3: the two boxes share only the two diagonals. A all lines (**1R**: added); B the lines in only one box (the S05 "cancel" rule, **1R**); C, E one shared line only (**PC**). |
+| 10 | **B** | MATRIX: count grows along row; shading fixed per row | Row 3, column 2 → two dark squares. A three (**1R**); C two dotted (**1R**); D one (**1R**); E two white (**1R**). |
+| 11 | **A** | FOLD × 2 (diagonals) | Unfold the second diagonal, then the first: four holes in a diamond. B, C, D two holes only (**PC**); E holes in the corners (**MIR**: measured from the wrong edges). |
+| 12 | **C** | CUBE | Net opposites: ring ↔ square, dot ↔ dark, plus ↔ blank. A dot + dark, D ring + square, E plus + blank: opposite faces together (**1R**); B the mirror image (**MIR**). |
+
+*Spread S1–S12:* A 2 · B 3 · C 3 · D 2 · E 2. *Pace:* 12 in 7 min. Over 9 min → next sprint, first drill only the "rule word" for 12 puzzles (no answers) in 3 min.
 
 ### Part E · Timed mini-test
+
 | Q | Ans | Why the others are wrong |
 |---|---|---|
-| E1 | **C** | "a special coupling at one end that can swivel". A, B true but irrelevant (**TBI**); D **NIT** (ore is heavy); E **OPP** (they are turned over). |
-| E2 | **E** | heaps of ore stored after the dumper. A, B, D **WP** (other parts of the journey); C an everyday "pile" meaning. |
-| E3 | **D** | an explanation of the dumper. A, B persuasion is **NIT**; C ships aren't mentioned; E no driver. |
-| E4 | **A** | income: "add billions… to the state's revenue". B **OPP**; C, D **NIT**; E **WP** (royalties are paid by companies). |
-| E5 | **D** | 20 m/s × 3 600 s = 72 000 m per hour = 72 km/h (shortcut: × 3.6). E ÷ 10 slip; B = 20 × 60 ÷ 1 000 (per minute, **WU**); C = 20 × 6; A no conversion. |
-| E6 | **E** | 3*n* − 8 = *n* + 10 → 2*n* = 18 → *n* = 9 (check 27 − 8 = 19 = 9 + 10 ✓). C 18 = 2*n* (**PC**); A, B, D fail the check. |
-| E7 | **B** | total 5 × 12 = 60; 10 + 15 + 9 + 14 = 48; 60 − 48 = 12. C 48 is the sum of four; E 60 the total (**PC**); D 48 ÷ 5. |
-| E8 | **E** | 10:45 pm + 7 h = 5:45 am; + 40 min = 6:25 am. B forgot it passes midnight (am/pm); A lost an hour carrying 85 min; C subtracted; D added 20 min. |
-| E9 | **A** | dark (opposite the dot in this staircase net; computed). B–E all touch the dot when folded. |
-| E10 | **B** | two folds → four holes, near the centre and near the middle of each side. A only undid one fold (**PC**); C, D, E wrong mirror lines. |
-| E11 | **C** | the change is a **reflection** in a vertical mirror (L turns into a backwards L): the hatched flag flips to point left. A, B, D are turns (**MIR** vs rotation trap); E changes shading (**1R**). |
+| E1 | **C** | "a special coupling at one end that can swivel". A, B true but not the reason (**TBI**); D **NIT** (ore is heavy); E **OPP** (they are turned over). |
+| E2 | **E** | heaps of ore stored after the dumper. A, B, D other parts of the journey (**WP**); C an everyday "pile" meaning (**VOC**). |
+| E3 | **D** | an explanation of the dumper. A, B persuasion (**NIT**); C ships are not compared (**NIT**); E no driver or story (**NIT**). |
+| E4 | **A** | income: "Royalties are a significant part of the state's revenue, worth billions of dollars a year". B **OPP**; C, D **NIT**; E **WP** (royalties are paid by companies). |
+| E5 | **D** | 20 m/s × 3 600 s = 72 000 m per hour = 72 km/h (shortcut: × 3.6). A no conversion (**UNIT**); B per minute in km (**UNIT**); C = 20 × 6 (**UNIT**); E ÷ 10 slip (**UNIT**). |
+| E6 | **E** | 3*n* − 8 = *n* + 10 → 2*n* = 18 → *n* = 9 (check 27 − 8 = 19 = 9 + 10 ✓). C 18 = 2*n* (**PC**); A, B, D fail the check (**ORD**). |
+| E7 | **B** | total 5 × 12 = 60; 10 + 15 + 9 + 14 = 48; 60 − 48 = 12. C 48 is the sum of four (**PC**); E 60 the total (**PC**); D 48 ÷ 5 (**ORD**); A arithmetic slip. |
+| E8 | **E** | 10:45 pm + 7 h = 5:45 am; + 40 min = 6:25 am. B forgot it passes midnight (**UNIT**: am/pm); A lost an hour carrying 85 min (**PC**); C subtracted (**OPP**); D added 20 min (**PC**). |
+| E9 | **A** | dark (opposite the dot in this staircase net; computed). B–E all touch the dot when folded (**1R**). |
+| E10 | **B** | two folds → four holes, near the centre and near the middle of each side. A undid only one fold (**PC**); C, D, E wrong mirror lines (**MIR**). |
+| E11 | **C** | the change is a **reflection** in a vertical mirror: the hatched flag flips to point the other way. A, B, D are turns (**MIR**); E changes the shading (**1R**). |
 | E12 | **B** | rows fix the shape (circle, triangle, square); columns fix the shading (white, dotted, dark) → dotted square. A, D right shape, wrong shading (**1R**); C, E right shading, wrong shape (**1R**). |
 
-*Spread:* A 2 · B 3 · C 2 · D 2 · E 3. *Pace target:* 12 in 10 min. AR items E9–E12 in ~2 min.
+*Spread:* A 2 · B 3 · C 2 · D 2 · E 3. *Pace target:* 12 in 12 min; AR items E9–E12 in about 2 min.
 
-### Part F · Writing: model response (top band)
-**Put the Letters Back** *(a speech to the Shire Council, ≈ 340 words)*
+### Part F · Writing: annotated model response
+**Put the Letters Back** *(a speech to the Shire Council, ≈ 205 words)*
 
-Councillors, before you vote tonight, I want you to picture a sign.
-
-It stands on the highway forty kilometres from here. It used to say *Spinifex Downs Roadhouse. Last fuel 400 km. Open 24 hours.* Today half its letters lie in the dirt, and what is left reads *SPIN… DOWN… ROAD*. Spin down the road. That is exactly what you will be telling every traveller if you let this place close.
-
-Some of you will say a roadhouse is a private business, not the council's problem. But ask yourselves: what is a highway without a place to stop? The roadhouse is where truck drivers rest, where tourists ask for directions, where the ambulance meets the flying doctor's plane. It is a meal, a bed and a phone signal in a place that has none of those for hundreds of kilometres.
-
-Last winter my uncle's tyre blew out at dusk, thirty kilometres past the sign. No signal. No traffic. He walked back towards the only light he could see. Mrs Nguyen at the roadhouse gave him a hot pie, rang the mechanic, and let him sleep on the couch behind the counter. She did not charge him for the couch. If that light had gone out, I am not sure he would have made it.
-
-Road safety campaigns tell drivers to stop and rest every two hours. Where, exactly, do we expect them to stop? On the gravel, in the dark, among the road trains?
-
-I am not asking you to run a shop. I am asking for a small grant to fix the roof, the bowsers and, yes, the sign, so that the family who keep this place open seven days a week can keep going. The money is small. The distances are not.
-
-Councillors, the owners have already painted their own message on an old board by the bowser: *YES! WE'RE OPEN.* They are holding up their end. Tonight, please hold up yours.
-
-Put the letters back. Keep the light on.
+> Councillors, before you vote tonight, picture the sign on the highway forty kilometres from here. Half its letters lie in the dirt. What is left reads *SPIN… DOWN… ROAD*. Spin down the road: that is exactly what we will be telling every traveller if this roadhouse closes. **[Ideas: turns a detail of the picture into the argument]** **[Audience: direct address from the first word]**
+>
+> Some of you will say a roadhouse is a private business, not the council's problem. But what is a highway without a place to stop? The roadhouse is a meal, a bed and a phone signal in a place that has none of those for hundreds of kilometres. **[Structure: answers the objection early]** **[Language: rhetorical question + rule of three]**
+>
+> Last winter my uncle's tyre blew out at dusk, thirty kilometres past the sign. No signal. No traffic. He walked towards the only light he could see. The owner gave him a hot pie, rang a mechanic and let him sleep behind the counter. **[Language: anecdote; short fragments build tension]**
+>
+> I am not asking you to run a shop. I am asking for a small grant to fix the roof, the bowsers and the sign. The money is small. The distances are not. **[Audience & purpose: a specific, realistic request]** **[Language: balanced contrast]**
+>
+> The owners have already painted their own message: *YES! WE'RE OPEN.* They are holding up their end. Tonight, please hold up yours. Put the letters back. **[Structure: circular close that echoes the sign + call to action]**
 
 **Band notes (/22)**
 
 | Criterion | Top band looks like (as in the model) | Middle band | Lower band |
 |---|---|---|---|
 | Ideas & originality /5 | turns the missing letters into an argument ("Spin down the road"); a clear, realistic request (a small grant) | a sound "save the roadhouse" argument with one fresh idea | repeats "it is important" without a real reason |
-| Structure & cohesion /5 | hook → arguments → rebuttal → anecdote → call to action; circular close (sign → letters back) | clear opening and ending; arguments in separate paragraphs | list of points; ending stops rather than closes |
-| Language & style /5 | direct address throughout ("Councillors"), rhetorical questions, rule of three ("a meal, a bed and a phone signal"), antithesis ("The money is small. The distances are not.") | some devices, used a little mechanically | few devices; plain or repetitive wording |
+| Structure & cohesion /5 | hook → rebuttal → anecdote → request → circular close | clear opening and ending; arguments in separate paragraphs | a list of points; the ending stops rather than closes |
+| Language & style /5 | direct address, rhetorical question, rule of three, fragments, balanced contrast ("The money is small. The distances are not.") | some devices, used a little mechanically | few devices; plain or repetitive wording |
 | Audience & purpose /3 | tone fits a council meeting: respectful, firm, specific | mostly suits the audience | unclear who is being addressed |
-| Spelling, punctuation & grammar /4 | ambitious words spelt correctly; italics/quotation marks for the sign | a few errors in harder words | errors interfere with meaning |
+| Spelling, punctuation & grammar /4 | ambitious words spelt correctly; italics or quotation marks for the sign | a few errors in harder words | errors interfere with meaning |
 
-*Teacher notes:* a speech is often weaker when the student argues in general ("roadhouses are good"). Push for a **specific audience** and a **specific action**. **Spelling:** in the check stage the student circles three risky words and tests two spellings in the margin (common this week: *councillors* (two *l*s in AusE), *necessary*, *separate*, *definitely*).
+*Teacher notes:* speeches are weaker when the student argues in general ("roadhouses are good"). Push for a **specific audience** and a **specific action** in the 3-minute plan. **Spelling:** check the three circled words; common this week: *councillors* (two *l*s in Australian English), *necessary*, *separate*, *definitely*. Copy misspellings to the student's *My words*. For the home-set rewrite, point to **one** paragraph and **one** feature of the model to borrow.
 
 ### Part G · Challenge
-**G1. D** The front must travel the bridge length **plus** the train's own length: 600 m + 2 400 m = 3 km. At 60 km/h = 1 km per minute → **3 minutes**. B 2 min 24 s counts only the train (**PC**); A 36 s only the bridge; C 1 min 48 s subtracted; E guess.
-**G2. C** Ana 5*k*, Ben 3*k*. After the gift: 5*k* − 24 = 3*k* + 24 → *k* = 24 → total 8*k* = **\$192** (Ana 120 → 96, Ben 72 → 96 ✓). A \$96 = each person's final amount (**PC**); B = 6*k*; D = 10*k*; E doubled.
-**G3. A** One painted face = the middle 2 × 2 of each face: 4 × 6 = **24**. B 8 = corners (3 faces); C 16 one face's outer ring; D 32 doubled; E 36 guess. *(Edges with two faces: 2 per edge × 12 = 24; none painted: 2³ = 8; check 8 + 24 + 24 + 8 = 64 ✓.)*
-**G4. B** eight holes, two near each side. Unfold the diagonal fold first (the hole gets a twin reflected across the diagonal of the quarter), then the horizontal, then the vertical fold: 1 → 2 → 4 → 8. A forgot the diagonal fold (4 holes, **PC**); C reflected only along one diagonal; D wrong twin; E missed a pair (6 holes).
-**G5.** *Model:* The driver suggests that a machine can move ore safely and cleverly, but it cannot *notice* or *care*: the beauty of the dawn, the feeling of the land, the meaning of the work. "I wonder if the train will" is gently ironic: of course it won't. The last paragraph turns the "boring" job outward: the rock he carries becomes a bridge used by strangers far away, so his work connects him to people he will never meet. "I'll think of them" shows generosity and pride; the job becomes quietly important. *Marking:* machines lack human noticing/feeling (2) · irony identified (1) · the last paragraph widens the job's significance (2).
+**G1. D** The front must travel the bridge **plus** the train's own length: 600 m + 2 400 m = 3 km. At 60 km/h = 1 km per minute → **3 minutes**. A 36 s = bridge only (**PC**); B 2 min 24 s = train only (**PC**); C 1 min 48 s = 2.4 − 0.6 km, subtracted (**OPP**); E 4 min (**UNIT**: misconverted).
+**G2. C** Ana 5*k*, Ben 3*k*. After the gift: 5*k* − 24 = 3*k* + 24 → *k* = 24 → total 8*k* = **\$192** (Ana 120 → 96, Ben 72 → 96 ✓). A \$96 = each person's final amount (**PC**); B = 6*k* (**ORD**); D = 10*k* (**ORD**); E doubled the total (**ORD**).
+**G3. B** eight holes. Unfold the diagonal fold first (the hole gets a twin reflected across the diagonal of the quarter), then the horizontal, then the vertical fold: 1 → 2 → 4 → 8. A forgot the diagonal fold (four holes, **PC**); C mirrored along one diagonal only (**MIR**); D only the diagonal twin, mirrored (**MIR**); E missed a pair (six holes, **PC**).
 
 ### Word List
-**Cloze answers:** (1) commodity (2) prosperity (3) revenue (4) volatile (5) fluctuate (6) diversify (7) non-renewable (8) infrastructure (9) locomotive (10) autonomous (11) stockpile (12) exports
-*Not used in the cloze:* royalty, economy, industry.
+**Cloze answers:** (1) extraordinary (2) chronological (3) immense (4) resource (5) significant (6) volatile (7) fluctuate (8) consequences (9) remotely (10) attitude (11) perspective (12) primarily.
 
-**Usage and spelling notes (this student's priority)**
-- **commodity**: double *m* (*com-* + *mod*), then *-ity*. **prosperity** also ends *-ity*; **royalty** ends *-alty* (like *loyalty*).
-- **infrastructure**: *infra* (below) + *structure*; the ending is **-ure** (*structure, nature, picture*), not *-er*.
-- **revenue**: ends **-ue** (like *avenue, venue*: all from *venire*, to come).
-- **volatile, fluctuate**: single *t* in both. *fluctuate* has **-uate** (*flu-ctu-ate*): say all three syllables.
-- **autonomous**: *auto* + *nom* + *-ous* (*famous, nervous*). Same *nomos* as **economy** and *astronomy*.
-- **locomotive**: *loco* (place) + *motive* (moving): a machine that moves from place to place.
-- **non-renewable** keeps its hyphen; **diversify** changes to *diversified, diversification* (*y → i*).
+**Spelling notes (this student's priority)**
+- **extraordinary**: *extra* + *ordinary*; say all six syllables (*ex·tra·or·di·nar·y*); the *a* after *extr-* is often dropped.
+- **immense**: double *m* (*im-* + *mense*, "not measured"); same pattern as *immature, immortal*.
+- **remote**: one *m*, ends *-ote*; *remotely* keeps the *e*.
+- **resource**: *re-* + *source*: the *-ource* is the same as *source*.
+- **significant**: *sign* + *-ific-* + *-ant*: *sig·ni·fi·cant*; the *g* is silent in *sign* but heard here.
+- **volatile, fluctuate**: single *t* in both; *fluctuate* = *fluc·tu·ate* (three syllables).
+- **consequence**: *con-* + *sequ* (follow, as in *sequence*) + *-ence*.
+- Question words: **perspective** (*per* + *spect*, look; compare *inspect, spectator*), **attitude** (double *t*, then *-itude*), **chronological** (*chron*, time; *chr* like *chronic*), **primarily** (*primary* → change *y* to *i* + *-ly*).
+- *How the question words show up:* "Which best describes the writer's **attitude**…" · "From whose **perspective** is the text told?" · "The events are told in **chronological** order" · "The paragraph **primarily** serves to…"
 
 ### Fast-finisher bank (Extension Sheet)
 **X1. 22 h** (1 650 ÷ 75 = 22).
 **X2. 4 kg** is cheaper by **20c per kg** (\$3.40 vs \$3.60).
-**X3. 60 g** Gold 3⁄8 × 240 = 90 g, copper 150 g. To make 1 : 1 the gold must equal the copper: add 150 − 90 = 60 g.
-**X4. C 1:30 pm.** By 7:30 the road train is 1.5 h × 80 = 120 km ahead; the ute gains 100 − 80 = 20 km/h → 120 ÷ 20 = 6 h after 7:30 → 1:30 pm. A, B, D, E come from a wrong head start (e.g. 1 h → 80 km → 4 h → 11:30, or measuring 6 h from 6:00 → B 12:00) or a wrong closing speed.
-**X5. B 62 km/h.** Time = 400 ÷ 50 + 400 ÷ 80 = 8 + 5 = 13 h; 800 ÷ 13 ≈ 61.5 → **62 km/h**. A 65 is the mean of the two speeds: the classic trap (the train spends **longer** at the slow speed); C, D, E guesses.
-**X6.** 500 000 000 ÷ 30 000 ≈ 16 700 trains a year; ÷ 365 ≈ **46 trains a day** (accept 40–50 with working). Reasons it differs: trains carry different loads; not every tonne arrives by train from one company; maintenance days; the round numbers are made up.
-**X7. D** the staircase net (found by the script as a net that folds to exactly this cube). A arrow reversed; B arrow turned a quarter; C dot and plus swapped (the dot is opposite the plus in that net, so the cube would show the dot); E ring and blank swapped.
-**X8. E** front view: columns of 2, 3, 1 from left to right (the tall column of 3 is the middle one). A is the side view; B the mirror image (**MIR**); C the top view; D an extra cube.
-**X9. D** It is the mirror image of A (plus and ring swapped round the dark top). A, B, C, E are real views of the folded net (checked against all 24 rotations in code).
-**X10.** "Partly" shows there were **other reasons** too (the writer is being careful not to over-simplify; historians also point to defence worries before the Second World War). It warns the reader not to treat one reason as the whole story.
-**X11.** **Chronological (time order)** history, with cause and effect: *In 1938… Then, in 1960… within a few years… By the late 1960s… Decades later*.
-**X12.** *Model:* "dig, rail, ship" are the three process steps of Text 1 ¶3–¶5, compressed into a rule of three; "wait for the price" is ¶7's warning: after all that work, WA's reward depends on a price set far away. The ending is worrying because the verbs change from active (dig, rail, ship) to passive waiting: the state controls the work but not the reward.
-**X13.** *Look for:* at least six boxes in order (ore forms ~2.5 billion years ago → open-cut mining → crushing → rail to port → dumper, stockpile, ship → steel mills in China → royalties/revenue back to WA), accurate captions, five underlined list words spelt correctly.
+**X3. E** 4.5 × 2 000 000 cm = 9 000 000 cm = 90 000 m = **90 km**. A, B, D power-of-ten slips (**UNIT**); C 45 km used 1 : 1 000 000 (**PC**).
+**X4. B** 180 000 × US\$100 = US\$18 000 000; each A\$1 buys only US\$0.60, so A\$ = 18 000 000 ÷ 0.6 = **A\$30 million**. A multiplied by 0.6 (**OPP**: wrong direction); C forgot to convert (**PC**); D, E place-value slips (**UNIT**).
+**X5. 60 g** Gold ⅜ × 240 = 90 g, copper 150 g. For 1 : 1 the gold must equal the copper: add 150 − 90 = 60 g.
+**X6. C 1:30 pm.** By 7:30 the road train is 1.5 h × 80 = 120 km ahead; the ute gains 100 − 80 = 20 km/h → 120 ÷ 20 = 6 h after 7:30. B 12:00 = 6 h after 6:00 (**WP**: wrong start time); A, D, E wrong head start or closing speed (**PC**).
+**X7. B 62 km/h.** Time = 400 ÷ 50 + 400 ÷ 80 = 8 + 5 = 13 h; 800 ÷ 13 ≈ 61.5 → **62 km/h**. A 65 is the mean of the two speeds, the classic trap: the train spends **longer** at the slow speed (**ORD**); C, D, E guesses.
+**X8. A 24.** One painted face = the middle 2 × 2 of each face: 4 × 6. B 8 = corners (3 faces, **WP**); C 16 = one face's outer ring; D 32 doubled; E 36 guess. *(Check: 8 corners + 24 edges + 24 faces + 8 hidden = 64 ✓)*
+**X9.** 500 000 000 ÷ 30 000 ≈ 16 700 trains a year; ÷ 365 ≈ **46 trains a day** (accept 40–50 with working). Reasons it differs: loads vary, some ore comes from other companies' lines, maintenance days, the numbers are round and made up.
+**X10. A** the top half folds down, so each hole is mirrored across the horizontal midline: same distance from the side, same distance from the fold. B mirrored across a vertical line (**MIR**); C the punched holes only (**PC**); D the twins swapped heights (**MIR**); E mirrored across both lines, a half turn (**MIR**).
+**X11. E** front view: columns of 2, 3, 1 from left to right. A the side view (**MQ**); B its mirror (**MIR**); C the top view (**MQ**); D an extra cube (**PC**).
+**X12. D** the staircase net (the script finds a net that folds to exactly this cube). A arrow reversed (**MIR**); B arrow turned a quarter (**1R**); C dot and plus swapped (**1R**); E ring and blank swapped (**1R**).
+**X13. C** the mirror image of A (two faces swapped round the corner, **MIR**). A, B, D, E are real views of the folded net (checked against all 24 rotations in code).
+**X14. B** three rules: the shape gains a side along each row (triangle, square, pentagon); the shading changes down each column (white, hatched, dark); the corner dot moves one corner clockwise along each row and down each column → dark pentagon, dot top-left. A dot in the wrong corner (**1R**); C wrong shape (**1R**); D shape one step too far and dot wrong (**1R**); E wrong shading (**1R**).
+**X15. C** "partly" signals other reasons too (historians also point to defence worries before the Second World War). A, B, E misread what "partly" refers to (**WP**); D **EXT** (the writer gives one reason, so does know some of it).
+**X16. A** 1938 → 1960 → a few years later → the late 1960s → decades later. B, C, D, E **NIT** as the main structure (C is one sentence, **WP**).
+**X17. D** "rebuilding its cities and factories after the Second World War". A, B, C **NIT**; E **WP** (Australia's reserves were thought small).
+**X18. A** *flock* = gather or move in a crowd, like birds. B literal (**VOC**); C **OPP** ("within a few years"); D, E **NIT**.
+**X19. E** after all the work (dig, rail, ship), the reward depends on a price set far away. A **OPP**; B **NIT**; C **NIT**; D **OPP** (the pattern continues).
 
 ---
 
 ## Home Set
 
-### 1 · Spelling & vocabulary
-**2. Dictation sentences** (read each twice, slowly):
-1. *Iron ore is a valuable commodity, but its price can be volatile.*
-2. *Royalties add to the state's revenue and help pay for infrastructure such as roads and railways.*
-**3.** *port* = carry (*porter, report, deport, passport*) · *struct* = build (*instruction, destruction, obstruct*) · *nom* = law, management (*autonomy, economist, Deuteronomy*: accept any correct) · *flu/fluct* = flow, wave (*fluent, influx, superfluous*).
-**4.** a) autonomous b) diversify c) revenue d) volatile
+### 1 · Rewrite one paragraph
+Look for one clear improvement that matches the borrowed feature (e.g. a hook that names the audience, an anecdote with a concrete detail, a close that echoes the opening). Mark it against the same rubric line it improves; celebrate correctly spelt risky words.
 
-### 2 · Quantitative Reasoning
-1. **A** 45 km in ½ h → 90 km/h (B halved instead of doubled, **OPP**; E = 45 ÷ 30 per minute, **WU**).
-2. **C** 7 parts, \$12 each; Kai 4 × 12 = **\$48** (B \$36 is Mia's, **WP**; A one part, **PC**).
-3. **E** per kg: \$9.00 · \$8.00 · \$7.50 · \$7.00 · **\$6.50**.
-4. **B** real size 4.5 m × 3.5 m = **15.75 m²** (A 63 = 9 × 7 without scaling; C, E place value; D = 63 ÷ 2).
-5. **D** 3 h 20 min = 3⅓ h; 250 ÷ 3⅓ = 250 × 3⁄10 = **75 km/h** (A 250 ÷ 3.2, treated 20 min as 0.2 h, **WU**; B 250 ÷ 3, **PC**).
-6. **A** differences 4, 6, 8, 10, **12** → 42 (also *n*(*n* + 1)).
-7. **C** 2 × 1.5 × 0.8 = 2.4 m³ = **2 400 L** (1 m³ = 1 000 L; A, B, E power-of-ten slips; D added the sides).
-8. **E** outcomes HH, HT, TH, TT: exactly one head = 2 of 4 = **½** (B ⅓ treats HT/TH as one outcome; A ¼ counts only HT).
-9. **B** \$100 → \$120 → \$120 − \$24 = **\$96** (A assumes +20% and −20% cancel: the classic trap; 20% of the *bigger* number is taken off).
+### 2 · Spelling from memory
+a) The 12 list words + 3 My words, read in a mixed order. Mark letter by letter; the student writes each error correctly once.
+b) **Dictation sentences** (read each twice, slowly):
+1. *The price of iron ore is volatile, so the state's income can fluctuate from year to year.*
+2. *From the writer's perspective, depending on one resource has serious consequences for remote towns.*
 
-### 3 · Abstract Reasoning
-1. **B** the long row of five squares: a row of five can't fold (the end faces overlap). A, C, D, E are real nets.
-2. **A** dot: in the top row ring · plus · dot, the ends are opposite (skip one).
-3. **C** each hole is mirrored across the vertical fold: same height, same distance from the fold (four holes). A shows the punched holes only (**PC**); B, D wrong mirror line; E translated, not mirrored (**MIR** trap reversed).
-4. **E** dot on top, plus at the front, dark on the right. A mirror (**MIR**); B dot + ring (**OPF**); C plus + blank (**OPF**); D ring + dot (**OPF**).
-5. **B** top view (front at the bottom); A its mirror (**MIR**); C the front view; D, E wrong squares.
-6. **D** four holes round the centre (unfold the up-fold, then the side fold). A, E only one fold undone (**PC**); B, C wrong lines.
-7. **A** shape gains a side (pentagon → hexagon) **and** shading swaps (white → dark). D right shape, wrong shading (**1R**); B, C wrong shape; E octagon skips a step.
-8. **E** a quarter turn clockwise (as the arrow does). B mirror (**MIR**); A anticlockwise; C half turn; D turned and mirrored.
-9. **C** a line appears in the third box only if it is in **exactly one** of the first two (shared lines cancel). Row 3: (vertical, horizontal, diagonal) combined with (horizontal): the horizontal cancels → **vertical + diagonal**. A kept the shared line; E (plus) is the answer to rows 1–2 (**WP**); B, D drop the wrong line.
+### 3 · Quantitative Reasoning
+1. **A** 45 km in ½ h → **90 km/h**. B halved instead of doubled (**OPP**); C 45 ÷ 3 (**UNIT**); D tripled (**UNIT**); E 45 ÷ 30 per minute (**UNIT**).
+2. **C** 7 parts, \$12 each; Kai 4 × 12 = **\$48**. A one part (**PC**); B \$36 is Mia's (**WP**); D, E wrong part counts (**ORD**).
+3. **A** differences 4, 6, 8, 10, **12** → 42 (also *n*(*n* + 1)). B, C, D, E wrong next difference (**PC**).
+4. **E** per kg: \$9.00 · \$8.00 · \$7.50 · \$7.00 · **\$6.50**. A–D: compare per kg, not per packet (**UNIT**).
+5. **C** 2 × 1.5 × 0.8 = 2.4 m³ = **2 400 L** (1 m³ = 1 000 L). A, B, E power-of-ten slips (**UNIT**); D added the sides (**ORD**).
+6. **B** real size 4.5 m × 3.5 m = **15.75 m²**. A 63 = 9 × 7 without scaling (**PC**); C, E place value (**UNIT**); D = 63 ÷ 2 (**ORD**).
+7. **E** outcomes HH, HT, TH, TT: exactly one head = 2 of 4 = **½**. A ¼ counts only HT (**PC**); B ⅓ treats HT/TH as one outcome (**ORD**); C ¾ = "at least one" (**MQ**); D ⅛ three-coin thinking (**NIT**).
+8. **D** 3 h 20 min = 3⅓ h; 250 ÷ 3⅓ = 250 × 3⁄10 = **75 km/h**. A 250 ÷ 3.2, treating 20 min as 0.2 h (**UNIT**); B 250 ÷ 3 (**PC**); C, E guesses.
+9. **B** \$100 → \$120 → \$120 − \$24 = **\$96**. A assumes +20% and −20% cancel: the classic trap (**ORD**: the 20% is taken off the *bigger* number); C sign error (**OPP**); D, E one step only (**PC**).
+*Spread:* A 2 · B 2 · C 2 · D 1 · E 2. Items 3, 5, 7, 9 are spaced revision (S03, S04, S05, S02).
 
-### 4 · Reading
+### 4 · AR Sprint
+1. **B** the row of five can't fold (the end faces overlap). A, C, D, E are real nets (**1R**).
+2. **A** dot: in the top row ring · plus · dot, the ends are opposite (skip one). B–E touch the ring (**1R**).
+3. **D** the dot moves one corner clockwise each step; the shape alternates circle, square → circle, dot top-left. A wrong shape (**1R**); B dot did not move on (**1R**); C shading changed (**1R**); E dot moved two steps (**PC**).
+4. **C** each hole is mirrored across the vertical fold: same height, same distance from the fold. A punched holes only (**PC**); B heights swapped (**MIR**); D mirrored across a horizontal line (**MIR**); E slid across, not mirrored (**MIR**).
+5. **E** dot on top, plus at the front, dark on the right. A mirror (**MIR**); B, C, D each show an opposite pair (**1R**).
+6. **A** the shape gains a side **and** the shading swaps: pentagon → dark hexagon. B, C, D, E keep one rule only (**1R**); E (octagon) skips a step.
+7. **B** top view, front at the bottom. A its mirror (**MIR**); C the front view (**MQ**); D, E wrong squares (**PC**).
+8. **A** dots per row 1, 2, 3; shape per column → circle with three dots. B wrong count (**1R**); C, D wrong shape (**1R**); E one dot (**1R**).
+9. **D** four holes round the centre (unfold the up-fold, then the side fold). A only one fold undone (**PC**); B, C wrong lines (**MIR**); E diagonal pair (**MIR**).
+10. **E** a quarter turn clockwise, as the arrow does. A anticlockwise (**MIR**: wrong way); B mirror (**MIR**); C half turn (**PC**); D turned and mirrored (**MIR**).
+11. **C** a line appears in the third box only if it is in **exactly one** of the first two. Row 3: (vertical, horizontal, diagonal) with (horizontal) → **vertical + diagonal**. A kept the shared line (**1R**); B, D drop the wrong line (**1R**); E the answer to an earlier row (**WP**).
+*Spread:* A 3 · B 2 · C 2 · D 2 · E 2. Items 3, 6, 8, 10, 11 are spaced revision (S01–S05 rule types).
+
+### 5 · Reading
 1. **A** "rock containing iron combined with oxygen… the oxygen has to be pulled away". C **WP** (carbon is ¶3); B, D, E **NIT**.
-2. **D** "a layer of waste called slag, which floats on top". A coke; B, C, E **WP**.
+2. **D** "a layer of waste called slag, which floats on top". A coke (**WP**); B, C, E other parts of the furnace (**WP**).
 3. **B** iron → steel by burning off carbon. A, C **WP**; D, E **NIT**.
-4. **E** "too much carbon, which makes it brittle" (inference: more carbon → more brittle). A, B, C, D **NIT**.
-5. **A** process (furnace → steel) then the future (hydrogen, "green steel"). E: it explains, it doesn't instruct the reader.
-6. *Model:* the main text follows ore from the Pilbara to China's steel mills; this text explains what happens there, so the last sentence ties the two together and suggests the Pilbara trade could change if steelmaking changes. "May" shows uncertainty: green steel is still being tested and might not become cheap enough, so the writer avoids an over-confident claim.
+4. **E** "too much carbon, which makes it brittle". A, B, C, D **NIT**.
+5. **A** process (furnace → steel) then the future (hydrogen, "green steel"). B, C, D **NIT**; E **MQ**: it explains, it doesn't instruct.
+6. **C** "may" = possibility, not certainty: green steel is still being tested. A **OPP**; B, D **EXT**/**NIT**; E **OPP** (hydrogen is presented as cleaner).
+7. **B** Text 1 ends with ore shipped to China's steel mills; this text explains what happens there. A **NIT** (no driver); C **EXT**; D **NIT**; E **WP**.
+*Spread:* A 2 · B 2 · C 1 · D 1 · E 1.
 
-### 5 · Writing
-Look for direct address, a rhetorical question and one clear first argument from the opposite side (e.g. the money could fund a clinic or a bus service; the highway is being upgraded). Part b: an echo or a call to action ("Keep the light on."). Celebrate correctly spelt risky words.
+---
+
+## Re-test ideas for the next warm-up (new numbers, same trap)
+1. **Best buy with mixed units** (C2, **UNIT**): 450 g for \$3.15 or 1.2 kg for \$7.80? (\$7.00 vs \$6.50 per kg → 1.2 kg.)
+2. **Closing speed** (C5, **PC**): two cyclists 63 km apart ride towards each other at 18 km/h and 24 km/h. When do they meet? (1.5 h.)
+3. **Successive percentages** (M2, **ORD**): \$120, 20% off, then 10% off the sale price. (\$86.40, not \$84.)
+4. **Two folds, one punch** (D3 / S11, **PC**): draw the unfolded paper after folding up, then sideways, with one hole near a corner. (Four holes.)
+5. **Paragraph job** (R10, **WP**): give a new heading and ask which paragraph of a short text it fits.
 
 ---
 
 ## Teacher notes
-**How to run Session 6 (~95 min + extension):** A 5 · B 28 (strategy 4, **timed set 18, strictly timed**, then R19–R22 untimed 6) · C 14 · D 12 · Connections 5 · E 10 (strictly timed) · F 25 (strictly timed) · G if time. If short of time, set R21–R22, G and the Word List for home. Read the Part B strategy box aloud and model the skeleton skim on Text 1 *before* starting the timer (the student labels ¶1–¶3 with you, then the timer starts). For Part D, have a real cube net (paper) and a sheet of paper and a hole punch on the table: let the student check D2 and D4 physically **after** answering, then do the rest in their head.
+**How to run Session 6 (~102 min + Extension):** A 6 · B 18 (15-item timed set **strictly timed**, then Word power 3) · C 18 (worked examples 3, C1–C6 8, M1–M6 7; K1 if time, else first item next session) · D 15 (worked example 3, D1–D5 5, Sprint 7 **strictly timed**) · E 12 (**strictly timed**) · F 25 (**strictly timed**: plan 3, write 19, check 3) · G 5 · Error Log 3. If short of time, set G and the Word List for home. For Part D, have a paper cube net, a sheet of paper and a hole punch on the table: check D1 and D3 physically **after** answering.
 
-**What to record** (in the student's notes file): timed-set score and how many were unanswered at 18 min; which trap codes caught them (especially **WP** on structure questions); C7/C8 method (did they use the closing speed / ratio parts?); AR spatial items over 45 s and any **MIR** or **OPF** errors; writing word count and rubric score; three misspelt words for Session 7's warm-up.
+**What to record** (in the student's notes): timed-set score and number blank at 15 min; trap codes (especially **WP** on structure questions); whether C5/C6 used the closing speed / ratio parts; which mixed-revision items were wrong (that is the topic to re-test); sprint score and time, and any **MIR** or **1R** spatial errors; writing word count and rubric score; misspelt words for *My words*.
 
-**Misconceptions to listen for:** 15 min = 0.15 h (C2, H5); "average speed = average of the speeds" (X5); +20% then −20% returns to the start (H9); a mirror image counted as a turn (warm-up d, D3, D8, E11); counting a train's length or a bridge's length but not both (G1); in nets, assuming any two faces that look "far apart" are opposite (only the skip-one rule is safe).
+**Misconceptions to listen for:** 15 min = 0.15 h (C1, HW 8); "average speed = average of the speeds" (X7); +20% then −20% returns to the start (HW 9); successive discounts add (M2); doubling a non-proportional pattern (M3); a mirror image counted as a turn (warm-up d, D2, S6, E11); counting the train's length or the bridge's but not both (G1); in nets, assuming faces that look "far apart" are opposite (only skip-one is safe).
 
-**Checking the puzzles:** `python3 worksheets/gate/session-06/diagrams/make.py` prints every answer letter; it folds each net in code (outward normal and in-face directions per square), compares each cube option with all 24 rotations of the folded cube, simulates each paper fold by clipping and reflecting, and computes top/front/side views from the height map. It fails if any option list has a duplicate or the intended answer is not the only match.
+**Checking the puzzles:** `python3 worksheets/gate/session-06/diagrams/make.py` prints every answer letter. It folds each net in code (outward normal and in-face directions per square), compares each cube option with all 24 rotations of the folded cube, simulates each paper fold by clipping and reflecting, computes top/front/side views from the height map, and runs `check_unique` on the gate_ar puzzles. It fails if any option list has a duplicate or the intended answer is not the only match. Sprint file names do not follow the printed order (see the note at the top of `make.py`).
 
-**Sources for facts** (from established references; the build environment could not open web pages, so re-check before quoting precisely):
-- WA produces almost all of Australia's iron ore (mostly from the Pilbara); Australia is the world's largest iron ore exporter; China buys most of it; iron ore has been Australia's most valuable export in several recent years: Australian Government Office of the Chief Economist, *Resources and Energy Quarterly*; DFAT, *Australia's trade in goods and services*; WA Department of Energy, Mines, Industry Regulation and Safety (DEMIRS), *WA Mineral and Petroleum Statistics Digest*.
-- Royalty rate **7.5%** of royalty value for iron ore lump and fines (5% for beneficiated ore); iron ore royalties worth billions of dollars a year to WA: DEMIRS royalty rates; WA State Budget papers. Text 1 says "for most iron ore, 7.5%" to stay accurate.
-- Ore trains more than 2 km long with more than 200 wagons and several locomotives (BHP and Rio Tinto trains are typically around 2.4–2.8 km): company media material. The Newman–Port Hedland line (Mount Newman railway) is a little over 400 km (≈ 426 km): BHP. Text 1 says "more than 400 kilometres".
-- Rio Tinto's **AutoHaul** driverless heavy-haul trains, fully operating from about 2019, controlled from its Perth operations centre: Rio Tinto media releases (2018–2019). Text 1 says "since about 2019, one company has run many of its ore trains with no driver on board".
-- Haul trucks carrying more than 200 tonnes (e.g. ~220–290 t class trucks used in the Pilbara): manufacturer specifications.
-- Port Hedland ships hundreds of millions of tonnes a year and is among the largest bulk export ports in the world: Pilbara Ports, annual throughput reports. Dampier (and Cape Lambert) are Rio Tinto's export ports.
-- Rotary car dumpers and rotary couplers (wagons turned upside down without uncoupling): heavy-haul rail engineering references; Pilbara rail operators' descriptions.
-- Banded iron formations of the Hamersley Basin formed roughly 2.5 billion years ago as dissolved iron combined with oxygen produced by microbes: Geological Survey of Western Australia; links to Session 1's Great Oxidation Event. Text 1 hedges with "Scientists think" and "about".
-- Iron ore price swings: the price more than halved between 2013 and 2015 and more than doubled between 2019 and 2021 (monthly benchmark prices, e.g. World Bank commodity data). Text 1 says "at times more than halved, or more than doubled, within just a few years", with no figures.
-- Text 5: the Commonwealth embargo on iron ore exports from **1938**, eased in **1960**; first large Pilbara shipments to Japan in **1966** (Mount Goldsworthy via Port Hedland; Hamersley Iron via Dampier); towns of Newman, Tom Price and Paraburdoo built for the mines: WA Museum; Parliament of Australia background papers; company histories. Text 5 says "by the late 1960s" to avoid a precise date.
-- Blast furnace and steelmaking basics (coke, limestone, carbon monoxide reduction, slag, basic oxygen steelmaking, steel usually < 2% carbon; hydrogen direct reduction trials): standard chemistry and materials references.
-- Made up: all prices and rates in Part C, K1, X-items and the home set (labelled), the roadhouse and its sign, J. Pemberton's letter, the train driver.
+**Sources for facts** (from established references; re-check before quoting precisely):
+- WA produces almost all of Australia's iron ore (mostly from the Pilbara); China buys most of it; iron ore has been Australia's most valuable export in several recent years: Australian Government Office of the Chief Economist, *Resources and Energy Quarterly*; DFAT, *Australia's trade in goods and services*; WA Department of Energy, Mines, Industry Regulation and Safety (DEMIRS), *WA Mineral and Petroleum Statistics Digest*.
+- Royalty rate **7.5%** of royalty value for iron ore lump and fines (5% for beneficiated ore); iron ore royalties worth billions of dollars a year to WA: DEMIRS royalty rates; WA State Budget papers. Text 1 says "for most iron ore, 7.5%" and "a significant part of the state's revenue".
+- Ore trains more than 2 km long with more than 200 wagons (typically about 2.4–2.8 km): company media material. The Newman–Port Hedland line is a little over 400 km (≈ 426 km): BHP.
+- Rio Tinto's **AutoHaul** driverless heavy-haul trains, fully operating from about 2019, controlled from its Perth operations centre: Rio Tinto media releases (2018–2019).
+- Haul trucks carrying more than 200 tonnes (e.g. ~220–290 t class trucks in the Pilbara): manufacturer specifications.
+- Port Hedland ships hundreds of millions of tonnes a year and is among the largest bulk export ports in the world: Pilbara Ports annual throughput reports.
+- Rotary car dumpers and rotary couplers (wagons turned upside down without uncoupling): heavy-haul rail engineering references.
+- Banded iron formations of the Hamersley Basin formed roughly 2.5 billion years ago as dissolved iron combined with oxygen produced by microbes: Geological Survey of Western Australia. Text 1 hedges with "Scientists think" and "about".
+- Iron ore price swings: the price more than halved between 2013 and 2015 and more than doubled between 2019 and 2021 (monthly benchmark prices, e.g. World Bank commodity data). Text 1 gives no figures.
+- Text 4 (Extension): the Commonwealth embargo on iron ore exports from **1938**, eased in **1960**; first large Pilbara shipments to Japan in **1966**; towns of Newman, Tom Price and Paraburdoo built for the mines: WA Museum; Parliament of Australia background papers. Text 4 says "by the late 1960s".
+- Home-set text: blast furnace and steelmaking basics (coke, limestone, carbon monoxide reduction, slag, oxygen steelmaking, steel usually < 2% carbon; hydrogen direct-reduction trials): standard chemistry and materials references.
+- Made up: all prices and rates in Part C, K1, X-items and the home set (labelled), the roadhouse and its sign, J. Pemberton's letter, the uncle's story in the model speech.
