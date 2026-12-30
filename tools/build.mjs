@@ -245,7 +245,9 @@ for (const meta of jobs) {
   if (keepHtml) fs.copyFileSync(htmlPath, path.join(outDir, `${meta.id}.html`));
   fs.unlinkSync(htmlPath);
   const pages = countPages(out);
-  const cap = (meta.gate ? PAGE_CAP_GATE : PAGE_CAP)[meta.doc.code];
+  // The full mocks (S09, S11) and the February pack (S10) are test booklets: WS cap 24.
+  const gateBooklet = meta.gate && Number(meta.week) >= 9 && meta.doc.code === 'WS';
+  const cap = gateBooklet ? 24 : (meta.gate ? PAGE_CAP_GATE : PAGE_CAP)[meta.doc.code];
   const warn = cap && pages > cap ? `  ⚠ over the ${cap}-page cap` : '';
   console.log(`✔ ${meta.id}  rev ${meta.rev}  ${pages} pp${warn}  →  ${path.relative(ROOT, out)}`);
 }

@@ -80,49 +80,109 @@
 *Start the timer. About 3 minutes to skim and read, then **under 1 minute per question**. Write each letter in the grid; circle the number of any item you ⚑ flag. Guess and move on after 90 s.* **Start time: ________**
 
 **R1.** ⭐ ⏱ 30 s Which paragraph of Text 1 explains how the ore **formed**?
-**A** ¶1 · **B** ¶2 · **C** ¶3 · **D** ¶5 · **E** ¶6
+**A** ¶1
+**B** ¶2
+**C** ¶3
+**D** ¶5
+**E** ¶6
 
 **R2.** ⭐ ⏱ 30 s According to ¶4, what is unusual about some Pilbara ore trains?
-**A** They also carry passengers. · **B** They are powered by the sun. · **C** They run only at night. · **D** They run with no driver on board. · **E** They travel all the way to China.
+**A** They also carry passengers.
+**B** They are powered by the sun.
+**C** They run only at night.
+**D** They run with no driver on board.
+**E** They travel all the way to China.
 
 **R3.** ⭐⭐ ⏱ 45 s ¶1 **primarily** serves to
-**A** grab the reader's interest with a striking picture and introduce the journey the text will follow · **B** explain how locomotives work · **C** argue that the trains are too long · **D** compare the Pilbara with Perth · **E** give the exact length of the longest train
+**A** grab the reader's interest with a striking picture and introduce the journey the text will follow
+**B** explain how locomotives work
+**C** argue that the trains are too long
+**D** compare the Pilbara with Perth
+**E** give the exact length of the longest train
 
 **R4.** ⭐⭐ ⏱ 45 s Which best describes how ¶3, ¶4 and ¶5 are organised?
-**A** a problem followed by a solution · **B** a comparison of two mining companies · **C** the steps of a process, in chronological order · **D** one person's story · **E** arguments for and against mining
+**A** a problem followed by a solution
+**B** a comparison of two mining companies
+**C** the steps of a process, in chronological order
+**D** one person's story
+**E** arguments for and against mining
 
 **R5.** ⭐⭐ ⏱ 30 s In ¶7, the word *volatile* is closest in meaning to
-**A** explosive · **B** valuable · **C** steady · **D** low · **E** likely to change suddenly
+**A** explosive
+**B** valuable
+**C** steady
+**D** low
+**E** likely to change suddenly
 
 **R6.** ⭐⭐ ⏱ 45 s Which words in ¶7 signal a **cause-and-effect** link?
-**A** *As a result* · **B** *Over the past twenty years* · **C** *However* · **D** *at times* · **E** *Every train*
+**A** *As a result*
+**B** *Over the past twenty years*
+**C** *However*
+**D** *at times*
+**E** *Every train*
 
 **R7.** ⭐⭐ ⏱ 45 s In ¶6, a *royalty* is
-**A** a member of a king's or queen's family · **B** a tax paid by mine workers · **C** the profit a mining company makes · **D** a payment to the state for the right to dig up its minerals · **E** the price of steel in China
+**A** a member of a king's or queen's family
+**B** a tax paid by mine workers
+**C** the profit a mining company makes
+**D** a payment to the state for the right to dig up its minerals
+**E** the price of steel in China
 
 **R8.** ⭐⭐⭐ ⏱ 1 min Why does the writer mention schools, hospitals and roads in ¶6?
-**A** to show that mining companies build schools · **B** to show how money from mining reaches ordinary West Australians · **C** to describe where miners live · **D** to suggest the government spends too much · **E** to explain what steel is used for
+**A** to show that mining companies build schools
+**B** to show how money from mining reaches ordinary West Australians
+**C** to describe where miners live
+**D** to suggest the government spends too much
+**E** to explain what steel is used for
 
 **R9.** ⭐⭐⭐ ⏱ 1 min The final sentence of Text 1 mainly
-**A** describes what the trains look like at night · **B** warns that trains are dangerous · **C** introduces a new topic for the next text · **D** proves that the price will fall · **E** links the economics back to the opening image of the train, suggesting WA's future depends on this trade
+**A** describes what the trains look like at night
+**B** warns that trains are dangerous
+**C** introduces a new topic for the next text
+**D** proves that the price will fall
+**E** links the economics back to the opening image of the train, suggesting WA's future depends on this trade
 
 **R10.** ⭐⭐⭐ ⏱ 1 min Which heading best fits ¶7?
-**A** Two billion years in the making · **B** Tipped upside down · **C** Riding the price roller-coaster · **D** From hole to heap · **E** Who buys the ore?
+**A** Two billion years in the making
+**B** Tipped upside down
+**C** Riding the price roller-coaster
+**D** From hole to heap
+**E** Who buys the ore?
 
 **R11.** ⭐ ⏱ 45 s The writer of Text 2 mainly wants
-**A** WA to build other industries so it does not depend on iron ore alone · **B** the mines to close straight away · **C** more trains to carry ore to the port · **D** China to pay more for iron ore · **E** families to move away from Hedland
+**A** WA to build other industries so it does not depend on iron ore alone
+**B** the mines to close straight away
+**C** more trains to carry ore to the port
+**D** China to pay more for iron ore
+**E** families to move away from Hedland
 
 **R12.** ⭐⭐ ⏱ 45 s Which sentence from Text 2 is a **fact**, not an opinion?
-**A** "It is foolish to put all our eggs in one ore truck." · **B** "Our leaders should be using today's royalties…" · **C** "The boom will not last forever." · **D** "I am proud of what this region does." · **E** "Iron ore is a non-renewable resource."
+**A** "It is foolish to put all our eggs in one ore truck."
+**B** "Our leaders should be using today's royalties…"
+**C** "The boom will not last forever."
+**D** "I am proud of what this region does."
+**E** "Iron ore is a non-renewable resource."
 
 **R13.** ⭐⭐ ⏱ 45 s The title "Don't put all our eggs in one ore truck" is
-**A** a literal instruction about transporting food · **B** a twist on a well-known saying, used to make the warning memorable · **C** a fact about mining safety · **D** a rhetorical question · **E** a quotation from an expert
+**A** a literal instruction about transporting food
+**B** a twist on a well-known saying, used to make the warning memorable
+**C** a fact about mining safety
+**D** a rhetorical question
+**E** a quotation from an expert
 
 **R14.** ⭐⭐⭐ ⏱ 1 min Which best describes the letter-writer's **attitude** to mining, compared with Text 1?
-**A** Text 2 says mining has brought no benefits at all. · **B** Text 1 argues that the mines should close. · **C** Text 2 never mentions royalties. · **D** Text 2 values mining but argues about its risks and costs far more forcefully than Text 1's balanced account. · **E** Both texts take exactly the same view.
+**A** Text 2 says mining has brought no benefits at all.
+**B** Text 1 argues that the mines should close.
+**C** Text 2 never mentions royalties.
+**D** Text 2 values mining but argues about its risks and costs far more forcefully than Text 1's balanced account.
+**E** Both texts take exactly the same view.
 
 **R15.** ⭐⭐⭐ ⏱ 1 min 🔗 *Cross-text.* Which statement fits the **perspective** of **both** writers?
-**A** Each is written in the first person. · **B** Each argues that the mines should close. · **C** Each points out a risk in depending so heavily on iron ore. · **D** Each describes the red dust from the stockpiles. · **E** Each gives exact figures for the price of iron ore.
+**A** Each is written in the first person.
+**B** Each argues that the mines should close.
+**C** Each points out a risk in depending so heavily on iron ore.
+**D** Each describes the red dust from the stockpiles.
+**E** Each gives exact figures for the price of iron ore.
 
 **Finish time: ________** Score: ______ / 15 Flagged: ______
 
@@ -154,29 +214,53 @@ g) Build a word meaning *able to be carried*: ____________
 ### Practice ⭐ → ⭐⭐⭐ (6 items, ~8 min)
 
 **C1.** ⭐ ⏱ 45 s A ute travels at 80 km/h for 2 hours 15 minutes. How far does it go?
-**A** 180 km · **B** 172 km · **C** 160 km · **D** 200 km · **E** 120 km
+**A** 180 km
+**B** 172 km
+**C** 160 km
+**D** 200 km
+**E** 120 km
 
 **C2.** ⭐⭐ ⏱ 1 min At a roadhouse *(made-up prices)*, which is the **best buy** per litre?
-**A** 375 mL can for \$2.40 · **B** 600 mL bottle for \$3.60 · **C** 1.25 L bottle for \$6.50 · **D** 2 L bottle for \$9.80 · **E** 4 cans of 375 mL for \$8.40
+**A** 375 mL can for \$2.40
+**B** 600 mL bottle for \$3.60
+**C** 1.25 L bottle for \$6.50
+**D** 2 L bottle for \$9.80
+**E** 4 cans of 375 mL for \$8.40
 
 <!-- work:2 -->
 
 **C3.** ⭐⭐ ⏱ 45 s Concrete is mixed from cement, sand and gravel in the ratio 1 : 2 : 4 by mass. How much sand is in 350 kg of concrete?
-**A** 50 kg · **B** 100 kg · **C** 117 kg · **D** 200 kg · **E** 175 kg
+**A** 50 kg
+**B** 100 kg
+**C** 117 kg
+**D** 200 kg
+**E** 175 kg
 
 | |
 |---|
 | **C4.** ⭐⭐ ⏱ 1 min The graph shows an ore train's trip from a mine to a port. What was its **fastest** speed?<br>![Distance-time graph of an ore train: distance from the mine against time in hours, with a stop and two moving sections](diagrams/train-graph.svg) |
 
-**A** 50 km/h · **B** 150 km/h · **C** 75 km/h · **D** 125 km/h · **E** 31.25 km/h
+**A** 50 km/h
+**B** 150 km/h
+**C** 75 km/h
+**D** 125 km/h
+**E** 31.25 km/h
 
 **C5.** ⭐⭐⭐ ⏱ 1 min 15 s At 9:00 am an empty train leaves a port at 75 km/h towards a mine 400 km away. At the same moment a loaded train leaves the mine at 50 km/h towards the port on a parallel track. At what time do they pass each other?
-**A** 12:20 pm · **B** 5:00 pm · **C** 12:00 noon · **D** 2:20 pm · **E** 12:12 pm
+**A** 12:20 pm
+**B** 5:00 pm
+**C** 12:00 noon
+**D** 2:20 pm
+**E** 12:12 pm
 
 <!-- work:2 -->
 
 **C6.** ⭐⭐⭐ ⏱ 1 min 15 s On a camp bus the ratio of boys to girls is 3 : 5. Six more boys get on, and now there are equal numbers of boys and girls. How many girls are on the bus?
-**A** 9 · **B** 24 · **C** 30 · **D** 15 · **E** 12
+**A** 9
+**B** 24
+**C** 30
+**D** 15
+**E** 12
 
 <!-- work:2 -->
 
@@ -184,29 +268,57 @@ g) Build a word meaning *able to be carried*: ____________
 *No topic labels: decide for yourself what kind of problem each one is.*
 
 **M1.** ⏱ 45 s What is 48 ÷ (6 − 2) × 3 + 5?
-**A** 9 · **B** 41 · **C** 7 · **D** 96 · **E** 36
+**A** 9
+**B** 41
+**C** 7
+**D** 96
+**E** 36
 
 **M2.** ⏱ 1 min A jacket costs \$80. It is marked 25% off, and then a further 10% is taken off the sale price at the register. What do you pay?
-**A** \$52 · **B** \$60 · **C** \$26 · **D** \$72 · **E** \$54
+**A** \$52
+**B** \$60
+**C** \$26
+**D** \$72
+**E** \$54
 
 **M3.** ⏱ 1 min A pattern of squares uses 4, 7, 10, … matchsticks. How many matchsticks are in the **20th** shape?
-**A** 61 · **B** 60 · **C** 64 · **D** 80 · **E** 62
+**A** 61
+**B** 60
+**C** 64
+**D** 80
+**E** 62
 
 **M4.** ⏱ 1 min A fish tank is 50 cm long, 40 cm wide and 30 cm high. How many litres does it hold when full?
-**A** 600 L · **B** 6 L · **C** 60 L · **D** 6 000 L · **E** 120 L
+**A** 600 L
+**B** 6 L
+**C** 60 L
+**D** 6 000 L
+**E** 120 L
 
 **M5.** ⏱ 1 min The mean of four numbers is 15. A fifth number is added and the mean becomes 17. What is the fifth number?
-**A** 25 · **B** 17 · **C** 2 · **D** 85 · **E** 16
+**A** 25
+**B** 17
+**C** 2
+**D** 85
+**E** 16
 
 **M6.** ⏱ 1 min 15 s In a class, ⅖ of the students catch the bus. ¾ of the **rest** walk, and the other 6 are driven. How many students are in the class?
-**A** 24 · **B** 40 · **C** 16 · **D** 30 · **E** 18
+**A** 24
+**B** 40
+**C** 16
+**D** 30
+**E** 18
 
 <!-- work:3 -->
 
 ### Connections: the reading text in numbers (1 item, ~2 min)
 
 **K1.** ⏱ 1 min 30 s A company sells iron ore worth \$40 million and pays the royalty rate in Text 1 ¶6. Next year the price **halves** (¶7) and it sells the same amount of ore. How much **less** royalty does the state receive?
-**A** \$3 million · **B** \$20 million · **C** \$1.5 million · **D** \$0.75 million · **E** \$6 million
+**A** \$3 million
+**B** \$20 million
+**C** \$1.5 million
+**D** \$0.75 million
+**E** \$6 million
 
 <!-- work:2 -->
 
@@ -311,28 +423,60 @@ g) Build a word meaning *able to be carried*: ____________
 > At an ore port, a loaded train creeps forward through a building that looks like a giant tin can lying on its side. This is a **car dumper**. Inside, steel clamps grip a wagon, and the whole cage rolls over until the wagon is upside down. Thousands of kilograms of ore crash into a pit below, where conveyors carry them off to the stockpiles. Then the cage rolls back and the train inches forward to bring the next wagon in. Remarkably, the wagons never need to be uncoupled. Each one has a special coupling at one end that can swivel, so a wagon can turn right over while it is still attached to its neighbours.
 
 **E1.** ⏱ 45 s Why can the wagons be emptied without being uncoupled?
-**A** The clamps are very strong. · **B** The train moves very slowly. · **C** Each wagon has a coupling that can swivel. · **D** The ore is light. · **E** The wagons are emptied from the bottom.
+**A** The clamps are very strong.
+**B** The train moves very slowly.
+**C** Each wagon has a coupling that can swivel.
+**D** The ore is light.
+**E** The wagons are emptied from the bottom.
 
 **E2.** ⏱ 45 s In Text 3, *stockpiles* are
-**A** wagons waiting to be filled · **B** mine pits · **C** piles of coins · **D** ships · **E** large heaps of stored material
+**A** wagons waiting to be filled
+**B** mine pits
+**C** piles of coins
+**D** ships
+**E** large heaps of stored material
 
 **E3.** ⏱ 1 min The main purpose of Text 3 is to
-**A** persuade readers to visit a port · **B** argue that dumpers are dangerous · **C** compare trains with ships · **D** explain how ore wagons are emptied at a port · **E** tell a story about a train driver
+**A** persuade readers to visit a port
+**B** argue that dumpers are dangerous
+**C** compare trains with ships
+**D** explain how ore wagons are emptied at a port
+**E** tell a story about a train driver
 
 **E4.** ⏱ 45 s In Text 1 ¶6, *revenue* is closest in meaning to
-**A** income · **B** spending · **C** debts · **D** savings · **E** taxes paid by workers
+**A** income
+**B** spending
+**C** debts
+**D** savings
+**E** taxes paid by workers
 
 **E5.** ⏱ 45 s A speed of 20 metres per second is how many kilometres per hour?
-**A** 20 · **B** 1.2 · **C** 120 · **D** 72 · **E** 7.2
+**A** 20
+**B** 1.2
+**C** 120
+**D** 72
+**E** 7.2
 
 **E6.** ⏱ 1 min When a number is tripled and then 8 is subtracted, the result is 10 more than the number. What is the number?
-**A** 6 · **B** 3 · **C** 18 · **D** 1 · **E** 9
+**A** 6
+**B** 3
+**C** 18
+**D** 1
+**E** 9
 
 **E7.** ⏱ 1 min The mean of five numbers is 12. Four of them are 10, 15, 9 and 14. What is the fifth?
-**A** 11 · **B** 12 · **C** 48 · **D** 9.6 · **E** 60
+**A** 11
+**B** 12
+**C** 48
+**D** 9.6
+**E** 60
 
 **E8.** ⏱ 1 min A train leaves Newman at 10:45 pm and arrives 7 h 40 min later. When does it arrive?
-**A** 5:25 am · **B** 6:25 pm · **C** 3:05 am · **D** 6:05 am · **E** 6:25 am
+**A** 5:25 am
+**B** 6:25 pm
+**C** 3:05 am
+**D** 6:05 am
+**E** 6:25 am
 
 | |
 |---|
@@ -393,10 +537,18 @@ Time taken: ______ min Score: ______ / 12 Questions flagged: ______
 *Beyond GATE level: QR and AR only.*
 
 **G1.** ⭐⭐⭐⭐ ⏱ 1 min 30 s A 2.4 km ore train travelling at 60 km/h crosses a 600 m railway bridge. How long is it from the moment the front reaches the bridge until the last wagon leaves it?
-**A** 36 seconds · **B** 2 min 24 s · **C** 1 min 48 s · **D** 3 minutes · **E** 4 minutes
+**A** 36 seconds
+**B** 2 min 24 s
+**C** 1 min 48 s
+**D** 3 minutes
+**E** 4 minutes
 
 **G2.** ⭐⭐⭐⭐ ⏱ 1 min 30 s Ana and Ben share some money in the ratio 5 : 3. Ana then gives Ben \$24, and now they have the same amount. How much money is there altogether?
-**A** \$96 · **B** \$144 · **C** \$192 · **D** \$240 · **E** \$384
+**A** \$96
+**B** \$144
+**C** \$192
+**D** \$240
+**E** \$384
 
 <!-- work:2 -->
 
@@ -482,21 +634,41 @@ Fill each gap with a word from the list (1–12), changing its form if needed. C
 **X2.** ⭐⭐ (45 s) Which is cheaper per kilogram: 2.5 kg of rice for \$9.00, or 4 kg for \$13.60? ____________ by ________ per kg
 
 **X3.** ⭐⭐⭐ (1 min) On a map with scale 1 : 2 000 000, two towns are 4.5 cm apart. How far apart are they really?
-**A** 9 km · **B** 900 km · **C** 45 km · **D** 450 km · **E** 90 km
+**A** 9 km
+**B** 900 km
+**C** 45 km
+**D** 450 km
+**E** 90 km
 
 **X4.** ⭐⭐⭐ (1 min 30 s) *(made-up prices)* A ship carries 180 000 tonnes of ore sold at US\$100 a tonne. If A\$1 = US\$0.60, what is the cargo worth in **Australian** dollars?
-**A** A\$10.8 million · **B** A\$30 million · **C** A\$18 million · **D** A\$3 million · **E** A\$300 million
+**A** A\$10.8 million
+**B** A\$30 million
+**C** A\$18 million
+**D** A\$3 million
+**E** A\$300 million
 
 **X5.** ⭐⭐⭐ (1 min) An alloy of 240 g is made of gold and copper in the ratio 3 : 5. How much gold must be **added** to make the ratio 1 : 1? ________ g
 
 **X6.** ⭐⭐⭐ (1 min 15 s) A road train leaves a roadhouse at 6:00 am travelling at 80 km/h. A ute leaves the same roadhouse at 7:30 am at 100 km/h on the same road. When does the ute catch up?
-**A** 9:30 am · **B** 12:00 noon · **C** 1:30 pm · **D** 3:30 pm · **E** 1:00 pm
+**A** 9:30 am
+**B** 12:00 noon
+**C** 1:30 pm
+**D** 3:30 pm
+**E** 1:00 pm
 
 **X7.** ⭐⭐⭐⭐ (1 min 30 s) A train travels 400 km loaded at 50 km/h, then returns empty along the same track at 80 km/h. What is its **average speed** for the whole round trip, to the nearest km/h?
-**A** 65 km/h · **B** 62 km/h · **C** 60 km/h · **D** 70 km/h · **E** 57 km/h
+**A** 65 km/h
+**B** 62 km/h
+**C** 60 km/h
+**D** 70 km/h
+**E** 57 km/h
 
 **X8.** ⭐⭐⭐⭐ (1 min) A 4 × 4 × 4 cube is painted on the outside, then cut into 64 small cubes. How many small cubes have paint on **exactly one** face?
-**A** 24 · **B** 8 · **C** 16 · **D** 32 · **E** 36
+**A** 24
+**B** 8
+**C** 16
+**D** 32
+**E** 36
 
 **X9.** ⭐⭐⭐⭐ (3 min) Estimate. Suppose (round, made-up numbers) a port ships **500 million tonnes** of ore a year and each train carries about **30 000 tonnes**. Roughly how many trains must arrive **each day**? Give one reason the real number might differ.
 
@@ -530,16 +702,36 @@ Fill each gap with a word from the list (1–12), changing its form if needed. C
 > For most of the twentieth century, hardly anyone thought the Pilbara's iron was worth much. In 1938 the federal government banned the export of iron ore, partly because it believed Australia's reserves were small and should be saved for local steelmaking. Then, in 1960, the ban was eased. Geologists flocked north, and within a few years they had mapped some of the largest deposits on Earth. Japan, rebuilding its cities and factories after the Second World War, became the first great customer. By the late 1960s, new railways and ports had been carved out of the spinifex, and ore was leaving Port Hedland and Dampier by the shipload. Towns such as Newman, Tom Price and Paraburdoo grew almost from nothing. Decades later China's booming cities overtook Japan as the biggest buyer, but the pattern had been set: dig, rail, ship, and wait for the price.
 
 **X15.** (1 min) *partly* (sentence 2) suggests that
-**A** the ban was only partly enforced · **B** the reserves were only partly mapped · **C** there were other reasons for the ban too · **D** the writer does not know why the ban began · **E** only some ore was banned
+**A** the ban was only partly enforced
+**B** the reserves were only partly mapped
+**C** there were other reasons for the ban too
+**D** the writer does not know why the ban began
+**E** only some ore was banned
 
 **X16.** (1 min) Text 4 is mainly organised
-**A** in chronological order · **B** as a problem and its solution · **C** as a comparison of Japan and China · **D** as a list of towns · **E** as an argument for mining
+**A** in chronological order
+**B** as a problem and its solution
+**C** as a comparison of Japan and China
+**D** as a list of towns
+**E** as an argument for mining
 
 **X17.** (1 min) According to Text 4, why did Japan want iron ore?
-**A** Its mines had closed. · **B** China asked it to. · **C** Australia lowered its prices. · **D** It was rebuilding cities and factories after the war. · **E** Its reserves were small.
+**A** Its mines had closed.
+**B** China asked it to.
+**C** Australia lowered its prices.
+**D** It was rebuilding cities and factories after the war.
+**E** Its reserves were small.
 
 **X18.** (1 min) *Geologists flocked north* means that geologists
-**A** went north in large numbers · **B** studied birds in the north · **C** slowly moved north over many years · **D** were sent north · **E** flew north
+**A** went north in large numbers
+**B** studied birds in the north
+**C** slowly moved north over many years
+**D** were sent north
+**E** flew north
 
 **X19.** (1 min) "dig, rail, ship, and wait for the price" suggests that
-**A** the price is always rising · **B** mining is simple and safe · **C** China controls the railways · **D** the trade is finished · **E** after all the work, WA's reward depends on a price set elsewhere
+**A** the price is always rising
+**B** mining is simple and safe
+**C** China controls the railways
+**D** the trade is finished
+**E** after all the work, WA's reward depends on a price set elsewhere

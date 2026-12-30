@@ -24,7 +24,11 @@
 ![Warm-up c: a white triangle with a small dark circle inside becomes a dark circle with a small white triangle inside, as a white square with a small dark star inside becomes a question mark, options A to E](diagrams/ar-w1.svg)
 
 **d)** *(Reading, S02)* *"The council's plan met fierce opposition, but in the end it was **adopted**."* Here *adopted* most nearly means
-**A** taken into a family · **B** accepted and put into use · **C** argued about · **D** thrown out · **E** copied from somewhere else ______
+**A** taken into a family
+**B** accepted and put into use
+**C** argued about
+**D** thrown out
+**E** copied from somewhere else ______
 
 <div style="break-inside: avoid">
 
@@ -82,34 +86,74 @@
 *Circle the letter. Start your timer: **12 minutes** for both texts and Questions 1–10.*
 
 **1.** ⭐ ⏱ 30 s Which sentence from Text 1 is a **fact** (it could be checked)?
-**A** "It is time Western Australia stopped being the stubborn odd one out." · **B** "A referendum is only a snapshot of the public mood." · **C** "In 2009 … about 54.6 per cent of voters rejected it." · **D** "Cafés and restaurants would boom." · **E** "Opponents, meanwhile, cling to fairy tales."
+**A** "It is time Western Australia stopped being the stubborn odd one out."
+**B** "A referendum is only a snapshot of the public mood."
+**C** "In 2009 … about 54.6 per cent of voters rejected it."
+**D** "Cafés and restaurants would boom."
+**E** "Opponents, meanwhile, cling to fairy tales."
 
 **2.** ⭐⭐ ⏱ 45 s The **tone** of ¶5 is best described as
-**A** respectful and balanced · **B** anxious and uncertain · **C** neutral and scientific · **D** nostalgic and gentle · **E** mocking and dismissive
+**A** respectful and balanced
+**B** anxious and uncertain
+**C** neutral and scientific
+**D** nostalgic and gentle
+**E** mocking and dismissive
 
 **3.** ⭐⭐ ⏱ 45 s In ¶3 the columnist says the trial summers "were scorchers, people were cranky, and they blamed the clock." This is best described as
-**A** a statistic from the referendum · **B** a claim about cause, given without evidence · **C** a quotation from an expert · **D** a concession to the other side · **E** a fact confirmed by Text 2
+**A** a statistic from the referendum
+**B** a claim about cause, given without evidence
+**C** a quotation from an expert
+**D** a concession to the other side
+**E** a fact confirmed by Text 2
 
 **4.** ⭐⭐ ⏱ 45 s Why is "Everyone I spoke to at my local café last week wants daylight saving back" a weak basis for the **generalisation** that "most of Perth agrees"?
-**A** The café is too far from the city centre. · **B** The columnist does not name the café. · **C** People in cafés are usually in a good mood. · **D** A small group the writer happened to meet may not represent the whole city. · **E** The conversation happened in winter.
+**A** The café is too far from the city centre.
+**B** The columnist does not name the café.
+**C** People in cafés are usually in a good mood.
+**D** A small group the writer happened to meet may not represent the whole city.
+**E** The conversation happened in winter.
 
 **5.** ⭐⭐ ⏱ 1 min In ¶5 the writer calls the opponents' views "fairy tales" mainly in order to
-**A** make their arguments seem silly without seriously answering the strongest of them · **B** prove scientifically that curtains do not fade · **C** show respect for farmers · **D** tell a story for young readers · **E** admit that the opponents have a point
+**A** make their arguments seem silly without seriously answering the strongest of them
+**B** prove scientifically that curtains do not fade
+**C** show respect for farmers
+**D** tell a story for young readers
+**E** admit that the opponents have a point
 
 **6.** ⭐⭐ ⏱ 30 s In ¶5, *cling to* is closest in meaning to
-**A** let go of · **B** argue about · **C** hold on to stubbornly · **D** laugh at · **E** write down
+**A** let go of
+**B** argue about
+**C** hold on to stubbornly
+**D** laugh at
+**E** write down
 
 **7.** ⭐⭐ ⏱ 45 s According to Text 2, which city has the biggest difference between its longest and shortest days?
-**A** Darwin · **B** Perth · **C** Sydney · **D** Hobart · **E** They are all about the same.
+**A** Darwin
+**B** Perth
+**C** Sydney
+**D** Hobart
+**E** They are all about the same.
 
 **8.** ⭐⭐⭐ ⏱ 1 min *(Both texts)* Leaving out facts that don't help your side is **bias** by omission. Using Text 2, which fact does the columnist **leave out** of ¶6?
-**A** Hobart has longer summer days than Perth. · **B** Time zones are roughly 15° wide. · **C** Earth's tilt causes the seasons. · **D** Darwin is closer to the equator than Perth. · **E** Queensland and the Northern Territory, like WA, do not change their clocks.
+**A** Hobart has longer summer days than Perth.
+**B** Time zones are roughly 15° wide.
+**C** Earth's tilt causes the seasons.
+**D** Darwin is closer to the equator than Perth.
+**E** Queensland and the Northern Territory, like WA, do not change their clocks.
 
 **9.** ⭐⭐⭐ ⏱ 45 s The label "clock-dinosaurs" (¶7) is **loaded language** because it
-**A** accurately describes farmers · **B** suggests opponents are old-fashioned and bound to die out, without proving them wrong · **C** is a scientific term · **D** tells us when the first referendum was held · **E** is a fact about history
+**A** accurately describes farmers
+**B** suggests opponents are old-fashioned and bound to die out, without proving them wrong
+**C** is a scientific term
+**D** tells us when the first referendum was held
+**E** is a fact about history
 
 **10.** ⭐⭐⭐ ⏱ 1 min *(Both texts)* Text 2 suggests that "wasting its best light on sleeping suburbs" (Text 1, ¶1) is misleading because
-**A** daylight saving would move some morning light into the evening, but would not add any extra daylight · **B** the sun does not rise until 7 am in Perth · **C** most people in Perth are awake at 5 am · **D** summer sunlight is weaker in the morning · **E** Perth has fewer daylight hours than Darwin in summer
+**A** daylight saving would move some morning light into the evening, but would not add any extra daylight
+**B** the sun does not rise until 7 am in Perth
+**C** most people in Perth are awake at 5 am
+**D** summer sunlight is weaker in the morning
+**E** Perth has fewer daylight hours than Darwin in summer
 
 Time: ______ min Score: ______ / 10
 
@@ -150,7 +194,11 @@ c) *incredible* ________________________ d) *advocate* ________________________
 
 **C1.** ⭐ ⏱ 45 s What is the perimeter of this shape? All corners are right angles.
 ![A staircase shape with three equal steps; the bottom edge is 12 cm and the left edge is 9 cm](diagrams/qr-c1.svg)
-**A** 21 cm · **B** 36 cm · **C** 42 cm · **D** 48 cm · **E** 108 cm
+**A** 21 cm
+**B** 36 cm
+**C** 42 cm
+**D** 48 cm
+**E** 108 cm
 
 </div>
 
@@ -158,7 +206,11 @@ c) *incredible* ________________________ d) *advocate* ________________________
 
 **C2.** ⭐⭐ ⏱ 45 s What is the area of the shaded shape?
 ![A 14 cm by 10 cm rectangle with a 6 cm wide, 4 cm deep notch cut out of the middle of the top edge](diagrams/qr-c3.svg)
-**A** 140 cm² · **B** 56 cm² · **C** 164 cm² · **D** 116 cm² · **E** 92 cm²
+**A** 140 cm²
+**B** 56 cm²
+**C** 164 cm²
+**D** 116 cm²
+**E** 92 cm²
 
 </div>
 
@@ -166,50 +218,94 @@ c) *incredible* ________________________ d) *advocate* ________________________
 
 **C3.** ⭐⭐ ⏱ 45 s Four angles meet at a point: 128°, a right angle, and two equal angles marked *x*. What is *x*?
 ![Four lines meeting at a point, making angles of 128 degrees, a right angle, x and x](diagrams/qr-c4.svg)
-**A** 142° · **B** 71° · **C** 26° · **D** 116° · **E** 52°
+**A** 142°
+**B** 71°
+**C** 26°
+**D** 116°
+**E** 52°
 
 </div>
 
 **C4.** ⭐⭐ ⏱ 1 min It is 6:50 pm in Hobart on a January evening (Tasmania uses daylight saving in summer). What time is it in Perth?
-**A** 3:50 pm · **B** 4:50 pm · **C** 9:50 pm · **D** 8:50 pm · **E** 5:50 pm
+**A** 3:50 pm
+**B** 4:50 pm
+**C** 9:50 pm
+**D** 8:50 pm
+**E** 5:50 pm
 
 <div style="break-inside: avoid">
 
 **C5.** ⭐⭐⭐ ⏱ 1 min *(Year 7 stretch)* A parallelogram has a base of 12 cm, a perpendicular height of 7 cm and slanted sides of 8 cm. A triangle with base 6 cm and height 4 cm is cut out. What area is left (shaded)?
 ![A shaded parallelogram, base 12 cm, perpendicular height 7 cm, slanted side 8 cm, with an unshaded triangle of base 6 cm and height 4 cm cut out of it](diagrams/qr-c8.svg)
-**A** 84 cm² · **B** 96 cm² · **C** 60 cm² · **D** 108 cm² · **E** 72 cm²
+**A** 84 cm²
+**B** 96 cm²
+**C** 60 cm²
+**D** 108 cm²
+**E** 72 cm²
 
 </div>
 
 **C6.** ⭐⭐⭐ ⏱ 1 min 30 s A fish tank is 60 cm long, 30 cm wide and 40 cm high. It is filled to 5 cm below the top. Then 9 L of water is drained out. How deep is the water now?
-**A** 35 cm · **B** 30 cm · **C** 26 cm · **D** 25 cm · **E** 5 cm
+**A** 35 cm
+**B** 30 cm
+**C** 26 cm
+**D** 25 cm
+**E** 5 cm
 
 ### Mixed revision: Sessions 1–3 ⭐⭐ → ⭐⭐⭐
 *Same timer. Name the skill before you start each one.*
 
 **C7.** ⭐⭐ ⏱ 45 s *(S01)* 60 − 4 × (9 − 6)² ÷ 3 =
-**A** 12 · **B** 52 · **C** 168 · **D** 48 · **E** 24
+**A** 12
+**B** 52
+**C** 168
+**D** 48
+**E** 24
 
 **C8.** ⭐⭐ ⏱ 45 s *(S01)* I multiply a number by 4, subtract 7, then divide by 3. The answer is 11. What was my number?
-**A** 10 · **B** 40 · **C** 13.5 · **D** 6.5 · **E** 33
+**A** 10
+**B** 40
+**C** 13.5
+**D** 6.5
+**E** 33
 
 **C9.** ⭐⭐ ⏱ 1 min *(S02)* A school has 480 students. 35% walk to school, ¼ come by bus and the rest are driven. How many are driven?
-**A** 168 · **B** 312 · **C** 120 · **D** 360 · **E** 192
+**A** 168
+**B** 312
+**C** 120
+**D** 360
+**E** 192
 
 **C10.** ⭐⭐ ⏱ 45 s *(S02)* Which is the **largest**?
-**A** ³⁄₅ · **B** 0.615 · **C** ⁵⁄₈ · **D** 61% · **E** 0.62
+**A** ³⁄₅
+**B** 0.615
+**C** ⁵⁄₈
+**D** 61%
+**E** 0.62
 
 **C11.** ⭐⭐⭐ ⏱ 1 min *(S03)* Square tables are pushed together in a row. One table seats 4, two tables seat 6, three tables seat 8. How many tables are needed to seat **50**?
-**A** 24 · **B** 25 · **C** 13 · **D** 48 · **E** 26
+**A** 24
+**B** 25
+**C** 13
+**D** 48
+**E** 26
 
 **C12.** ⭐⭐⭐ ⏱ 1 min 30 s *(S03)* Two pies and a drink cost \$13.50. One pie and two drinks cost \$10.50 *(made-up prices)*. How much is one pie?
-**A** \$2.50 · **B** \$8.00 · **C** \$3.00 · **D** \$6.75 · **E** \$5.50
+**A** \$2.50
+**B** \$8.00
+**C** \$3.00
+**D** \$6.75
+**E** \$5.50
 
 <!-- work:2 -->
 
 ### Connections: the numbers in the text
 **C13.** ⭐⭐⭐ ⏱ 1 min 30 s In the 2009 referendum (Text 1, ¶3), **624 304** people voted No and **519 899** voted Yes. The No vote beat the Yes vote by about what percentage **of all the votes**?
-**A** 4.6% · **B** 20% · **C** 9% · **D** 17% · **E** 54.6%
+**A** 4.6%
+**B** 20%
+**C** 9%
+**D** 17%
+**E** 54.6%
 
 Time: ______ min Score: ______ / 13
 
@@ -376,28 +472,60 @@ Sprint time: ______ min ______ s Score: ______ / 12 Flagged: ______
 > *(A made-up advertisement written for this worksheet.)*
 
 **E1.** ⏱ 45 s What does the note marked \* suggest about "9 out of 10 users"?
-**A** It comes from a small group who chose to reply, so it may not represent all users. · **B** It proves the clock works. · **C** It was a scientific experiment. · **D** Every customer was surveyed. · **E** The users were sleep experts.
+**A** It comes from a small group who chose to reply, so it may not represent all users.
+**B** It proves the clock works.
+**C** It was a scientific experiment.
+**D** Every customer was surveyed.
+**E** The users were sleep experts.
 
 **E2.** ⏱ 45 s Which of these is an **opinion**, not an **objective** fact?
-**A** The clock brightens over 30 minutes. · **B** It costs \$89. · **C** It offers five sounds. · **D** "Your body will thank you!" · **E** The survey asked 20 customers.
+**A** The clock brightens over 30 minutes.
+**B** It costs \$89.
+**C** It offers five sounds.
+**D** "Your body will thank you!"
+**E** The survey asked 20 customers.
 
 **E3.** ⏱ 30 s *Rejuvenated* most nearly means
-**A** sleepy · **B** refreshed and full of energy · **C** older · **D** annoyed · **E** confused
+**A** sleepy
+**B** refreshed and full of energy
+**C** older
+**D** annoyed
+**E** confused
 
 **E4.** ⏱ 45 s "Hurry: stocks are limited!" is mainly meant to
-**A** describe the factory · **B** explain the price · **C** describe the sounds · **D** compare the clock with alarms · **E** create urgency so that readers buy without stopping to think
+**A** describe the factory
+**B** explain the price
+**C** describe the sounds
+**D** compare the clock with alarms
+**E** create urgency so that readers buy without stopping to think
 
 **E5.** ⏱ 1 min The SunUp is reduced by 15% in a sale. What is the sale price?
-**A** \$74.00 · **B** \$13.35 · **C** \$75.65 · **D** \$104.35 · **E** \$76.65
+**A** \$74.00
+**B** \$13.35
+**C** \$75.65
+**D** \$104.35
+**E** \$76.65
 
 **E6.** ⏱ 45 s A flight leaves Perth at 11:50 pm and lands in Singapore (same time zone) at 5:25 am the next day (made-up timetable). How long is the flight?
-**A** 6 h 35 min · **B** 5 h 35 min · **C** 6 h 25 min · **D** 5 h 25 min · **E** 17 h 35 min
+**A** 6 h 35 min
+**B** 5 h 35 min
+**C** 6 h 25 min
+**D** 5 h 25 min
+**E** 17 h 35 min
 
 **E7.** ⏱ 1 min In a triangle, one angle is twice another, and the third angle is 72°. What is the smallest angle?
-**A** 72° · **B** 54° · **C** 108° · **D** 18° · **E** 36°
+**A** 72°
+**B** 54°
+**C** 108°
+**D** 18°
+**E** 36°
 
 **E8.** ⏱ 1 min 15 s A cube has a total surface area of 150 cm². What is its volume?
-**A** 125 cm³ · **B** 25 cm³ · **C** 150 cm³ · **D** 625 cm³ · **E** 216 cm³
+**A** 125 cm³
+**B** 25 cm³
+**C** 150 cm³
+**D** 625 cm³
+**E** 216 cm³
 
 <div style="break-inside: avoid">
 
@@ -483,10 +611,18 @@ Time taken: ______ min Score: ______ / 12 Questions flagged: ______
 *Beyond GATE level. QR and AR only.*
 
 **G1.** ⭐⭐⭐⭐ ⏱ 1 min 30 s What is the smaller angle between the hands of a clock at **3:30**? *(Careful: the hour hand moves too.)*
-**A** 90° · **B** 105° · **C** 75° · **D** 60° · **E** 82.5°
+**A** 90°
+**B** 105°
+**C** 75°
+**D** 60°
+**E** 82.5°
 
 **G2.** ⭐⭐⭐⭐ ⏱ 2 min How many minutes after 3:00 are the two hands of a clock **exactly on top of each other** for the first time? *(The minute hand turns 6° a minute; the hour hand turns 0.5° a minute.)*
-**A** 15 min · **B** 16⁴⁄₁₁ min · **C** 18 min · **D** 13¹¹⁄₁₃ min · **E** 16 min
+**A** 15 min
+**B** 16⁴⁄₁₁ min
+**C** 18 min
+**D** 13¹¹⁄₁₃ min
+**E** 16 min
 
 <div style="break-inside: avoid">
 
@@ -592,28 +728,48 @@ Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover
 **X2.** ⭐⭐ (30 s) A square has an area of 81 cm². What is its perimeter? ________
 
 **X3.** ⭐⭐ (30 s) 3.05 km + 870 m + 45 000 cm =
-**A** 4 370 m · **B** 1 625 m · **C** 4 820 m · **D** 8 420 m · **E** 43 700 m
+**A** 4 370 m
+**B** 1 625 m
+**C** 4 820 m
+**D** 8 420 m
+**E** 43 700 m
 
 **X4.** ⭐⭐ (1 min) What is the size of each interior angle of a **regular hexagon**? *(Hint: split it into triangles from one corner.)* ________
 
 **X5.** ⭐⭐⭐ (1 min) A box is 32 cm long, 20 cm wide and 12 cm high on the inside. How many 4 cm cubes fit inside it exactly?
-**A** 7 680 · **B** 40 · **C** 16 · **D** 480 · **E** 120
+**A** 7 680
+**B** 40
+**C** 16
+**D** 480
+**E** 120
 
 <div style="break-inside: avoid">
 
 **X6.** ⭐⭐⭐ (1 min) In triangle ABC, AB = AC. Side BC is extended to D, and angle ACD = 116°. What is angle BAC?
 ![Isosceles triangle ABC with equal sides AB and AC marked; BC is extended to D, and the exterior angle at C is 116 degrees](diagrams/qr-c7.svg)
-**A** 64° · **B** 58° · **C** 116° · **D** 52° · **E** 26°
+**A** 64°
+**B** 58°
+**C** 116°
+**D** 52°
+**E** 26°
 
 </div>
 
 **X7.** ⭐⭐⭐ (1 min 15 s) A flight leaves Perth at 6:40 pm on Monday and takes 17 h 25 min (made-up timetable). London is 8 hours behind Perth in January. What is the local time in London when it lands?
-**A** 12:05 pm Tuesday · **B** 4:05 am Tuesday · **C** 8:05 pm Tuesday · **D** 4:05 am Wednesday · **E** 11:05 pm Monday
+**A** 12:05 pm Tuesday
+**B** 4:05 am Tuesday
+**C** 8:05 pm Tuesday
+**D** 4:05 am Wednesday
+**E** 11:05 pm Monday
 
 <!-- work:2 -->
 
 **X8.** ⭐⭐⭐ (1 min 15 s) A rectangular garden bed, 6 m by 4 m, has a path 1 m wide all the way around the **outside**. What is the area of the path?
-**A** 20 m² · **B** 48 m² · **C** 24 m² · **D** 28 m² · **E** 22 m²
+**A** 20 m²
+**B** 48 m²
+**C** 24 m²
+**D** 28 m²
+**E** 22 m²
 
 <!-- work:2 -->
 
@@ -669,13 +825,29 @@ Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover
 > *A. Moretti, Harvey (an imaginary letter written for this worksheet)*
 
 **X16.** ⭐⭐⭐ (45 s) Which sentence is the writer's **concession**?
-**A** "I milk cows near Harvey." · **B** "The milk tanker, the school bus and the stock agent all do." · **C** "I accept that an extra hour of evening light suits many people in Perth." · **D** "I am only asking them to notice that the question has been put to voters four times." · **E** "Your columnist calls people like me 'clock-dinosaurs'."
+**A** "I milk cows near Harvey."
+**B** "The milk tanker, the school bus and the stock agent all do."
+**C** "I accept that an extra hour of evening light suits many people in Perth."
+**D** "I am only asking them to notice that the question has been put to voters four times."
+**E** "Your columnist calls people like me 'clock-dinosaurs'."
 
 **X17.** ⭐⭐⭐ (1 min) The column said, "the sun hasn't moved, so let them ignore the clock." How does the letter answer this?
-**A** It says the sun does move. · **B** It insults the columnist. · **C** It calls for a fifth referendum. · **D** It says farmers should start work later. · **E** It agrees the sun ignores the clock, but shows the farmer depends on people who follow the clock.
+**A** It says the sun does move.
+**B** It insults the columnist.
+**C** It calls for a fifth referendum.
+**D** It says farmers should start work later.
+**E** It agrees the sun ignores the clock, but shows the farmer depends on people who follow the clock.
 
 **X18.** ⭐⭐⭐ (45 s) Compared with Text 1, the **tone** of the letter is best described as
-**A** mocking and sarcastic · **B** calm and reasonable · **C** furious and threatening · **D** confused and uncertain · **E** cheerful and joking
+**A** mocking and sarcastic
+**B** calm and reasonable
+**C** furious and threatening
+**D** confused and uncertain
+**E** cheerful and joking
 
 **X19.** ⭐⭐⭐⭐ (1 min) The writer's main purpose is to
-**A** explain how a dairy farm works · **B** prove that daylight saving harms cows · **C** argue that Perth people are silly · **D** persuade readers that the No voters had real reasons that deserve respect · **E** ask for a fifth referendum
+**A** explain how a dairy farm works
+**B** prove that daylight saving harms cows
+**C** argue that Perth people are silly
+**D** persuade readers that the No voters had real reasons that deserve respect
+**E** ask for a fifth referendum

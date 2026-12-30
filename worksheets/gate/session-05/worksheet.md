@@ -109,34 +109,74 @@
 *Circle the letter.*
 
 **1.** ⭐ ⏱ 30 s According to Table 1, approximately how many years passed between the rediscovery of the tortoise and the start of Perth Zoo's breeding program?
-**A** 26 · **B** 30 · **C** 36 · **D** 41 · **E** 150
+**A** 26
+**B** 30
+**C** 36
+**D** 41
+**E** 150
 
 **2.** ⭐ ⏱ 45 s In ¶2, the word *ephemeral* is closest in meaning to
-**A** lasting only part of the year · **B** very deep · **C** extremely salty · **D** protected by law · **E** dug by people
+**A** lasting only part of the year
+**B** very deep
+**C** extremely salty
+**D** protected by law
+**E** dug by people
 
 **3.** ⭐⭐ ⏱ 45 s Interpret Figure 1. In how many of the monthly readings did the swamp hold water in the **dry** year?
-**A** 2 · **B** 7 · **C** 25 · **D** 12 · **E** 5
+**A** 2
+**B** 7
+**C** 25
+**D** 12
+**E** 5
 
 **4.** ⭐⭐ ⏱ 1 min Which statement is **best supported** by Figure 1 together with ¶5?
-**A** In a dry year the swamp never holds any water. · **B** In a dry year the tortoise has fewer months in which to feed and grow. · **C** The swamp is deepest in the middle of summer. · **D** Western swamp tortoises prefer water deeper than 30 cm. · **E** Winter rainfall in the south-west has halved since the 1970s.
+**A** In a dry year the swamp never holds any water.
+**B** In a dry year the tortoise has fewer months in which to feed and grow.
+**C** The swamp is deepest in the middle of summer.
+**D** Western swamp tortoises prefer water deeper than 30 cm.
+**E** Winter rainfall in the south-west has halved since the 1970s.
 
 **5.** ⭐⭐ ⏱ 45 s According to ¶1 and ¶2, the species went unrecorded for so long mainly because
-**A** scientists were not interested in reptiles · **B** it lived only inside Perth Zoo · **C** it had moved 300 km south · **D** it is small and spends much of the year hidden in a hole or under leaf litter · **E** its museum specimen had been lost
+**A** scientists were not interested in reptiles
+**B** it lived only inside Perth Zoo
+**C** it had moved 300 km south
+**D** it is small and spends much of the year hidden in a hole or under leaf litter
+**E** its museum specimen had been lost
 
 **6.** ⭐⭐ ⏱ 45 s In ¶2, a tortoise that *aestivates*
-**A** rests through the hot, dry season · **B** sleeps through the cold winter · **C** migrates to a wetter swamp · **D** lays its eggs underwater · **E** feeds only at night
+**A** rests through the hot, dry season
+**B** sleeps through the cold winter
+**C** migrates to a wetter swamp
+**D** lays its eggs underwater
+**E** feeds only at night
 
 **7.** ⭐⭐ ⏱ 45 s What is the main purpose of Table 1?
-**A** to prove that the breeding program has failed · **B** to compare the tortoise with other reptiles · **C** to give a quick summary of the key dates in the tortoise's story · **D** to show how many eggs a female lays · **E** to explain how tortoises are bred
+**A** to prove that the breeding program has failed
+**B** to compare the tortoise with other reptiles
+**C** to give a quick summary of the key dates in the tortoise's story
+**D** to show how many eggs a female lays
+**E** to explain how tortoises are bred
 
 **8.** ⭐⭐⭐ ⏱ 1 min In Text 2, the tortoise eats "as if the world might end, / because each year it does." The "end of the world" represents
-**A** the arrival of foxes · **B** the swamp drying out at the end of the wet season · **C** the day it is taken to the zoo · **D** the coldest night of Makuru · **E** the end of the tortoise's life
+**A** the arrival of foxes
+**B** the swamp drying out at the end of the wet season
+**C** the day it is taken to the zoo
+**D** the coldest night of Makuru
+**E** the end of the tortoise's life
 
 **9.** ⭐⭐⭐ ⏱ 45 s *(both texts)* The line "You counted us once: not even thirty" connects most closely with which detail in Text 1?
-**A** the rediscovery in 1953 · **B** the 15-centimetre shell · **C** the trial release 300 km south · **D** the estimate for the late 1980s · **E** the 1 000 tortoises released
+**A** the rediscovery in 1953
+**B** the 15-centimetre shell
+**C** the trial release 300 km south
+**D** the estimate for the late 1980s
+**E** the 1 000 tortoises released
 
 **10.** ⭐⭐⭐ ⏱ 1 min The tone of the final stanza of Text 2 is best described as
-**A** joyful and confident · **B** bitter and accusing · **C** hopeless · **D** neutral and scientific · **E** uncertain but quietly determined
+**A** joyful and confident
+**B** bitter and accusing
+**C** hopeless
+**D** neutral and scientific
+**E** uncertain but quietly determined
 
 Score in 8 min: ______ / 10  After finishing: ______ / 10
 
@@ -166,24 +206,44 @@ c) *herbivore* (*herb* = plant) ________________________ d) *hibernate* ________
 ### Practice ⭐ → ⭐⭐⭐ ⏱ Set limit: **6 minutes** for Q1–6
 
 **1.** ⭐ ⏱ 30 s The numbers of hatchlings from six nests (made-up) were 3, 6, 5, 3, 4, 3. What is the **median**?
-**A** 3 · **B** 4 · **C** 4.5 · **D** 3.5 · **E** 6
+**A** 3
+**B** 4
+**C** 4.5
+**D** 3.5
+**E** 6
 
 **2.** ⭐ ⏱ 30 s A bag holds 4 dark, 6 light and 10 white counters. What is the probability of picking a **light** counter, as a percentage?
-**A** 6% · **B** 30% · **C** 60% · **D** 0.3% · **E** 20%
+**A** 6%
+**B** 30%
+**C** 60%
+**D** 0.3%
+**E** 20%
 
 **3.** ⭐⭐ ⏱ 45 s The Venn diagram shows which sports the 32 students in a class play. How many play **exactly one** of the two sports?
 
 ![Venn diagram for 32 students: 9 play netball only, 6 play both, 11 play football only, 6 play neither](diagrams/qr-venn.svg)
 
-**A** 26 · **B** 6 · **C** 20 · **D** 15 · **E** 32
+**A** 26
+**B** 6
+**C** 20
+**D** 15
+**E** 32
 
 **4.** ⭐⭐⭐ ⏱ 1 min Two fair spinners are spun: one is numbered 1 to 4, the other 1 to 3. The two numbers are added. What is the probability that the total is **5**?
-**A** 1⁄12 · **B** ¼ · **C** ⅓ · **D** 5⁄12 · **E** ⅙
+**A** 1⁄12
+**B** ¼
+**C** ⅓
+**D** 5⁄12
+**E** ⅙
 
 <!-- work:2 -->
 
 **5.** ⭐⭐⭐ ⏱ 1 min 30 s Ana, Ben and Cai volunteer at a tortoise reserve. One feeds the tortoises, one checks the fences and one tests the water. Ben does not feed the tortoises. Cai went to school with the water tester. Ana does not check the fences. Ana always arrives before the feeder. Who **feeds the tortoises**?
-**A** Ana · **B** Ben · **C** It cannot be worked out · **D** Ana or Cai · **E** Cai
+**A** Ana
+**B** Ben
+**C** It cannot be worked out
+**D** Ana or Cai
+**E** Cai
 
 | | feeds | fences | water |
 |---|---|---|---|
@@ -192,7 +252,11 @@ c) *herbivore* (*herb* = plant) ________________________ d) *hibernate* ________
 | Cai | | | |
 
 **6.** ⭐⭐⭐ ⏱ 1 min 30 s Truth-tellers always tell the truth and liars always lie. Pat says, "Quinn is a liar." Quinn says, "Pat and I are both truth-tellers." Rae says, "Quinn is a truth-teller." Who is telling the truth?
-**A** Pat only · **B** Quinn only · **C** Rae only · **D** Pat and Rae · **E** all three
+**A** Pat only
+**B** Quinn only
+**C** Rae only
+**D** Pat and Rae
+**E** all three
 
 <!-- work:2 -->
 
@@ -201,24 +265,48 @@ Score in 6 min: ______ / 6  After finishing: ______ / 6
 ### Mixed revision (Sessions 1–4) ⏱ Set limit: **6 minutes** for M1–M6
 
 **M1.** ⭐⭐ ⏱ 45 s *(S01)* 48 − 12 ÷ 4 × 3 + 2² =
-**A** 31 · **B** 51 · **C** 41 · **D** 35 · **E** 43
+**A** 31
+**B** 51
+**C** 41
+**D** 35
+**E** 43
 
 **M2.** ⭐⭐ ⏱ 45 s *(S02)* Entry to a wildlife park rises from \$40 to \$50. By what percentage has the price increased?
-**A** 25% · **B** 20% · **C** 10% · **D** 125% · **E** 80%
+**A** 25%
+**B** 20%
+**C** 10%
+**D** 125%
+**E** 80%
 
 **M3.** ⭐⭐ ⏱ 1 min *(S03)* In a sequence, each term is found by **doubling** the term before and then **subtracting 3**. The 4th term is 19. What is the 1st term?
-**A** 11 · **B** 8 · **C** 7 · **D** 5 · **E** 35
+**A** 11
+**B** 8
+**C** 7
+**D** 5
+**E** 35
 
 **M4.** ⭐⭐ ⏱ 1 min *(S03)* On a balance, two identical tins of tortoise food and a 300 g bag balance five of the same tins. How much does one tin weigh?
-**A** 60 g · **B** 150 g · **C** 100 g · **D** 300 g · **E** about 43 g
+**A** 60 g
+**B** 150 g
+**C** 100 g
+**D** 300 g
+**E** about 43 g
 
 **M5.** ⭐⭐⭐ ⏱ 1 min *(S04)* A rectangular pen is 12 m by 8 m. A path 1 m wide runs all the way round the **outside**. What is the area of the path?
-**A** 44 m² · **B** 40 m² · **C** 140 m² · **D** 96 m² · **E** 36 m²
+**A** 44 m²
+**B** 40 m²
+**C** 140 m²
+**D** 96 m²
+**E** 36 m²
 
 <!-- work:2 -->
 
 **M6.** ⭐⭐⭐ ⏱ 1 min *(S04)* An online talk starts at 7:30 pm Sydney time in January, when Sydney uses daylight saving (UTC+11). Perth is UTC+8. What time does it start in Perth?
-**A** 5:30 pm · **B** 10:30 pm · **C** 9:30 pm · **D** 3:30 pm · **E** 4:30 pm
+**A** 5:30 pm
+**B** 10:30 pm
+**C** 9:30 pm
+**D** 3:30 pm
+**E** 4:30 pm
 
 Score in 6 min: ______ / 6  After finishing: ______ / 6
 
@@ -312,28 +400,60 @@ Sprint time: ______ min ______ s  Score: ______ / 12  Flagged: ______
 > | loss of woodland | protecting reserves such as Dryandra |
 
 **E1.** ⏱ 45 s In this text, *tolerate* most nearly means
-**A** enjoy · **B** withstand · **C** produce · **D** avoid · **E** spread
+**A** enjoy
+**B** withstand
+**C** produce
+**D** avoid
+**E** spread
 
 **E2.** ⏱ 1 min Why does the writer explain that south-west animals "evolved alongside these plants"?
-**A** to show that numbats eat plants · **B** to prove that foxes are native · **C** to argue that 1080 should be banned · **D** to explain why baits can kill foxes without harming most native animals · **E** to describe how termites build tunnels
+**A** to show that numbats eat plants
+**B** to prove that foxes are native
+**C** to argue that 1080 should be banned
+**D** to explain why baits can kill foxes without harming most native animals
+**E** to describe how termites build tunnels
 
 **E3.** ⏱ 45 s What is the main purpose of the table?
-**A** to summarise the main threats and how people have responded · **B** to rank the threats from worst to least · **C** to list the numbat's food · **D** to show where numbats live · **E** to give the number of foxes baited
+**A** to summarise the main threats and how people have responded
+**B** to rank the threats from worst to least
+**C** to list the numbat's food
+**D** to show where numbats live
+**E** to give the number of foxes baited
 
 **E4.** ⏱ 1 min Which threat is named in **both** Text 1 and Text 3?
-**A** drying swamps · **B** feral cats · **C** termites · **D** cold weather · **E** foxes
+**A** drying swamps
+**B** feral cats
+**C** termites
+**D** cold weather
+**E** foxes
 
 **E5.** ⏱ 45 s The mean of 6, 8, 10, 13 and a fifth number is 10. What is the fifth number?
-**A** 10 · **B** 3 · **C** 13 · **D** 50 · **E** 12
+**A** 10
+**B** 3
+**C** 13
+**D** 50
+**E** 12
 
 **E6.** ⏱ 45 s A spinner has 8 equal sections numbered 1 to 8. What is the probability of spinning a **prime** number, as a decimal?
-**A** 0.5 · **B** 0.4 · **C** 0.375 · **D** 0.625 · **E** 4
+**A** 0.5
+**B** 0.4
+**C** 0.375
+**D** 0.625
+**E** 4
 
 **E7.** ⏱ 1 min In a survey of 40 people, 23 had seen a quokka in the wild, 15 had seen a numbat in the wild, and 8 had seen neither. How many had seen **both**?
-**A** 8 · **B** 2 · **C** 30 · **D** 6 · **E** 38
+**A** 8
+**B** 2
+**C** 30
+**D** 6
+**E** 38
 
 **E8.** ⏱ 1 min Five tortoises are weighed. Ash is heavier than Bo. Cy is lighter than Bo but heavier than Dee. Eli is heavier than Ash. Which tortoise is in the **middle**?
-**A** Ash · **B** Bo · **C** Cy · **D** Dee · **E** Eli
+**A** Ash
+**B** Bo
+**C** Cy
+**D** Dee
+**E** Eli
 
 **E9.** ⏱ 30 s
 ![Mini-test matrix E9: shapes with different numbers of sides and shading, bottom-right missing, options A to E](diagrams/ar-t1.svg)
@@ -503,25 +623,53 @@ Fill each gap with a word from 1–12. Use each word once. **Challenge:** cover 
 ![Column graph of rain measured at a Wheatbelt school (made-up data): April 20 mm, May 50 mm, June 85 mm, July 90 mm, August 75 mm, September 40 mm](diagrams/qr-rain.svg)
 
 **X3.** ⭐⭐ (45 s) How much more rain fell in the wettest month shown than in the driest month shown?
-**A** 90 mm · **B** 20 mm · **C** 70 mm · **D** 110 mm · **E** 55 mm
+**A** 90 mm
+**B** 20 mm
+**C** 70 mm
+**D** 110 mm
+**E** 55 mm
 
 **X4.** ⭐⭐ (1 min) What is the **mean** monthly rainfall for the six months on the graph?
-**A** 55 mm · **B** 62.5 mm · **C** 360 mm · **D** 60 mm · **E** 70 mm
+**A** 55 mm
+**B** 62.5 mm
+**C** 360 mm
+**D** 60 mm
+**E** 70 mm
 
 **X5.** ⭐⭐ (45 s) The mean of five numbers is 12. Four of them are 9, 15, 10 and 16. What is the fifth number?
-**A** 10 · **B** 12 · **C** 50 · **D** 60 · **E** 13
+**A** 10
+**B** 12
+**C** 50
+**D** 60
+**E** 13
 
 **X6.** ⭐⭐⭐ (1 min 30 s) Five whole numbers have a mode of 4 (and no other mode), a median of 5 and a mean of 6. What is the **largest possible range**?
-**A** 8 · **B** 7 · **C** 6 · **D** 13 · **E** 9
+**A** 8
+**B** 7
+**C** 6
+**D** 13
+**E** 9
 
 **X7.** ⭐⭐⭐ (1 min) Truth-tellers always tell the truth; liars always lie. Kim says, "Lou and I are **both** liars." Which is true?
-**A** Both are truth-tellers. · **B** Both are liars. · **C** Kim is a truth-teller and Lou is a liar. · **D** It cannot be worked out. · **E** Kim is a liar and Lou is a truth-teller.
+**A** Both are truth-tellers.
+**B** Both are liars.
+**C** Kim is a truth-teller and Lou is a liar.
+**D** It cannot be worked out.
+**E** Kim is a liar and Lou is a truth-teller.
 
 **X8.** ⭐⭐⭐⭐ (1 min 30 s) Two ordinary dice are rolled. What is the probability that the **larger** of the two numbers is 4? (If both show 4, the larger is 4.)
-**A** ⅙ · **B** ¼ · **C** 7⁄36 · **D** 1⁄9 · **E** ⅓
+**A** ⅙
+**B** ¼
+**C** 7⁄36
+**D** 1⁄9
+**E** ⅓
 
 **X9.** ⭐⭐⭐⭐ (1 min 30 s) Five cards are numbered 1, 2, 3, 4 and 5. Two cards are taken at random at the same time. What is the probability that the two numbers add to an **even** total?
-**A** ½ · **B** ⅗ · **C** ⅕ · **D** ⅖ · **E** 4⁄25
+**A** ½
+**B** ⅗
+**C** ⅕
+**D** ⅖
+**E** 4⁄25
 
 **X10.** ⭐⭐⭐ (1 min) In Figure 1 (Text 1), list the **wet-year** depths for the months when the swamp held water, then find their **median**. ________ cm
 
@@ -559,16 +707,36 @@ Fill each gap with a word from 1–12. Use each word once. **Challenge:** cover 
 > For a western swamp tortoise, this cycle decides almost everything. The rains of Makuru fill its swamp and bring it out of hiding; it feeds through Djilba and into Kambarang; and as the water disappears, it digs in to wait out the heat of Birak and Bunuru.
 
 **R1.** (45 s) According to Text 4, Noongar seasons are marked mainly by
-**A** dates on a calendar · **B** changes in weather, plants and animals · **C** the phases of the moon · **D** the start of the school year · **E** announcements by the Bureau of Meteorology
+**A** dates on a calendar
+**B** changes in weather, plants and animals
+**C** the phases of the moon
+**D** the start of the school year
+**E** announcements by the Bureau of Meteorology
 
 **R2.** (30 s) Which season is described as the hottest and driest time of the year?
-**A** Birak · **B** Djeran · **C** Kambarang · **D** Bunuru · **E** Makuru
+**A** Birak
+**B** Djeran
+**C** Kambarang
+**D** Bunuru
+**E** Makuru
 
 **R3.** (45 s) The writer says "The months below are only a rough guide" because
-**A** each season is read from signs in the land and may come early or late · **B** Noongar people never use months · **C** the table is out of date · **D** the weather is exactly the same every year · **E** there are six seasons, not four
+**A** each season is read from signs in the land and may come early or late
+**B** Noongar people never use months
+**C** the table is out of date
+**D** the weather is exactly the same every year
+**E** there are six seasons, not four
 
 **R4.** (1 min) Which conclusion can be drawn by **combining** Text 1 and Text 4?
-**A** The tortoise aestivates during Makuru. · **B** Noongar seasons begin on the same date every year. · **C** The tortoise is most likely to be feeding during Makuru and Djilba. · **D** Kambarang is the wettest season of the year. · **E** The tortoise lays its eggs during Bunuru.
+**A** The tortoise aestivates during Makuru.
+**B** Noongar seasons begin on the same date every year.
+**C** The tortoise is most likely to be feeding during Makuru and Djilba.
+**D** Kambarang is the wettest season of the year.
+**E** The tortoise lays its eggs during Bunuru.
 
 **R5.** (1 min) In the **dry** year of Figure 1, the swamp first holds water in which Noongar season?
-**A** Djeran · **B** Djilba · **C** Kambarang · **D** Birak · **E** Makuru
+**A** Djeran
+**B** Djilba
+**C** Kambarang
+**D** Birak
+**E** Makuru

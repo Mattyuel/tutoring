@@ -40,31 +40,67 @@ f) The mood at the memorial service was quiet and ______________.
 *Circle the letter. No calculator. Use the margin for working. Items 6–8 revise Sessions 1–2.*
 
 **1.** (30 s) What comes next? 80, 40, 20, 10, …
-**A** 0 · **B** 5 · **C** 2 · **D** 8 · **E** 1
+**A** 0
+**B** 5
+**C** 2
+**D** 8
+**E** 1
 
 **2.** (45 s) What is the 25th term of 4, 7, 10, 13, …?
-**A** 79 · **B** 75 · **C** 100 · **D** 76 · **E** 73
+**A** 79
+**B** 75
+**C** 100
+**D** 76
+**E** 73
 
 **3.** (1 min) I double a number, add 10, then divide by 4. The answer is 9. What was my number?
-**A** 13 · **B** 26 · **C** 8 · **D** 36 · **E** 7
+**A** 13
+**B** 26
+**C** 8
+**D** 36
+**E** 7
 
 **4.** (1 min) If *p* = 6 and *q* = 2, what is (*p* + *q*)² − 3*pq*?
-**A** 64 · **B** 4 · **C** 36 · **D** 100 · **E** 28
+**A** 64
+**B** 4
+**C** 36
+**D** 100
+**E** 28
 
 **5.** (1 min 15 s) Two balls and one cube weigh 20 g. One ball and two cubes weigh 22 g. How much does **one ball** weigh?
-**A** 8 g · **B** 7 g · **C** 6 g · **D** 10 g · **E** 14 g
+**A** 8 g
+**B** 7 g
+**C** 6 g
+**D** 10 g
+**E** 14 g
 
 **6.** (45 s) *(Session 2)* A \$45 board game goes **up** in price by 20%. What is the new price?
-**A** \$54 · **B** \$36 · **C** \$65 · **D** \$9 · **E** \$47
+**A** \$54
+**B** \$36
+**C** \$65
+**D** \$9
+**E** \$47
 
 **7.** (45 s) *(Session 1)* 6 + 18 ÷ 3 × 2 − 4 =
-**A** 12 · **B** 4 · **C** 16 · **D** 14 · **E** 5
+**A** 12
+**B** 4
+**C** 16
+**D** 14
+**E** 5
 
 **8.** (1 min) *(Session 2)* ¾ of a number is 36. What is ⅚ of the same number?
-**A** 30 · **B** 45 · **C** 48 · **D** 27 · **E** 40
+**A** 30
+**B** 45
+**C** 48
+**D** 27
+**E** 40
 
 **9.** (1 min 30 s) In a tile pattern, pattern 1 is **1** white tile surrounded by a border of **8** dark tiles. Pattern 2 is a 2 × 2 square of white tiles with **12** dark tiles around it. Pattern 3 is 3 × 3 white with **16** dark around it. How many **dark** tiles are in pattern 10?
-**A** 40 · **B** 44 · **C** 48 · **D** 100 · **E** 144
+**A** 40
+**B** 44
+**C** 48
+**D** 100
+**E** 144
 
 <!-- work:3 -->
 
@@ -104,24 +140,52 @@ Score in 6 min: ______ / 11  After finishing untimed: ______ / 11
 > **¶4** The strictest wind category in the building rules applies to a stretch of WA's north-west coast, where the most severe cyclones are expected. Builders sometimes grumble about the extra cost. Most residents who have sat through a severe cyclone, however, are glad that every screw was put in.
 
 **1.** (45 s) In ¶1, "not just a matter of style" means the features are not only
-**A** a building law · **B** a question of cost · **C** about how the houses look · **D** found in Perth · **E** a sign of wealth
+**A** a building law
+**B** a question of cost
+**C** about how the houses look
+**D** found in Perth
+**E** a sign of wealth
 
 **2.** (1 min) According to ¶2, why did many houses in Darwin fall apart?
-**A** Roofs weren't fixed firmly to the walls, so once a roof lifted, the walls had no bracing. · **B** Floodwater washed the houses away. · **C** The windows were too small. · **D** The houses were made of brick. · **E** The storm arrived at night.
+**A** Roofs weren't fixed firmly to the walls, so once a roof lifted, the walls had no bracing.
+**B** Floodwater washed the houses away.
+**C** The windows were too small.
+**D** The houses were made of brick.
+**E** The storm arrived at night.
 
 **3.** (45 s) In ¶3, *tie-downs* are
-**A** ropes thrown over a roof during a storm · **B** window shutters · **C** the building rules themselves · **D** drains that carry away rain · **E** a chain of strong connections from the roof to the foundations
+**A** ropes thrown over a roof during a storm
+**B** window shutters
+**C** the building rules themselves
+**D** drains that carry away rain
+**E** a chain of strong connections from the roof to the foundations
 
 **4.** (1 min) Builders must allow for a broken window **mainly** because
-**A** glass is expensive to replace · **B** wind rushing in can push the roof up from the inside · **C** flying glass could hurt people · **D** windows let in rain · **E** every window must have shutters by law
+**A** glass is expensive to replace
+**B** wind rushing in can push the roof up from the inside
+**C** flying glass could hurt people
+**D** windows let in rain
+**E** every window must have shutters by law
 
 **5.** (1 min) The last two sentences of ¶4 are best described as
-**A** furious · **B** fearful · **C** mocking · **D** balanced: they admit a complaint but come down on the side of safety · **E** detached and uninterested
+**A** furious
+**B** fearful
+**C** mocking
+**D** balanced: they admit a complaint but come down on the side of safety
+**E** detached and uninterested
 
 **6.** (1 min) *(with Text 1)* Jai tells Toby, "Dad says the roofs are tied down extra tight." Using *Built for the Wind*, why should this reassure Toby?
-**A** Roofs tied right through to the foundations are much less likely to lift off, which was one of Toby's fears. · **B** Tied-down roofs keep the rain out. · **C** Cyclone Tracy never reached the Pilbara. · **D** Builders grumble about the cost. · **E** All the windows have shutters.
+**A** Roofs tied right through to the foundations are much less likely to lift off, which was one of Toby's fears.
+**B** Tied-down roofs keep the rain out.
+**C** Cyclone Tracy never reached the Pilbara.
+**D** Builders grumble about the cost.
+**E** All the windows have shutters.
 
 **7.** (1 min) Which sentence best states the **main idea** of the whole text?
-**A** Cyclone Tracy struck Darwin on Christmas Day 1974. · **B** Builders dislike the cost of cyclone rules. · **C** Houses in Karratha look different from houses in Perth. · **D** Steel roofs are the best kind of roof. · **E** Lessons from past cyclones led to building rules that tie houses together so they survive the wind.
+**A** Cyclone Tracy struck Darwin on Christmas Day 1974.
+**B** Builders dislike the cost of cyclone rules.
+**C** Houses in Karratha look different from houses in Perth.
+**D** Steel roofs are the best kind of roof.
+**E** Lessons from past cyclones led to building rules that tie houses together so they survive the wind.
 
 Score in 8 min: ______ / 7  After finishing untimed: ______ / 7

@@ -34,34 +34,74 @@ b) Rewrite your paragraph using that one thing. Fix every spelling your tutor ci
 *Circle the letter. No calculator. Reverse-check each answer before moving on.*
 
 **1.** (45 s) *(S01)* 7 × 8 − 36 ÷ 4 =
-**A** 5 · **B** 47 · **C** 56 · **D** 9 · **E** 65
+**A** 5
+**B** 47
+**C** 56
+**D** 9
+**E** 65
 
 **2.** (1 min) *(S02)* A school has 250 students. Next year enrolments rise by 30%. How many students then?
-**A** 75 · **B** 280 · **C** 175 · **D** 325 · **E** 330
+**A** 75
+**B** 280
+**C** 175
+**D** 325
+**E** 330
 
 **3.** (45 s) *(S03)* 3n + 7 = 52. What is n?
-**A** 15 · **B** 45 · **C** 59 · **D** 135 · **E** 20
+**A** 15
+**B** 45
+**C** 59
+**D** 135
+**E** 20
 
 **4.** (1 min) *(S04)* A rectangle is 13 cm by 7 cm. A square has the **same perimeter**. What is the square's area?
-**A** 91 cm² · **B** 40 cm² · **C** 20 cm² · **D** 400 cm² · **E** 100 cm²
+**A** 91 cm²
+**B** 40 cm²
+**C** 20 cm²
+**D** 400 cm²
+**E** 100 cm²
 
 **5.** (1 min) *(S05)* The mean of 6, 9, 11, 16 and one more number is 12. The missing number is
-**A** 42 · **B** 60 · **C** 18 · **D** 12 · **E** 10.5
+**A** 42
+**B** 60
+**C** 18
+**D** 12
+**E** 10.5
 
 **6.** (1 min) *(S06)* 3 kg of apples cost \$7.50. At the same rate, 5 kg cost
-**A** \$12.50 · **B** \$2.50 · **C** \$37.50 · **D** \$10.50 · **E** \$9.50
+**A** \$12.50
+**B** \$2.50
+**C** \$37.50
+**D** \$10.50
+**E** \$9.50
 
 **7.** (45 s) *(S01)* Which is **NOT** a factor of 72?
-**A** 8 · **B** 9 · **C** 12 · **D** 16 · **E** 24
+**A** 8
+**B** 9
+**C** 12
+**D** 16
+**E** 24
 
 **8.** (45 s) *(S04)* A film starts at 6:50 pm and runs for 1 hour 45 minutes. It ends at
-**A** 7:35 pm · **B** 8:35 pm · **C** 8:05 pm · **D** 8:45 pm · **E** 9:35 pm
+**A** 7:35 pm
+**B** 8:35 pm
+**C** 8:05 pm
+**D** 8:45 pm
+**E** 9:35 pm
 
 **9.** (1 min) *(S07)* An \$80 price falls by 25%, then the **new** price rises by 25%. The final price is
-**A** \$80 · **B** \$60 · **C** \$100 · **D** \$85 · **E** \$75
+**A** \$80
+**B** \$60
+**C** \$100
+**D** \$85
+**E** \$75
 
 **10.** (1 min) *(S06)* A printer prints 18 pages in 45 seconds. At the same rate, how many pages does it print in 3 minutes?
-**A** 54 · **B** 24 · **C** 72 · **D** 135 · **E** 40
+**A** 54
+**B** 24
+**C** 72
+**D** 135
+**E** 40
 
 Score in 10 min: ______ / 10  After finishing untimed: ______ / 10
 
@@ -116,25 +156,53 @@ Score in 6½ min: ______ / 11  After finishing untimed: ______ / 11
 > **¶4** Priya shook his hand. She was smiling, but she left before anyone could see whether the smile lasted. I keep thinking about it. Priya was lots of people's first choice, but hardly anyone's second.
 
 **1.** (45 s) Why did the writer expect Priya to win?
-**A** She had measured the fountain. · **B** Jonah was away that day. · **C** She seemed the most popular and confident. · **D** She was the oldest candidate. · **E** Sam asked his voters to support her.
+**A** She had measured the fountain.
+**B** Jonah was away that day.
+**C** She seemed the most popular and confident.
+**D** She was the oldest candidate.
+**E** Sam asked his voters to support her.
 
 **2.** (45 s) The words "(a long way, for small legs)" in ¶1 mainly show
-**A** the writer's sympathy for the Year 1s · **B** the exact distance to the next fountain · **C** that Jonah exaggerates · **D** that the oval is new · **E** that the Year 1s are lazy
+**A** the writer's sympathy for the Year 1s
+**B** the exact distance to the next fountain
+**C** that Jonah exaggerates
+**D** that the oval is new
+**E** that the Year 1s are lazy
 
 **3.** (45 s) Why did the writer number Sam 3?
-**A** The writer dislikes pets. · **B** Sam came last in the count. · **C** Ms Tran told the class to. · **D** Sam forgot to give a speech. · **E** Sam's speech did not offer a real policy.
+**A** The writer dislikes pets.
+**B** Sam came last in the count.
+**C** Ms Tran told the class to.
+**D** Sam forgot to give a speech.
+**E** Sam's speech did not offer a real policy.
 
 **4.** (1 min) Which best explains why Jonah won?
-**A** He had the most first preferences. · **B** Priya withdrew. · **C** The teacher chose him. · **D** Most of Sam's voters gave Jonah their second preference. · **E** Everyone voted for him.
+**A** He had the most first preferences.
+**B** Priya withdrew.
+**C** The teacher chose him.
+**D** Most of Sam's voters gave Jonah their second preference.
+**E** Everyone voted for him.
 
 **5.** (45 s) "She left before anyone could see whether the smile lasted" suggests that Priya
-**A** was delighted with the result · **B** may have been hiding her disappointment · **C** was rude to Jonah · **D** was late for class · **E** wanted a recount
+**A** was delighted with the result
+**B** may have been hiding her disappointment
+**C** was rude to Jonah
+**D** was late for class
+**E** wanted a recount
 
 **6.** ⭐⭐⭐ (1 min) "Priya was lots of people's first choice, but hardly anyone's second" (¶4) explains
-**A** why Priya led the first count but lost once preferences were counted · **B** why Priya's speech was rude · **C** that most students disliked Priya · **D** why Priya was excluded first · **E** why Jonah had the most first preferences
+**A** why Priya led the first count but lost once preferences were counted
+**B** why Priya's speech was rude
+**C** that most students disliked Priya
+**D** why Priya was excluded first
+**E** why Jonah had the most first preferences
 
 **7.** (45 s) In ¶2, a *policy* is
-**A** a rule about pets · **B** a joke in a speech · **C** a type of election · **D** a plan of action a leader promises to carry out · **E** a vote
+**A** a rule about pets
+**B** a joke in a speech
+**C** a type of election
+**D** a plan of action a leader promises to carry out
+**E** a vote
 
 Score in 7 min: ______ / 7
 

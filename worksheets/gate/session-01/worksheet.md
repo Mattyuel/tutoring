@@ -88,35 +88,75 @@ Do the separate **Diagnostic Check** (`GATE-S01-DX`) first: Reading 9 min, Quant
 *Circle the letter. For Q4, write the proof.*
 
 **1.** ⭐ ⏱ 30 s According to ¶1, the word *stromatolite* comes from Greek words meaning
-**A** breathing stone · **B** layered stone · **C** living rock · **D** sea dome · **E** ancient builder
+**A** breathing stone
+**B** layered stone
+**C** living rock
+**D** sea dome
+**E** ancient builder
 
 **2.** ⭐ ⏱ 45 s Which of these is **NOT** given in ¶3 as part of the reason stromatolites survive in Hamelin Pool?
-**A** A seagrass bank slows ocean water entering the pool. · **B** The hot, dry climate evaporates water quickly. · **C** The water is about twice as salty as seawater. · **D** Few grazing animals can survive there. · **E** The pool is too deep for snails to reach the domes.
+**A** A seagrass bank slows ocean water entering the pool.
+**B** The hot, dry climate evaporates water quickly.
+**C** The water is about twice as salty as seawater.
+**D** Few grazing animals can survive there.
+**E** The pool is too deep for snails to reach the domes.
 
 **3.** ⭐⭐ ⏱ 45 s In ¶4, the word *accumulate* is closest in meaning to
-**A** disappear · **B** react · **C** escape · **D** build up · **E** be measured
+**A** disappear
+**B** react
+**C** escape
+**D** build up
+**E** be measured
 
 **4.** ⭐⭐ ⏱ 45 s In ¶2, why do the microbes grow upwards through the trapped grains?
-**A** to reach the light they need for photosynthesis · **B** to escape the salty water · **C** because minerals push them up · **D** to stay away from snails · **E** because sand piles up around the sides
+**A** to reach the light they need for photosynthesis
+**B** to escape the salty water
+**C** because minerals push them up
+**D** to stay away from snails
+**E** because sand piles up around the sides
 Proof (quote 3–6 words): ________________________________________
 
 **5.** ⭐⭐ ⏱ 45 s The writer includes the sentence "A single footprint can crush structures that took centuries to grow" (¶6) mainly to
-**A** describe how visitors walk · **B** prove that stromatolites are rocks · **C** suggest stromatolites will soon die out · **D** compare footprints with fossils · **E** explain why there is a boardwalk
+**A** describe how visitors walk
+**B** prove that stromatolites are rocks
+**C** suggest stromatolites will soon die out
+**D** compare footprints with fossils
+**E** explain why there is a boardwalk
 
 **6.** ⭐⭐ ⏱ 1 min Which sentence best states the main idea of ¶4?
-**A** The Pilbara fossils are the oldest fossils in the world. · **B** Microbes like those that build stromatolites helped create the oxygen-rich air that animals need. · **C** Oxygen first appeared in the oceans 2.4 billion years ago. · **D** Humans evolved from cyanobacteria. · **E** Early Earth was too hot for living things.
+**A** The Pilbara fossils are the oldest fossils in the world.
+**B** Microbes like those that build stromatolites helped create the oxygen-rich air that animals need.
+**C** Oxygen first appeared in the oceans 2.4 billion years ago.
+**D** Humans evolved from cyanobacteria.
+**E** Early Earth was too hot for living things.
 
 **7.** ⭐⭐⭐ ⏱ 1 min The tone of the last sentence of Text 1 is best described as
-**A** hopeless · **B** cheerful and excited · **C** angry and blaming · **D** concerned, placing some responsibility on people · **E** neutral and detached
+**A** hopeless
+**B** cheerful and excited
+**C** angry and blaming
+**D** concerned, placing some responsibility on people
+**E** neutral and detached
 
 **8.** ⭐⭐ ⏱ 45 s In Text 2, the line "a hair's width each year, no more" refers to
-**A** how fast the stromatolite grows · **B** the size of the microbes · **C** how thin the tide is · **D** the age of the shore · **E** the amount of salt in the water
+**A** how fast the stromatolite grows
+**B** the size of the microbes
+**C** how thin the tide is
+**D** the age of the shore
+**E** the amount of salt in the water
 
 **9.** ⭐⭐⭐ ⏱ 1 min In Text 2, the "gift / no one had asked for" is
-**A** sunlight · **B** salt · **C** oxygen · **D** sand · **E** the tide
+**A** sunlight
+**B** salt
+**C** oxygen
+**D** sand
+**E** the tide
 
 **10.** ⭐⭐⭐ ⏱ 1 min *(both texts)* Which line of Text 2 matches the reason Text 1 gives in ¶6 for the boardwalk?
-**A** "I am the patient one." · **B** "Snails cannot climb my salt-bitter shore." · **C** "Look, but do not step." · **D** "my ancestors breathed out a gift" · **E** "I have time."
+**A** "I am the patient one."
+**B** "Snails cannot climb my salt-bitter shore."
+**C** "Look, but do not step."
+**D** "my ancestors breathed out a gift"
+**E** "I have time."
 
 Time taken: ______ min Score: ______ / 10
 
@@ -145,50 +185,102 @@ c) *biography* ________________________ d) *hypersaline* (*sal* = salt) ________
 ### Practice ⭐ → ⭐⭐⭐ (≈ 7 min)
 
 **C1.** ⭐ ⏱ 30 s 7 + 3 × 8 − 4 ÷ 2 =
-**A** 38 · **B** 29 · **C** 76 · **D** 27 · **E** 13
+**A** 38
+**B** 29
+**C** 76
+**D** 27
+**E** 13
 
 **C2.** ⭐⭐ ⏱ 45 s Mia spent half her money on a book, then \$6 on lunch. She had \$14 left. How much did she start with?
-**A** \$20 · **B** \$34 · **C** \$40 · **D** \$28 · **E** \$46
+**A** \$20
+**B** \$34
+**C** \$40
+**D** \$28
+**E** \$46
 
 **C3.** ⭐⭐ ⏱ 45 s A school orders 23 boxes of pencils with 48 pencils in each box. Exactly how many pencils is that? *(Use an estimate and the last digit.)*
-**A** 1 004 · **B** 984 · **C** 1 140 · **D** 11 040 · **E** 1 104
+**A** 1 004
+**B** 984
+**C** 1 140
+**D** 11 040
+**E** 1 104
 
 **C4.** ⭐⭐⭐ ⏱ 1 min A number is multiplied by 4, then 12 is added, and the result is divided by 8. The answer is 7.5. What was the number?
-**A** 12 · **B** 18 · **C** 48 · **D** 60 · **E** 15
+**A** 12
+**B** 18
+**C** 48
+**D** 60
+**E** 15
 
 **C5.** ⭐⭐⭐ ⏱ 1 min 30 s A gecko is climbing the outside of a 20 m Wheatbelt grain silo. Each day it climbs 5 m; each night it slides back 3 m. It starts at the bottom on the morning of Day 1. On which day does it reach the top?
-**A** Day 4 · **B** Day 7 · **C** Day 8 · **D** Day 9 · **E** Day 10
+**A** Day 4
+**B** Day 7
+**C** Day 8
+**D** Day 9
+**E** Day 10
 
 **C6.** ⭐⭐⭐ ⏱ 1 min 15 s In the three-digit number 6□4, the box stands for one missing digit. How many different digits could go in the box so that the number is divisible by **12**?
-**A** 0 · **B** 1 · **C** 2 · **D** 3 · **E** 5
+**A** 0
+**B** 1
+**C** 2
+**D** 3
+**E** 5
 
 <!-- work:4 -->
 
 ### Mixed revision: Year 5–6 number, measurement and fractions (≈ 7 min)
 
 **M1.** ⭐⭐ ⏱ 1 min Which fraction is the **largest**?
-**A** 2⁄3 · **B** 5⁄8 · **C** 3⁄5 · **D** 7⁄12 · **E** 11⁄20
+**A** 2⁄3
+**B** 5⁄8
+**C** 3⁄5
+**D** 7⁄12
+**E** 11⁄20
 
 **M2.** ⭐⭐ ⏱ 45 s A garden bed is 3.2 m long and 150 cm wide. What is its area?
-**A** 480 m² · **B** 9.4 m² · **C** 4.7 m² · **D** 48 m² · **E** 4.8 m²
+**A** 480 m²
+**B** 9.4 m²
+**C** 4.7 m²
+**D** 48 m²
+**E** 4.8 m²
 
 **M3.** ⭐⭐ ⏱ 1 min A train leaves Perth at 8:47 am and arrives at 12:15 pm (made-up times). How long is the trip?
-**A** 3 h 68 min · **B** 3 h 28 min · **C** 4 h 28 min · **D** 3 h 32 min · **E** 4 h 32 min
+**A** 3 h 68 min
+**B** 3 h 28 min
+**C** 4 h 28 min
+**D** 3 h 32 min
+**E** 4 h 32 min
 
 **M4.** ⭐⭐ ⏱ 30 s 0.4 × 0.3 =
-**A** 1.2 · **B** 0.7 · **C** 12 · **D** 0.12 · **E** 0.012
+**A** 1.2
+**B** 0.7
+**C** 12
+**D** 0.12
+**E** 0.012
 
 **M5.** ⭐⭐⭐ ⏱ 1 min A \$60 jacket is reduced by 15%. What is the sale price?
-**A** \$51 · **B** \$45 · **C** \$9 · **D** \$54 · **E** \$69
+**A** \$51
+**B** \$45
+**C** \$9
+**D** \$54
+**E** \$69
 
 **M6.** ⭐⭐⭐ ⏱ 1 min 15 s A water tank is ⅔ full. After 12 L is used, it is ½ full. How many litres does the tank hold when full?
-**A** 36 · **B** 24 · **C** 72 · **D** 48 · **E** 144
+**A** 36
+**B** 24
+**C** 72
+**D** 48
+**E** 144
 
 <!-- work:4 -->
 
 ### 🔗 Connections (≈ 2 min)
 **K1.** ⭐⭐ ⏱ 1 min A stromatolite dome in Hamelin Pool is 1.2 m tall. If it grew at the rate in ¶2 of Text 1 the whole time, roughly how many years has it been growing?
-**A** 360 · **B** 4 000 · **C** 400 · **D** 40 000 · **E** 4
+**A** 360
+**B** 4 000
+**C** 400
+**D** 40 000
+**E** 4
 
 <!-- work:2 -->
 
@@ -404,7 +496,11 @@ Fill each gap with a word from the list (rows 1–12). Use each word once; you m
 <!-- work:3 -->
 
 **G2.** ⭐⭐⭐⭐ (1 min 30 s) How many whole numbers from 1 to 200 are divisible by 3 or by 5, **but not by both**?
-**A** 66 · **B** 93 · **C** 80 · **D** 106 · **E** 119
+**A** 66
+**B** 93
+**C** 80
+**D** 106
+**E** 119
 
 <!-- work:2 -->
 
@@ -416,31 +512,67 @@ Fill each gap with a word from the list (rows 1–12). Use each word once; you m
 
 ### Quantitative Reasoning bank
 **Q1.** ⭐⭐ (30 s) Which number is 1 000 less than 3 400 250?
-**A** 3 300 250 · **B** 3 401 250 · **C** 3 400 150 · **D** 3 399 250 · **E** 2 400 250
+**A** 3 300 250
+**B** 3 401 250
+**C** 3 400 150
+**D** 3 399 250
+**E** 2 400 250
 
 **Q2.** ⭐⭐ (1 min) Which has the greatest value?
-**A** 15% of 420 · **B** ¾ of 80 · **C** 0.6 × 95 · **D** 125 ÷ 2 · **E** 8² − 3
+**A** 15% of 420
+**B** ¾ of 80
+**C** 0.6 × 95
+**D** 125 ÷ 2
+**E** 8² − 3
 
 **Q3.** ⭐⭐ (45 s) Three consecutive whole numbers add up to 168. What is the largest of them?
-**A** 55 · **B** 56 · **C** 84 · **D** 58 · **E** 57
+**A** 55
+**B** 56
+**C** 84
+**D** 58
+**E** 57
 
 **Q4.** ⭐⭐ (30 s) 2 006 × 5 =
-**A** 10 003 · **B** 10 030 · **C** 10 300 · **D** 1 030 · **E** 100 030
+**A** 10 003
+**B** 10 030
+**C** 10 300
+**D** 1 030
+**E** 100 030
 
 **Q5.** ⭐⭐⭐ (1 min) Kai is 4 years older than Lena. In 3 years' time their ages will add up to 30. How old is Lena now?
-**A** 10 · **B** 13 · **C** 14 · **D** 11.5 · **E** 7
+**A** 10
+**B** 13
+**C** 14
+**D** 11.5
+**E** 7
 
 **Q6.** ⭐⭐⭐ (1 min) Which number is exactly halfway between 2.6 and 4.1?
-**A** 3.5 · **B** 3.3 · **C** 3.35 · **D** 3.45 · **E** 1.5
+**A** 3.5
+**B** 3.3
+**C** 3.35
+**D** 3.45
+**E** 1.5
 
 **Q7.** ⭐⭐⭐ (1 min 15 s) Rottnest ferry tickets (made-up prices) cost \$7 for a child and \$12 for an adult. A group of 8 paid \$81 altogether. How many adults were in the group?
-**A** 3 · **B** 4 · **C** 6 · **D** 8 · **E** 5
+**A** 3
+**B** 4
+**C** 6
+**D** 8
+**E** 5
 
 **Q8.** ⭐⭐⭐ (1 min) Sam has twice as many marbles as Tia. Sam gives Tia 12 marbles, and now they have the same number. How many marbles do they have **altogether**?
-**A** 24 · **B** 36 · **C** 48 · **D** 72 · **E** 96
+**A** 24
+**B** 36
+**C** 48
+**D** 72
+**E** 96
 
 **Q9.** ⭐⭐⭐ (1 min 15 s) What is the smallest whole number greater than 1 that leaves a remainder of 1 when divided by 2, by 3, by 4, by 5 **and** by 6?
-**A** 31 · **B** 61 · **C** 121 · **D** 721 · **E** 25
+**A** 31
+**B** 61
+**C** 121
+**D** 721
+**E** 25
 
 <!-- work:4 -->
 
@@ -473,13 +605,29 @@ c) Modern humans have existed for roughly 300 000 years. About how many **second
 > In 1994, a park officer exploring a remote, steep-sided gorge in the Wollemi National Park, north-west of Sydney, noticed trees with strange, bubbly bark that he could not identify. Botanists soon confirmed his hunch: the Wollemi pine was a species unknown to science, closely related to trees known only from fossils tens of millions of years old. Newspapers called it a "living fossil". Fewer than one hundred mature trees grow in the wild, so their exact location is kept secret to protect them from visitors' boots and from disease carried on shoes. Instead, botanists propagated thousands of seedlings and sold them to gardeners, so that the public could see the tree without ever having to find the gorge.
 
 **R1.** (45 s) In this text, *propagated* most nearly means
-**A** destroyed · **B** advertised · **C** grew new plants from · **D** studied closely · **E** hid
+**A** destroyed
+**B** advertised
+**C** grew new plants from
+**D** studied closely
+**E** hid
 
 **R2.** (1 min) The location of the wild trees is kept secret mainly because
-**A** visitors could damage the trees or spread disease · **B** botanists want to sell more seedlings · **C** the gorge is dangerous for walkers · **D** the trees are worth a lot of money · **E** scientists have not finished studying them
+**A** visitors could damage the trees or spread disease
+**B** botanists want to sell more seedlings
+**C** the gorge is dangerous for walkers
+**D** the trees are worth a lot of money
+**E** scientists have not finished studying them
 
 **R3.** (1 min) What is the main purpose of the final sentence?
-**A** to criticise gardeners · **B** to show the tree is no longer rare · **C** to describe how seedlings are grown · **D** to explain how people can see the tree without harming the wild ones · **E** to argue that the gorge should be opened
+**A** to criticise gardeners
+**B** to show the tree is no longer rare
+**C** to describe how seedlings are grown
+**D** to explain how people can see the tree without harming the wild ones
+**E** to argue that the gorge should be opened
 
 **R4.** (1 min) Which idea do Text 3 and Text 1 (¶6) share?
-**A** Rare living things should be studied by everyone. · **B** Fossils are more interesting than living things. · **C** Seedlings should be sold to raise money. · **D** Boardwalks should be built in every national park. · **E** Visitors' feet can harm rare living things.
+**A** Rare living things should be studied by everyone.
+**B** Fossils are more interesting than living things.
+**C** Seedlings should be sold to raise money.
+**D** Boardwalks should be built in every national park.
+**E** Visitors' feet can harm rare living things.

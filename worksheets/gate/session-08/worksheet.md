@@ -22,7 +22,10 @@
 **a)** *(QR, S07)* A \$50 price rises by 10%, then the **new** price falls by 10%. Final price: \$________
 **b)** *(QR, S04)* A bus leaves at 11:48 and arrives at 14:15. The trip takes ____ h ____ min.
 **c)** *(AR, S07)* Three rules: an arrow turns 90° clockwise each step, its shading alternates dark/white, and one dot is added each step. Frame 4 is a **white** arrow pointing **left** with **4** dots. Frame 5 is a ________ arrow pointing ________ with ____ dots.
-**d)** *(Reading, S04)* Which is an **opinion**? **A** The Eyre Highway crosses the Nullarbor. · **B** The Nullarbor is the most interesting place in Australia. · **C** The Trans-Australian Railway was completed in 1917. ______
+**d)** *(Reading, S04)* Which is an **opinion**?
+**A** The Eyre Highway crosses the Nullarbor.
+**B** The Nullarbor is the most interesting place in Australia.
+**C** The Trans-Australian Railway was completed in 1917. ______
 
 **e) From my Error Log.** *Your tutor writes in a new version of one item you logged.*
 
@@ -129,64 +132,144 @@ Test writers build wrong options from **predictable mistakes**. If you can name 
 ### Questions *(circle the letter in the grid; ⚑ any you skip)*
 
 **R1.** ⭐ ⏱ 45 s According to 1A, which of these can a sixteen-year-old in WA do?
-**A** vote in state elections · **B** apply for a learner's permit · **C** serve on a jury · **D** sign any contract · **E** stand for parliament
+**A** vote in state elections
+**B** apply for a learner's permit
+**C** serve on a jury
+**D** sign any contract
+**E** stand for parliament
 
 **R2.** ⭐⭐ ⏱ 45 s In 1A ¶2, the writer's main answer to the claim that teenagers are too immature is that
-**A** teenagers are more mature than adults · **B** maturity does not matter at all · **C** most teenagers already understand politics · **D** voting needs care for the future and a willingness to learn, not perfect judgement · **E** adults should have to pass a test to vote
+**A** teenagers are more mature than adults
+**B** maturity does not matter at all
+**C** most teenagers already understand politics
+**D** voting needs care for the future and a willingness to learn, not perfect judgement
+**E** adults should have to pass a test to vote
 
 **R3.** ⭐⭐⭐ ⏱ 1 min Which sentence from 1A is a **fact**, not an opinion?
-**A** "Austria has let sixteen-year-olds vote in national elections since 2007." · **B** "That does not seem fair." · **C** "It is time to trust us again." · **D** "Lowering the voting age is not a wild experiment." · **E** "Voting does not require perfect judgement."
+**A** "Austria has let sixteen-year-olds vote in national elections since 2007."
+**B** "That does not seem fair."
+**C** "It is time to trust us again."
+**D** "Lowering the voting age is not a wild experiment."
+**E** "Voting does not require perfect judgement."
 
 **R4.** ⭐⭐ ⏱ 45 s In 1A ¶4, "the country did not fall apart" is used to
-**A** prove that 18 is the best age · **B** describe problems in the 1970s · **C** suggest that fears about an earlier change proved unfounded · **D** criticise the government of the 1970s · **E** show that Australians dislike change
+**A** prove that 18 is the best age
+**B** describe problems in the 1970s
+**C** suggest that fears about an earlier change proved unfounded
+**D** criticise the government of the 1970s
+**E** show that Australians dislike change
 
 **R5.** ⭐⭐⭐ ⏱ 1 min In 1A ¶3, the words "Some researchers have suggested" show that the writer
-**A** believes the research is wrong · **B** made the research up · **C** thinks voting habits never change · **D** is quoting a government report · **E** is presenting the evidence cautiously, not as proven
+**A** believes the research is wrong
+**B** made the research up
+**C** thinks voting habits never change
+**D** is quoting a government report
+**E** is presenting the evidence cautiously, not as proven
 
 **R6.** ⭐⭐ ⏱ 45 s In 1B ¶2, paying tax is not a good test for voting because
-**A** people of all ages, even young children, pay GST · **B** sixteen-year-olds never earn enough to pay tax · **C** only adults pay tax · **D** tax should be lower for young workers · **E** the law has changed
+**A** people of all ages, even young children, pay GST
+**B** sixteen-year-olds never earn enough to pay tax
+**C** only adults pay tax
+**D** tax should be lower for young workers
+**E** the law has changed
 
 **R7.** ⭐⭐ ⏱ 45 s In 1B ¶3, *swayed* is closest in meaning to
-**A** frightened · **B** rocked from side to side · **C** bored · **D** influenced · **E** left out
+**A** frightened
+**B** rocked from side to side
+**C** bored
+**D** influenced
+**E** left out
 
 **R8.** ⭐⭐⭐ ⏱ 1 min The writer of 1B would most likely agree that
-**A** teenagers are not passionate about democracy · **B** young people can take part in public life before they can vote · **C** the voting age should be raised to 21 · **D** voting should not be compulsory · **E** Austria made a serious mistake
+**A** teenagers are not passionate about democracy
+**B** young people can take part in public life before they can vote
+**C** the voting age should be raised to 21
+**D** voting should not be compulsory
+**E** Austria made a serious mistake
 
 **R9.** ⭐⭐⭐ ⏱ 1 min In 1B ¶4, the writer mentions compulsory voting mainly to
-**A** explain how elections work · **B** praise the Australian system · **C** argue that Austria should copy Australia · **D** show that most democracies use 18 · **E** point out a cost of the change that supporters may overlook
+**A** explain how elections work
+**B** praise the Australian system
+**C** argue that Austria should copy Australia
+**D** show that most democracies use 18
+**E** point out a cost of the change that supporters may overlook
 
 **R10.** ⭐⭐⭐ ⏱ 1 min How do the two writers use the examples of Austria and Scotland?
-**A** Both say the examples prove the change works. · **B** 1B says the change failed there. · **C** 1A uses them to show the change is workable; 1B replies that most democracies still use 18. · **D** Neither writer mentions them. · **E** 1A says Austria lets sixteen-year-olds vote in every kind of election.
+**A** Both say the examples prove the change works.
+**B** 1B says the change failed there.
+**C** 1A uses them to show the change is workable; 1B replies that most democracies still use 18.
+**D** Neither writer mentions them.
+**E** 1A says Austria lets sixteen-year-olds vote in every kind of election.
 
 **R11.** ⭐⭐⭐ ⏱ 45 s The tone of 1B's opening sentence is best described as
-**A** sarcastic · **B** respectful, conceding a point before disagreeing · **C** angry · **D** uncertain · **E** sad and nostalgic
+**A** sarcastic
+**B** respectful, conceding a point before disagreeing
+**C** angry
+**D** uncertain
+**E** sad and nostalgic
 
 **R12.** ⭐⭐ ⏱ 45 s *(two texts)* In 1B ¶4, the writer says a lower voting age might *require* sixteen-year-olds to vote. Which fact from **Text 2** explains why?
-**A** Voting is compulsory: people who do not vote without a valid reason can be fined. · **B** The Legislative Assembly has 59 members. · **C** State elections are held every four years, in March. · **D** Voters number every candidate in order of preference. · **E** Sixteen-year-olds who live in WA must already enrol.
+**A** Voting is compulsory: people who do not vote without a valid reason can be fined.
+**B** The Legislative Assembly has 59 members.
+**C** State elections are held every four years, in March.
+**D** Voters number every candidate in order of preference.
+**E** Sixteen-year-olds who live in WA must already enrol.
 
 **R13.** ⭐⭐ ⏱ 45 s Which of these is **NOT** stated in Text 2?
-**A** WA elections are run by an independent commission. · **B** State elections are held every four years. · **C** The fine for not voting is the same in every state. · **D** Assembly voters number every candidate. · **E** The leader of the government is called the Premier.
+**A** WA elections are run by an independent commission.
+**B** State elections are held every four years.
+**C** The fine for not voting is the same in every state.
+**D** Assembly voters number every candidate.
+**E** The leader of the government is called the Premier.
 
 **R14.** ⭐⭐⭐ ⏱ 1 min 15 s In a made-up Assembly count, first preferences are Ana 4 800, Ben 3 900, Cai 1 300 (10 000 votes). Cai is excluded; 900 of Cai's ballots go next to Ben and 400 to Ana. Who wins, with what final total?
-**A** Ana, 4 800 · **B** Ben, 4 800 · **C** Ben, 5 200 · **D** Ana, 6 100 · **E** Ana, 5 200
+**A** Ana, 4 800
+**B** Ben, 4 800
+**C** Ben, 5 200
+**D** Ana, 6 100
+**E** Ana, 5 200
 
 **R15.** ⭐⭐ ⏱ 45 s In Text 2, *excluded* most nearly means
-**A** punished · **B** counted twice · **C** elected · **D** removed from the count · **E** forgotten
+**A** punished
+**B** counted twice
+**C** elected
+**D** removed from the count
+**E** forgotten
 
 **R16.** ⭐⭐ ⏱ 45 s In Text 3, the Shire President's "look of deep relief" suggests she
-**A** is glad of a break from running the council · **B** is worried about the children · **C** feels unwell · **D** expects the children to do a better job · **E** wants to retire
+**A** is glad of a break from running the council
+**B** is worried about the children
+**C** feels unwell
+**D** expects the children to do a better job
+**E** wants to retire
 
 **R17.** ⭐⭐⭐ ⏱ 1 min "The dogs, who were not consulted, abstained." This is funny mainly because
-**A** dogs cannot be elected · **B** the council forgot to feed them · **C** dogs bark at meetings · **D** the dogs voted against Mondays · **E** it describes the dogs as if they had made a political choice, when they could not vote at all
+**A** dogs cannot be elected
+**B** the council forgot to feed them
+**C** dogs bark at meetings
+**D** the dogs voted against Mondays
+**E** it describes the dogs as if they had made a political choice, when they could not vote at all
 
 **R18.** ⭐⭐⭐ ⏱ 1 min The last line, "They've been watching us very carefully", suggests that
-**A** the children were spying on the council · **B** the children's mistakes copy the habits of real adult councils · **C** the adults were proud of the children · **D** the children should run the council forever · **E** the children had studied the budget carefully
+**A** the children were spying on the council
+**B** the children's mistakes copy the habits of real adult councils
+**C** the adults were proud of the children
+**D** the children should run the council forever
+**E** the children had studied the budget carefully
 
 **R19.** ⭐⭐⭐ ⏱ 1 min The main target of the satire in Text 3 is
-**A** children who want to vote · **B** dogs · **C** traffic lights · **D** the habits of grown-up politicians and councils · **E** the Shire President alone
+**A** children who want to vote
+**B** dogs
+**C** traffic lights
+**D** the habits of grown-up politicians and councils
+**E** the Shire President alone
 
 **R20.** ⭐⭐⭐ ⏱ 1 min Which statement would the writers of 1A **and** 1B both agree with?
-**A** Sixteen-year-olds should vote. · **B** The voting age should stay at 18. · **C** Young people can care deeply about the future. · **D** Voting should be voluntary. · **E** Austria's elections are better than Australia's.
+**A** Sixteen-year-olds should vote.
+**B** The voting age should stay at 18.
+**C** Young people can care deeply about the future.
+**D** Voting should be voluntary.
+**E** Austria's elections are better than Australia's.
 
 **Answer grid: Reading** *(circle one letter each; ⚑ = flagged)*
 
@@ -217,64 +300,144 @@ Time taken: ______ min Score: ______ / 20 Flagged: ______ Answered in the last m
 > **2-minute refresher.** Estimate first · order of operations · % change: multiply by 0.75 for 25% off, by 1.2 for +20% · fraction of what's **left** · mean × count = total · ratio: total ÷ parts · units before numbers · **reverse-check** before you move on. Use the margins for working. No calculator.
 
 **Q1.** ⏱ 45 s 36 − 12 ÷ 4 × 3 =
-**A** 18 · **B** 35 · **C** 27 · **D** 9 · **E** 33
+**A** 18
+**B** 35
+**C** 27
+**D** 9
+**E** 33
 
 **Q2.** ⏱ 1 min A \$48 shirt is reduced by 25%, then a further 10% is taken off the **sale** price. Final price?
-**A** \$32.40 · **B** \$31.20 · **C** \$12.00 · **D** \$36.00 · **E** \$43.20
+**A** \$32.40
+**B** \$31.20
+**C** \$12.00
+**D** \$36.00
+**E** \$43.20
 
 **Q3.** ⏱ 45 s Lena thinks of a number, adds 5, then multiplies by 4. She gets 56. Her number was
-**A** 19 · **B** 14 · **C** 12.75 · **D** 51 · **E** 9
+**A** 19
+**B** 14
+**C** 12.75
+**D** 51
+**E** 9
 
 **Q4.** ⏱ 1 min A rectangular banner is 2.4 m long and 50 cm wide. Its area in square **metres** is
-**A** 120 · **B** 1.2 · **C** 12 000 · **D** 5.8 · **E** 0.12
+**A** 120
+**B** 1.2
+**C** 12 000
+**D** 5.8
+**E** 0.12
 
 **Q5.** ⏱ 1 min 🔗 *(uses Text 2)* The Legislative Assembly has 59 members. To govern on its own, a party needs **more than half** of them. What is the smallest number of seats that is enough?
-**A** 29.5 · **B** 29 · **C** 31 · **D** 30 · **E** 60
+**A** 29.5
+**B** 29
+**C** 31
+**D** 30
+**E** 60
 
 **Q6.** ⏱ 45 s Which number is **NOT** a multiple of 6?
-**A** 114 · **B** 134 · **C** 222 · **D** 312 · **E** 96
+**A** 114
+**B** 134
+**C** 222
+**D** 312
+**E** 96
 
 **Q7.** ⏱ 45 s A train leaves at 10:47 and arrives at 13:22. How long is the trip?
-**A** 3 h 35 min · **B** 2 h 75 min · **C** 3 h 25 min · **D** 2 h 25 min · **E** 2 h 35 min
+**A** 3 h 35 min
+**B** 2 h 75 min
+**C** 3 h 25 min
+**D** 2 h 25 min
+**E** 2 h 35 min
 
 **Q8.** ⏱ 45 s A bag holds 3 dark, 7 light and 2 hatched counters. One is picked at random. P(**not** light) =
-**A** 5⁄12 · **B** 7⁄12 · **C** ¼ · **D** 5⁄7 · **E** 1⁄6
+**A** 5⁄12
+**B** 7⁄12
+**C** ¼
+**D** 5⁄7
+**E** 1⁄6
 
 **Q9.** ⏱ 1 min The mean of five numbers is 14. Four of them are 10, 12, 15 and 20. The fifth is
-**A** 14 · **B** 57 · **C** 13 · **D** 70 · **E** 11.4
+**A** 14
+**B** 57
+**C** 13
+**D** 70
+**E** 11.4
 
 **Q10.** ⏱ 1 min A class of 45 has boys and girls in the ratio 4 : 5. How many **more** girls than boys?
-**A** 25 · **B** 20 · **C** 1 · **D** 5 · **E** 9
+**A** 25
+**B** 20
+**C** 1
+**D** 5
+**E** 9
 
 **Q11.** ⏱ 45 s A car uses 7 L of fuel per 100 km. How much fuel for 350 km?
-**A** 24.5 L · **B** 50 L · **C** 2.45 L · **D** 245 L · **E** 35 L
+**A** 24.5 L
+**B** 50 L
+**C** 2.45 L
+**D** 245 L
+**E** 35 L
 
 **Q12.** ⏱ 1 min The pattern 5, 8, 11, 14, … continues. The **50th** term is
-**A** 150 · **B** 155 · **C** 147 · **D** 152 · **E** 250
+**A** 150
+**B** 155
+**C** 147
+**D** 152
+**E** 250
 
 **Q13.** ⏱ 1 min A cube has a volume of 64 cm³. Its total surface area is
-**A** 64 cm² · **B** 16 cm² · **C** 96 cm² · **D** 384 cm² · **E** 24 cm²
+**A** 64 cm²
+**B** 16 cm²
+**C** 96 cm²
+**D** 384 cm²
+**E** 24 cm²
 
 **Q14.** ⏱ 1 min Asha is taller than Ben. Cleo is shorter than Ben. Dev is taller than Asha. Which **must** be true?
-**A** Ben is the tallest. · **B** Asha is the tallest. · **C** Dev is shorter than Ben. · **D** Ben is shorter than Cleo. · **E** Cleo is the shortest.
+**A** Ben is the tallest.
+**B** Asha is the tallest.
+**C** Dev is shorter than Ben.
+**D** Ben is shorter than Cleo.
+**E** Cleo is the shortest.
 
 **Q15.** ⏱ 45 s Which number is exactly halfway between −7 and 15?
-**A** 11 · **B** 4 · **C** 8 · **D** 22 · **E** −4
+**A** 11
+**B** 4
+**C** 8
+**D** 22
+**E** −4
 
 **Q16.** ⏱ 1 min A \$50 price rises by 20%, then the new price falls by 20%. The final price is
-**A** \$50 · **B** \$40 · **C** \$60 · **D** \$52 · **E** \$48
+**A** \$50
+**B** \$40
+**C** \$60
+**D** \$52
+**E** \$48
 
 **Q17.** ⏱ 1 min On a map with scale 1 : 50 000, two towns are 6 cm apart. The real distance is
-**A** 30 km · **B** 300 km · **C** 3 km · **D** 0.3 km · **E** 300 000 km
+**A** 30 km
+**B** 300 km
+**C** 3 km
+**D** 0.3 km
+**E** 300 000 km
 
 **Q18.** ⏱ 1 min 15 s How many **even** three-digit numbers can be made from the digits 1, 2, 3, 4 if no digit is repeated?
-**A** 24 · **B** 12 · **C** 6 · **D** 18 · **E** 64
+**A** 24
+**B** 12
+**C** 6
+**D** 18
+**E** 64
 
 **Q19.** ⏱ 1 min Mia spends ⅓ of her money, then \$10 more. She has \$30 left. How much did she start with?
-**A** \$40 · **B** \$120 · **C** \$50 · **D** \$60 · **E** \$70
+**A** \$40
+**B** \$120
+**C** \$50
+**D** \$60
+**E** \$70
 
 **Q20.** ⏱ 1 min A 4 cm square is cut from one corner of a 10 cm square. The **perimeter** of the shape left is
-**A** 40 cm · **B** 32 cm · **C** 84 cm² · **D** 48 cm · **E** 24 cm
+**A** 40 cm
+**B** 32 cm
+**C** 84 cm²
+**D** 48 cm
+**E** 24 cm
 
 **Answer grid: Quantitative** *(circle one letter each; ⚑ = flagged)*
 
@@ -424,25 +587,49 @@ My top trap: ______________ The check that would have caught it: _______________
 **Step 3 · Trap-heavy redo.** Every wrong option below is a trap. Circle the answer, then **label two wrong options** with their trap codes.
 
 **T1.** ⏱ 45 s Under preferential voting in the WA Assembly (Text 2), a candidate wins when they have
-**A** the most first-preference votes · **B** every voter's support · **C** more than half the votes once preferences are counted · **D** the Premier's support · **E** more than half the Legislative Council
+**A** the most first-preference votes
+**B** every voter's support
+**C** more than half the votes once preferences are counted
+**D** the Premier's support
+**E** more than half the Legislative Council
 Trap labels: ____ = ______ ____ = ______
 
 **T2.** ⏱ 45 s The writer of 1B believes sixteen-year-olds
-**A** should never be allowed to vote · **B** are too immature to care about politics · **C** pay more tax than adults · **D** should join the Legislative Council · **E** have other ways to have a say before they turn 18
+**A** should never be allowed to vote
+**B** are too immature to care about politics
+**C** pay more tax than adults
+**D** should join the Legislative Council
+**E** have other ways to have a say before they turn 18
 Trap labels: ____ = ______ ____ = ______
 
 **T3.** ⏱ 45 s In Text 3, why does the Junior Council set up a committee?
-**A** No one could say how their plans would be paid for. · **B** The dogs abstained. · **C** The Shire President told them to. · **D** Committees are always useless. · **E** Mondays had been abolished.
+**A** No one could say how their plans would be paid for.
+**B** The dogs abstained.
+**C** The Shire President told them to.
+**D** Committees are always useless.
+**E** Mondays had been abolished.
 Trap labels: ____ = ______ ____ = ______
 
 **T4.** ⏱ 45 s A hall has 18 rows of 24 chairs. 37 chairs are removed. How many remain?
-**A** 432 · **B** 469 · **C** 405 · **D** 395 · **E** 42   *Trap labels:* ____ = ______ ____ = ______
+**A** 432
+**B** 469
+**C** 405
+**D** 395
+**E** 42   *Trap labels:* ____ = ______ ____ = ______
 
 **T5.** ⏱ 45 s A jug holds 2.5 L. How many 150 mL cups can be **completely** filled from it?
-**A** 17 · **B** 16 · **C** 1 · **D** 60 · **E** 16.7   *Trap labels:* ____ = ______ ____ = ______
+**A** 17
+**B** 16
+**C** 1
+**D** 60
+**E** 16.7   *Trap labels:* ____ = ______ ____ = ______
 
 **T6.** ⏱ 45 s A number is increased by 50% and the result is 60. The number was
-**A** 40 · **B** 30 · **C** 90 · **D** 10 · **E** 120   *Trap labels:* ____ = ______ ____ = ______
+**A** 40
+**B** 30
+**C** 90
+**D** 10
+**E** 120   *Trap labels:* ____ = ______ ____ = ______
 
 **T7.** ⏱ 40 s *(three rules)* What comes next? ______ Each wrong option breaks exactly one rule. Name the rule broken by any two of them: ______________________________\
 ![Clinic series T7: a star with dots above it, changing position and shading, then a question mark, options A to E](diagrams/ar-t7.svg)
@@ -539,23 +726,43 @@ Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover
 <!-- work:3 -->
 
 **X4.** ⭐⭐⭐ (1 min 30 s) A hall's front row has 12 chairs, and each row has 2 more chairs than the row in front of it. There are 15 rows. How many chairs altogether?
-**A** 180 · **B** 210 · **C** 390 · **D** 360 · **E** 420
+**A** 180
+**B** 210
+**C** 390
+**D** 360
+**E** 420
 
 <!-- work:3 -->
 
 **X5.** ⭐⭐⭐ (1 min) 2 400 votes are cast. Candidate A gets 45%, Candidate B gets ⅓ and Candidate C gets the rest. How many votes does C get?
-**A** 520 · **B** 1 080 · **C** 800 · **D** 1 880 · **E** 528
+**A** 520
+**B** 1 080
+**C** 800
+**D** 1 880
+**E** 528
 
 **X6.** ⭐⭐⭐ (1 min) On a map with scale 1 : 25 000, a walking track is 18 cm long. How long is the real track?
-**A** 45 km · **B** 450 m · **C** 0.45 km · **D** 4 500 km · **E** 4.5 km
+**A** 45 km
+**B** 450 m
+**C** 0.45 km
+**D** 4 500 km
+**E** 4.5 km
 
 **X7.** ⭐⭐⭐⭐ (1 min 30 s) The mean age of 4 councillors is 38. A fifth councillor joins and the mean becomes 40. How old is the new councillor?
-**A** 40 · **B** 48 · **C** 42 · **D** 39 · **E** 2
+**A** 40
+**B** 48
+**C** 42
+**D** 39
+**E** 2
 
 <!-- work:2 -->
 
 **X8.** ⭐⭐⭐⭐ (1 min 30 s) A class has 30 boys and 20 girls. 60% of the boys and 40% of the girls voted for Kai. What percentage of the whole class voted for Kai?
-**A** 50% · **B** 100% · **C** 48% · **D** 52% · **E** 26%
+**A** 50%
+**B** 100%
+**C** 48%
+**D** 52%
+**E** 26%
 
 <!-- work:2 -->
 
@@ -595,13 +802,29 @@ Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover
 > When the colonies that became Australia first held elections in the 1800s, most could vote only if they were men, and in some places only if they owned property. That changed step by step. Western Australia gave women the vote in state elections in 1899, and in 1921 Edith Cowan, elected to WA's Legislative Assembly, became the first woman to win a seat in any Australian parliament. Aboriginal people were long shut out: it was not until 1962 that all Aboriginal people gained the right to vote in federal elections, and WA extended the vote in state elections in the same year. In the early 1970s the voting age across Australia was lowered from 21 to 18. Each change was argued over fiercely at the time. Each now seems, to most people, obvious.
 
 **X18.** ⭐⭐ (30 s) In which year did women gain the vote in WA state elections?
-**A** 1921 · **B** 1962 · **C** 1899 · **D** the early 1970s · **E** 1841
+**A** 1921
+**B** 1962
+**C** 1899
+**D** the early 1970s
+**E** 1841
 
 **X19.** ⭐⭐⭐ (45 s) "Each now seems, to most people, obvious" suggests that
-**A** the changes were never argued over · **B** changes that were once fiercely argued over are now widely accepted · **C** everyone has always agreed about who should vote · **D** the voting age should be lowered again · **E** most people dislike change
+**A** the changes were never argued over
+**B** changes that were once fiercely argued over are now widely accepted
+**C** everyone has always agreed about who should vote
+**D** the voting age should be lowered again
+**E** most people dislike change
 
 **X20.** ⭐⭐⭐ (45 s) Which phrase shows the writer's **attitude** most clearly?
-**A** "first held elections" · **B** "in some places" · **C** "across Australia" · **D** "the first woman to win a seat" · **E** "long shut out"
+**A** "first held elections"
+**B** "in some places"
+**C** "across Australia"
+**D** "the first woman to win a seat"
+**E** "long shut out"
 
 **X21.** ⭐⭐⭐⭐ (1 min) *(two texts)* Which writer from Text 1 could use Text 5 as support most easily, and why?
-**A** 1A, because each past widening of the vote was resisted and now seems obvious · **B** 1B, because Text 5 shows that 18 has always been the voting age · **C** 1A, because Text 5 says sixteen-year-olds once voted · **D** 1B, because Text 5 says women gained the vote in 1899 · **E** neither, because Text 5 is only about Aboriginal people
+**A** 1A, because each past widening of the vote was resisted and now seems obvious
+**B** 1B, because Text 5 shows that 18 has always been the voting age
+**C** 1A, because Text 5 says sixteen-year-olds once voted
+**D** 1B, because Text 5 says women gained the vote in 1899
+**E** neither, because Text 5 is only about Aboriginal people

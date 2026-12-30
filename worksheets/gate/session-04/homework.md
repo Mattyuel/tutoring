@@ -50,39 +50,79 @@ Your tutor has marked your Part F writing and put a ✱ next to **one paragraph*
 *Mixed: today's measurement skills plus Sessions 1–3. Circle the letter. No calculator. Use the margin for working.*
 
 **1.** (45 s) A square has an area of 64 cm². What is its perimeter?
-**A** 16 cm · **B** 64 cm · **C** 32 cm · **D** 256 cm · **E** 8 cm
+**A** 16 cm
+**B** 64 cm
+**C** 32 cm
+**D** 256 cm
+**E** 8 cm
 
 **2.** (45 s) 4.2 kg − 650 g =
-**A** 3 550 g · **B** 3 450 g · **C** 4 135 g · **D** 3 650 g · **E** 35 500 g
+**A** 3 550 g
+**B** 3 450 g
+**C** 4 135 g
+**D** 3 650 g
+**E** 35 500 g
 
 <div style="break-inside: avoid">
 
 **3.** (1 min) Three angles on a straight line are *x*, 2*x* and 3*x*. What is *x*?
 ![Three angles on a straight line, marked x, 2x and 3x](diagrams/hw-angles.svg)
-**A** 60° · **B** 45° · **C** 90° · **D** 30° · **E** 36°
+**A** 60°
+**B** 45°
+**C** 90°
+**D** 30°
+**E** 36°
 
 </div>
 
 **4.** (1 min) How many 5 cm cubes fit exactly inside a box that is 20 cm long, 15 cm wide and 10 cm high?
-**A** 3 000 · **B** 24 · **C** 9 · **D** 120 · **E** 12
+**A** 3 000
+**B** 24
+**C** 9
+**D** 120
+**E** 12
 
 **5.** (1 min) Darwin keeps UTC+9½ all year. When it is 2:00 pm in Perth, what time is it in Darwin?
-**A** 4:00 pm · **B** 12:30 pm · **C** 3:00 pm · **D** 4:30 pm · **E** 3:30 pm
+**A** 4:00 pm
+**B** 12:30 pm
+**C** 3:00 pm
+**D** 4:30 pm
+**E** 3:30 pm
 
 **6.** (1 min) A right-angled triangle has its two shorter sides 9 cm and 14 cm long. What is its area?
-**A** 126 cm² · **B** 23 cm² · **C** 46 cm² · **D** 63 cm² · **E** 81 cm²
+**A** 126 cm²
+**B** 23 cm²
+**C** 46 cm²
+**D** 63 cm²
+**E** 81 cm²
 
 **7.** (45 s) *(Session 1)* 48 ÷ (2 + 6) × 5 − 3² =
-**A** 45 · **B** 21 · **C** 27 · **D** 24 · **E** 39
+**A** 45
+**B** 21
+**C** 27
+**D** 24
+**E** 39
 
 **8.** (1 min) *(Session 2)* A jacket costs \$80. Its price goes **up** 25%, then the new price is reduced by 20%. What is the final price?
-**A** \$85 · **B** \$84 · **C** \$100 · **D** \$76 · **E** \$80
+**A** \$85
+**B** \$84
+**C** \$100
+**D** \$76
+**E** \$80
 
 **9.** (45 s) *(Session 3)* What comes next? 2, 6, 12, 20, 30, ____
-**A** 42 · **B** 40 · **C** 38 · **D** 44 · **E** 50
+**A** 42
+**B** 40
+**C** 38
+**D** 44
+**E** 50
 
 **10.** (1 min) *(Session 1)* I halve a number, then subtract 9. The answer is 16. What was my number?
-**A** 14 · **B** 41 · **C** 50 · **D** 25 · **E** 32
+**A** 14
+**B** 41
+**C** 50
+**D** 25
+**E** 32
 
 Score in 10 min: ______ / 10  After finishing untimed: ______ / 10
 
@@ -174,24 +214,52 @@ Score in 6 min: ______ / 10  After finishing untimed: ______ / 10
 > **¶4** Time zones are not set by nature. They are decisions made by people, balancing geography against convenience, trade and habit. That is exactly why they keep being argued about.
 
 **1.** (45 s) Why does the writer call Australian Central Standard Time "unusual"?
-**A** Only one state uses it. · **B** It changes in summer. · **C** It is the oldest time zone. · **D** It is ahead of Eastern time. · **E** It is a half-hour step from UTC, not a whole hour.
+**A** Only one state uses it.
+**B** It changes in summer.
+**C** It is the oldest time zone.
+**D** It is ahead of Eastern time.
+**E** It is a half-hour step from UTC, not a whole hour.
 
 **2.** (45 s) In summer, how far ahead of Perth is Adelaide?
-**A** 1½ hours · **B** 2½ hours · **C** 2 hours · **D** 3 hours · **E** 1 hour
+**A** 1½ hours
+**B** 2½ hours
+**C** 2 hours
+**D** 3 hours
+**E** 1 hour
 
 **3.** (45 s) Which sentence is the writer's **interpretation**, not an **objective** fact you could check?
-**A** WA keeps UTC+8. · **B** Broken Hill keeps South Australian time. · **C** Eucla uses UTC+8¾. · **D** "That is exactly why they keep being argued about." · **E** South Australia moves to UTC+10½ in summer.
+**A** WA keeps UTC+8.
+**B** Broken Hill keeps South Australian time.
+**C** Eucla uses UTC+8¾.
+**D** "That is exactly why they keep being argued about."
+**E** South Australia moves to UTC+10½ in summer.
 
 **4.** (30 s) In ¶3, *compromise* most nearly means
-**A** a middle position between two choices · **B** a mistake · **C** a law · **D** a promise · **E** a refusal
+**A** a middle position between two choices
+**B** a mistake
+**C** a law
+**D** a promise
+**E** a refusal
 
 **5.** (1 min) The main purpose of ¶3 is to
-**A** argue that Eucla should change its time · **B** explain how daylight saving works · **C** show that time-zone boundaries have exceptions shaped by local needs · **D** describe the Nullarbor's wildlife · **E** compare Broken Hill with Perth
+**A** argue that Eucla should change its time
+**B** explain how daylight saving works
+**C** show that time-zone boundaries have exceptions shaped by local needs
+**D** describe the Nullarbor's wildlife
+**E** compare Broken Hill with Perth
 
 **6.** (1 min) It is 12 noon in Perth on a January day. What time is it in Hobart?
-**A** 2:00 pm · **B** 9:00 am · **C** 3:30 pm · **D** 1:00 pm · **E** 3:00 pm
+**A** 2:00 pm
+**B** 9:00 am
+**C** 3:30 pm
+**D** 1:00 pm
+**E** 3:00 pm
 
 **7.** (1 min) Which detail **best supports** ¶4's claim that time zones "are not set by nature"?
-**A** WA keeps UTC+8. · **B** Broken Hill keeps Adelaide's time because of rail and trade links. · **C** The mainland and Tasmania use three standard time zones. · **D** Travellers on the Nullarbor change their watches by 45 minutes. · **E** Summer days in Perth are longer than winter days.
+**A** WA keeps UTC+8.
+**B** Broken Hill keeps Adelaide's time because of rail and trade links.
+**C** The mainland and Tasmania use three standard time zones.
+**D** Travellers on the Nullarbor change their watches by 45 minutes.
+**E** Summer days in Perth are longer than winter days.
 
 Score in 8 min: ______ / 7

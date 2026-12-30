@@ -23,7 +23,10 @@
 **a)** *(QR, S02)* A \$90 helmet is reduced by 20%, then a \$10 voucher is taken off the **sale** price. You pay \$________
 **b)** *(QR, S06)* A road train travels 210 km in 2 h 30 min. Its average speed is ________ km/h
 **c)** *(AR, S04)* The letter **b** reflected in a vertical mirror line becomes ____ . The letter **b** turned 180° becomes ____ .
-**d)** *(Reading, S01)* *"Some meteorites are found within days of falling; others lie undiscovered for thousands of years."* Which claim is supported? **A** Meteorites are always found quickly. · **B** Most meteorites are never found. · **C** How long a meteorite lies undiscovered varies. ______
+**d)** *(Reading, S01)* *"Some meteorites are found within days of falling; others lie undiscovered for thousands of years."* Which claim is supported?
+**A** Meteorites are always found quickly.
+**B** Most meteorites are never found.
+**C** How long a meteorite lies undiscovered varies. ______
 
 **e) From my Error Log.** *Your tutor writes in a new version of one item you logged.*
 
@@ -132,64 +135,144 @@ The ASET gives you about **1 minute per item** in Reading and QR, but only **abo
 *Circle the letter in the grid. ⚑ any item you skip.*
 
 **1.** ⭐ ⏱ 30 s According to ¶3, what was the **first** sign of the fireball that Mia noticed?
-**A** a dog barking · **B** a deep boom · **C** the shadows moving · **D** a light in the east · **E** the windows rattling
+**A** a dog barking
+**B** a deep boom
+**C** the shadows moving
+**D** a light in the east
+**E** the windows rattling
 
 **2.** ⭐ ⏱ 30 s In ¶3, *startled* is closest in meaning to
-**A** surprised and alarmed · **B** sleepy · **C** injured · **D** angry · **E** hungry
+**A** surprised and alarmed
+**B** sleepy
+**C** injured
+**D** angry
+**E** hungry
 
 **3.** ⭐⭐ ⏱ 45 s Why does Pop tell Mia to "Start counting" (¶6)?
-**A** to keep her calm while he fetches help · **B** to count the pieces of the fireball · **C** to time how long Dimitri takes to arrive · **D** to measure how long the sound takes to arrive, which shows how far away the fireball was · **E** to play a game until her fear passes
+**A** to keep her calm while he fetches help
+**B** to count the pieces of the fireball
+**C** to time how long Dimitri takes to arrive
+**D** to measure how long the sound takes to arrive, which shows how far away the fireball was
+**E** to play a game until her fear passes
 
 **4.** ⭐⭐ ⏱ 45 s "Her own shadow … swung around her feet like the hand of a clock" (¶3) is
-**A** a metaphor showing that time is passing · **B** a simile showing the shadow turning as the bright light moves across the sky · **C** personification of the clock · **D** hyperbole about how late it was · **E** a simile showing Mia spinning around
+**A** a metaphor showing that time is passing
+**B** a simile showing the shadow turning as the bright light moves across the sky
+**C** personification of the clock
+**D** hyperbole about how late it was
+**E** a simile showing Mia spinning around
 
 **5.** ⭐⭐ ⏱ 45 s "standing with the broom held across his chest like a rifle" (¶6) suggests that Pop is
-**A** angry with Mia · **B** about to sweep again · **C** pretending to be a soldier · **D** planning to go hunting · **E** tense and on guard
+**A** angry with Mia
+**B** about to sweep again
+**C** pretending to be a soldier
+**D** planning to go hunting
+**E** tense and on guard
 
 **6.** ⭐⭐ ⏱ 45 s In ¶8, "Sound's slow. Light's fast." explains why
-**A** the boom came minutes after the light · **B** the fireball made no sound at all · **C** the dog would not stop barking · **D** the fireball broke into three pieces · **E** Dimitri arrived late
+**A** the boom came minutes after the light
+**B** the fireball made no sound at all
+**C** the dog would not stop barking
+**D** the fireball broke into three pieces
+**E** Dimitri arrived late
 
 **7.** ⭐⭐ ⏱ 45 s The main effect of "she could hear the moths ticking against the lamp" (¶4) is to
-**A** show that moths are attracted to light · **B** show that Mia has excellent hearing · **C** stress how eerily silent the fireball was · **D** suggest that the lamp was broken · **E** describe a normal night at the roadhouse
+**A** show that moths are attracted to light
+**B** show that Mia has excellent hearing
+**C** stress how eerily silent the fireball was
+**D** suggest that the lamp was broken
+**E** describe a normal night at the roadhouse
 
 **8.** ⭐⭐⭐ ⏱ 1 min Pop's reply "Not ending … Just delivering" (¶10) is best described as
-**A** frightened · **B** sarcastic towards Dimitri · **C** sad · **D** boastful · **E** calm and quietly humorous
+**A** frightened
+**B** sarcastic towards Dimitri
+**C** sad
+**D** boastful
+**E** calm and quietly humorous
 
 **9.** ⭐⭐⭐ ⏱ 1 min The final paragraph (¶13) mainly shows that
-**A** Mia is afraid of the dark · **B** Mia now sees the plain as holding hidden things worth finding · **C** the meteorite has been found · **D** Pop has kept a secret from Mia · **E** Mia wants to leave the Nullarbor
+**A** Mia is afraid of the dark
+**B** Mia now sees the plain as holding hidden things worth finding
+**C** the meteorite has been found
+**D** Pop has kept a secret from Mia
+**E** Mia wants to leave the Nullarbor
 
 **10.** ⭐⭐ ⏱ 45 s ¶2 ends: "Mia was about to answer when the shadows moved." The writer places this sentence here mainly to
-**A** introduce a new character · **B** explain why the road train is late · **C** describe the weather · **D** mark a sudden turning point and build suspense · **E** show that Mia is rude
+**A** introduce a new character
+**B** explain why the road train is late
+**C** describe the weather
+**D** mark a sudden turning point and build suspense
+**E** show that Mia is rude
 
 **11.** ⭐ ⏱ 30 s According to Text 2, *Nullarbor* comes from Latin words meaning
-**A** flat land · **B** dry plain · **C** no tree · **D** no water · **E** limestone sea
+**A** flat land
+**B** dry plain
+**C** no tree
+**D** no water
+**E** limestone sea
 
 **12.** ⭐⭐ ⏱ 45 s According to Text 2, why do so few trees grow on the plain?
-**A** the climate is arid and rain soaks quickly through the limestone, leaving thin soil · **B** the land is too high and cold · **C** trees were cleared to build the railway · **D** saltbush poisons young trees · **E** the caves underneath keep collapsing
+**A** the climate is arid and rain soaks quickly through the limestone, leaving thin soil
+**B** the land is too high and cold
+**C** trees were cleared to build the railway
+**D** saltbush poisons young trees
+**E** the caves underneath keep collapsing
 
 **13.** ⭐⭐ ⏱ 45 s Which sentence from Text 2 is an **opinion** rather than a fact?
-**A** "It covers roughly 200 000 square kilometres." · **B** "Its name comes from the Latin *nullus arbor*." · **C** "…completed in 1917…" · **D** "The terrain is mostly limestone…" · **E** "Driving across the Nullarbor is one of the great Australian adventures."
+**A** "It covers roughly 200 000 square kilometres."
+**B** "Its name comes from the Latin *nullus arbor*."
+**C** "…completed in 1917…"
+**D** "The terrain is mostly limestone…"
+**E** "Driving across the Nullarbor is one of the great Australian adventures."
 
 **14.** ⭐⭐⭐ ⏱ 1 min Text 2 calls the railway "**thought to be** the longest straight stretch of railway in the world". The words *thought to be* show that the writer is
-**A** doubtful that the railway exists · **B** being cautious, because the record is widely claimed but hard to prove · **C** criticising the people who built the railway · **D** giving a personal opinion of the railway · **E** quoting a newspaper
+**A** doubtful that the railway exists
+**B** being cautious, because the record is widely claimed but hard to prove
+**C** criticising the people who built the railway
+**D** giving a personal opinion of the railway
+**E** quoting a newspaper
 
 **15.** ⭐ ⏱ 30 s According to the table in Text 3, a **meteorite** is
-**A** a lump of rock travelling in space · **B** the streak of light in the sky · **C** a very bright meteor · **D** a fragment that survives the fall to the ground · **E** dust that vaporises
+**A** a lump of rock travelling in space
+**B** the streak of light in the sky
+**C** a very bright meteor
+**D** a fragment that survives the fall to the ground
+**E** dust that vaporises
 
 **16.** ⭐⭐ ⏱ 30 s In Text 3, *vaporises* most nearly means
-**A** cools down · **B** breaks into pieces · **C** speeds up · **D** shines brightly · **E** turns into gas
+**A** cools down
+**B** breaks into pieces
+**C** speeds up
+**D** shines brightly
+**E** turns into gas
 
 **17.** ⭐⭐ ⏱ 45 s The diagram shows why the network needs **at least two** cameras. One camera on its own can tell scientists
-**A** only the direction of the fireball, not how far away it is · **B** the exact landing place · **C** the fireball's speed · **D** the fireball's height · **E** nothing useful at all
+**A** only the direction of the fireball, not how far away it is
+**B** the exact landing place
+**C** the fireball's speed
+**D** the fireball's height
+**E** nothing useful at all
 
 **18.** ⭐⭐⭐ ⏱ 1 min A meteorite that fell in a thick forest would probably be harder to find than one on the Nullarbor. Which pair of details from Text 3 **best** supports this?
-**A** "tens of kilometres per second" and "70 and 120 km above the ground" · **B** "the whole night sky" and "different places" · **C** "dark stones stand out on the pale limestone" and "few plants hide them" · **D** "first recovered meteorite" and "In 2007" · **E** "how quickly it slowed" and "the orbit it came from"
+**A** "tens of kilometres per second" and "70 and 120 km above the ground"
+**B** "the whole night sky" and "different places"
+**C** "dark stones stand out on the pale limestone" and "few plants hide them"
+**D** "first recovered meteorite" and "In 2007"
+**E** "how quickly it slowed" and "the orbit it came from"
 
 **19.** ⭐⭐⭐ ⏱ 1 min In Text 1, Pop says "Some clever people with cameras will be working out exactly where." Which idea from Text 3 explains how they would do this?
-**A** Most meteoroids vaporise completely. · **B** Cameras in different places record the same fireball, and the directions cross at its position. · **C** Many tonnes of dust reach the atmosphere every day. · **D** Meteors glow between about 70 and 120 km up. · **E** The dry climate preserves the stones.
+**A** Most meteoroids vaporise completely.
+**B** Cameras in different places record the same fireball, and the directions cross at its position.
+**C** Many tonnes of dust reach the atmosphere every day.
+**D** Meteors glow between about 70 and 120 km up.
+**E** The dry climate preserves the stones.
 
 **20.** ⭐⭐⭐ ⏱ 1 min Which statement is true of **all three** texts?
-**A** They all aim mainly to persuade the reader. · **B** They all mention the Mirning people. · **C** They all describe where this fireball landed. · **D** They all present the Nullarbor as more than just an empty place. · **E** They all use a table to organise facts.
+**A** They all aim mainly to persuade the reader.
+**B** They all mention the Mirning people.
+**C** They all describe where this fireball landed.
+**D** They all present the Nullarbor as more than just an empty place.
+**E** They all use a table to organise facts.
 
 **Answer grid · Reading** *(circle one letter each; ⚑ = flagged)*
 
@@ -221,64 +304,144 @@ Time taken: ______ min Score in 20 min: ______ / 20 After finishing untimed: ___
 **Start the timer: 20 minutes.**
 
 **1.** ⭐ ⏱ 30 s 48 ÷ 6 + 3 × 7 =
-**A** 77 · **B** 29 · **C** 11 · **D** 56 · **E** 32
+**A** 77
+**B** 29
+**C** 11
+**D** 56
+**E** 32
 
 **2.** ⭐ ⏱ 30 s 25% of 360 =
-**A** 36 · **B** 9 · **C** 72 · **D** 90 · **E** 120
+**A** 36
+**B** 9
+**C** 72
+**D** 90
+**E** 120
 
 **3.** ⭐ ⏱ 45 s What comes next? 3, 7, 15, 31, …
-**A** 63 · **B** 62 · **C** 55 · **D** 47 · **E** 64
+**A** 63
+**B** 62
+**C** 55
+**D** 47
+**E** 64
 
 **4.** ⭐ ⏱ 45 s A coach leaves Norseman at 10:45 am. The trip takes 3 hours 50 minutes. When does it arrive?
-**A** 1:35 pm · **B** 2:15 pm · **C** 2:45 pm · **D** 3:35 pm · **E** 2:35 pm
+**A** 1:35 pm
+**B** 2:15 pm
+**C** 2:45 pm
+**D** 3:35 pm
+**E** 2:35 pm
 
 **5.** ⭐⭐ ⏱ 45 s ⅔ of ¾ of 120 =
-**A** 80 · **B** 90 · **C** 60 · **D** 40 · **E** 30
+**A** 80
+**B** 90
+**C** 60
+**D** 40
+**E** 30
 
 **6.** ⭐⭐ ⏱ 1 min A road train uses half its fuel crossing the plain, then another 40 L. It has 260 L left. How much fuel did it start with?
-**A** 600 L · **B** 560 L · **C** 440 L · **D** 300 L · **E** 520 L
+**A** 600 L
+**B** 560 L
+**C** 440 L
+**D** 300 L
+**E** 520 L
 
 **7.** ⭐⭐ ⏱ 45 s A rectangle has an area of 72 cm² and a length of 12 cm. What is its perimeter?
-**A** 18 cm · **B** 24 cm · **C** 84 cm · **D** 36 cm · **E** 144 cm
+**A** 18 cm
+**B** 24 cm
+**C** 84 cm
+**D** 36 cm
+**E** 144 cm
 
 **8.** ⭐⭐ ⏱ 1 min The mean of five scores is 14. Four of them are 12, 15, 11 and 17. What is the fifth?
-**A** 14 · **B** 15 · **C** 13.75 · **D** 55 · **E** 16
+**A** 14
+**B** 15
+**C** 13.75
+**D** 55
+**E** 16
 
 **9.** ⭐⭐ ⏱ 45 s \$84 is shared between two people in the ratio 3 : 4. What is the **larger** share?
-**A** \$36 · **B** \$12 · **C** \$63 · **D** \$42 · **E** \$48
+**A** \$36
+**B** \$12
+**C** \$63
+**D** \$42
+**E** \$48
 
 **10.** ⭐⭐ ⏱ 1 min 🔗 *(uses Text 1)* Mia counted about **211 seconds** between the flash and the boom (¶7). Sound travels about **340 m** each second. About how far did the sound travel?
-**A** about 7 km · **B** about 0.6 km · **C** about 72 km · **D** about 720 km · **E** about 211 km
+**A** about 7 km
+**B** about 0.6 km
+**C** about 72 km
+**D** about 720 km
+**E** about 211 km
 
 **11.** ⭐⭐ ⏱ 1 min Three times a number, plus 7, equals five times the same number, minus 9. What is the number?
-**A** 1 · **B** 8 · **C** −1 · **D** 16 · **E** 4
+**A** 1
+**B** 8
+**C** −1
+**D** 16
+**E** 4
 
 **12.** ⭐⭐ ⏱ 1 min A jacket costs \$80. It is reduced by 15%, and then a \$5 voucher is taken off the sale price. What is paid?
-**A** \$60 · **B** \$65 · **C** \$63.75 · **D** \$68 · **E** \$63
+**A** \$60
+**B** \$65
+**C** \$63.75
+**D** \$68
+**E** \$63
 
 **13.** ⭐⭐ ⏱ 45 s A bag holds 4 dark, 6 white and 5 striped marbles. One is taken at random. What is the probability it is **not** white?
-**A** ⅗ · **B** ⅖ · **C** ⅓ · **D** 4⁄15 · **E** ½
+**A** ⅗
+**B** ⅖
+**C** ⅓
+**D** 4⁄15
+**E** ½
 
 **14.** ⭐⭐⭐ ⏱ 1 min The angles of a triangle are in the ratio 2 : 3 : 4. What is the **largest** angle?
-**A** 40° · **B** 60° · **C** 45° · **D** 80° · **E** 160°
+**A** 40°
+**B** 60°
+**C** 45°
+**D** 80°
+**E** 160°
 
 **15.** ⭐⭐⭐ ⏱ 1 min A water tank is a rectangular prism measuring 2 m × 1.5 m × 1 m inside. How many litres does it hold when full? *(1 m³ = 1 000 L)*
-**A** 3 L · **B** 300 L · **C** 3 000 L · **D** 30 000 L · **E** 450 L
+**A** 3 L
+**B** 300 L
+**C** 3 000 L
+**D** 30 000 L
+**E** 450 L
 
 **16.** ⭐⭐⭐ ⏱ 1 min 30 s Ana, Ben, Cal and Dee ran a race. Ben finished ahead of Cal. Ana was not first. Dee finished **immediately** behind Ana. Cal was not last. Who came **last**?
-**A** Ben · **B** Ana · **C** Cal · **D** it cannot be worked out · **E** Dee
+**A** Ben
+**B** Ana
+**C** Cal
+**D** it cannot be worked out
+**E** Dee
 
 **17.** ⭐⭐⭐ ⏱ 1 min 15 s Which pack of rice is the **best buy** (cheapest per kilogram)?
-**A** 500 g for \$3.20 · **B** 1.2 kg for \$6.60 · **C** 750 g for \$4.50 · **D** 2 kg for \$11.60 · **E** 250 g for \$1.40
+**A** 500 g for \$3.20
+**B** 1.2 kg for \$6.60
+**C** 750 g for \$4.50
+**D** 2 kg for \$11.60
+**E** 250 g for \$1.40
 
 **18.** ⭐⭐⭐ ⏱ 1 min A price rises by 20%, then the new price falls by 20%. Compared with the original price, the final price is
-**A** 4% less · **B** the same · **C** 4% more · **D** 20% less · **E** 2% less
+**A** 4% less
+**B** the same
+**C** 4% more
+**D** 20% less
+**E** 2% less
 
 **19.** ⭐⭐⭐⭐ ⏱ 1 min 30 s How many three-digit numbers have digits that add up to 5? *(e.g. 104, 230)*
-**A** 10 · **B** 21 · **C** 15 · **D** 12 · **E** 20
+**A** 10
+**B** 21
+**C** 15
+**D** 12
+**E** 20
 
 **20.** ⭐⭐⭐⭐ ⏱ 1 min 30 s Two trains start at opposite ends of a 475 km section of straight track and travel towards each other, one at 80 km/h and the other at 110 km/h. How long until they meet?
-**A** 2 h 50 min · **B** 4 h 19 min · **C** 5 h 56 min · **D** 2 h 30 min · **E** 15 h 50 min
+**A** 2 h 50 min
+**B** 4 h 19 min
+**C** 5 h 56 min
+**D** 2 h 30 min
+**E** 15 h 50 min
 
 **Answer grid · QR**
 
@@ -515,31 +678,59 @@ Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover
 <!-- work:2 -->
 
 **X4.** ⭐⭐⭐ (1 min) A bag holds 40 counters. ⅜ of them are dark and the rest are light. How many **more** light counters than dark ones are there?
-**A** 10 · **B** 15 · **C** 25 · **D** 2 · **E** 40
+**A** 10
+**B** 15
+**C** 25
+**D** 2
+**E** 40
 
 **X5.** ⭐⭐⭐ (1 min) A pattern adds the same number each time. Its 5th term is 23 and its 9th term is 39. What is its **1st** term?
-**A** 3 · **B** 11 · **C** 7 · **D** 4 · **E** 19
+**A** 3
+**B** 11
+**C** 7
+**D** 4
+**E** 19
 
 **X6.** ⭐⭐⭐ (1 min 15 s) A \$120 tent is reduced by 25%. A week later the **sale** price is increased by 25%. What is the new price?
-**A** \$120 · **B** \$90 · **C** \$150 · **D** \$22.50 · **E** \$112.50
+**A** \$120
+**B** \$90
+**C** \$150
+**D** \$22.50
+**E** \$112.50
 
 **X7.** ⭐⭐⭐⭐ (1 min 30 s) A water tank is a rectangular prism 1.2 m long, 0.8 m wide and 0.5 m deep. It is half full. How many litres must be added to fill it? *(1 m³ = 1 000 L)*
-**A** 480 L · **B** 240 L · **C** 24 L · **D** 2 400 L · **E** 120 L
+**A** 480 L
+**B** 240 L
+**C** 24 L
+**D** 2 400 L
+**E** 120 L
 
 <!-- work:2 -->
 
 **X8.** ⭐⭐⭐⭐ (1 min 30 s) Exactly one of Ava, Ben and Cara saw the fireball first. Ava says, "Ben didn't." Ben says, "Cara did." Cara says, "Ben is lying." Exactly **one** of the three statements is true. Who saw it first?
-**A** Ava · **B** Ben · **C** Cara · **D** either Ava or Cara · **E** it cannot be worked out
+**A** Ava
+**B** Ben
+**C** Cara
+**D** either Ava or Cara
+**E** it cannot be worked out
 
 <!-- work:3 -->
 
 **X9.** ⭐⭐⭐⭐ (1 min 30 s) Four searchers stand in a line. Jo must stand at one **end**. How many different orders are possible?
-**A** 12 · **B** 24 · **C** 6 · **D** 18 · **E** 8
+**A** 12
+**B** 24
+**C** 6
+**D** 18
+**E** 8
 
 <!-- work:2 -->
 
 **X10.** ⭐⭐⭐⭐ (1 min 30 s) A chocolate block is 2 squares tall and 3 squares wide. How many rectangles of **any** size can be traced along its lines? *(Squares count as rectangles.)*
-**A** 6 · **B** 12 · **C** 15 · **D** 18 · **E** 24
+**A** 6
+**B** 12
+**C** 15
+**D** 18
+**E** 24
 
 <!-- work:3 -->
 
@@ -568,13 +759,29 @@ Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover
 > Seven of us, five metres apart, walking a line across the limestone in the heat. The scientists say the stone should be somewhere in a strip two kilometres long and a few hundred metres wide. That sounds small until you walk it. Every dark pebble makes your heart jump. Most are just ironstone, or a lump of old rubber from a truck tyre, or once, embarrassingly, my own shadow's head. At 3:40 pm Jo stopped and raised her hand without a word. We all knew what that meant. It sat in a shallow hollow, black and glossy as burnt toffee, the size of a walnut. Nobody touched it. We just stood around it in the silence, seven grown adults, grinning like children.
 
 **X19.** ⭐⭐ (45 s) The simile "black and glossy as burnt toffee" mainly helps the reader to
-**A** taste the stone · **B** feel how hot the day was · **C** picture the stone's dark, shiny surface through a familiar image · **D** understand what the stone is made of · **E** see that the stone is soft
+**A** taste the stone
+**B** feel how hot the day was
+**C** picture the stone's dark, shiny surface through a familiar image
+**D** understand what the stone is made of
+**E** see that the stone is soft
 
 **X20.** ⭐⭐⭐ (45 s) Which detail **best** shows how hard the search is?
-**A** "Seven of us, five metres apart" · **B** "That sounds small until you walk it." · **C** "Nobody touched it." · **D** "At 3:40 pm Jo stopped" · **E** "the size of a walnut"
+**A** "Seven of us, five metres apart"
+**B** "That sounds small until you walk it."
+**C** "Nobody touched it."
+**D** "At 3:40 pm Jo stopped"
+**E** "the size of a walnut"
 
 **X21.** ⭐⭐⭐ (45 s) "seven grown adults, grinning like children" suggests that the searchers feel
-**A** embarrassed by their mistakes · **B** tired and ready to go home · **C** nervous about touching the stone · **D** pure, unguarded delight · **E** proud of being better than the scientists
+**A** embarrassed by their mistakes
+**B** tired and ready to go home
+**C** nervous about touching the stone
+**D** pure, unguarded delight
+**E** proud of being better than the scientists
 
 **X22.** ⭐⭐⭐⭐ (1 min) Text 1 ends with the plain "keeping a secret". Which statement best links Text 4 to that idea?
-**A** Text 4 shows that the plain has no secrets at all. · **B** Text 4 explains how the cameras work. · **C** Text 4 proves that Pop was wrong. · **D** Text 4 is set at Bluebush Roadhouse. · **E** Text 4 shows a "secret" being found: a stone that the limestone had kept hidden.
+**A** Text 4 shows that the plain has no secrets at all.
+**B** Text 4 explains how the cameras work.
+**C** Text 4 proves that Pop was wrong.
+**D** Text 4 is set at Bluebush Roadhouse.
+**E** Text 4 shows a "secret" being found: a stone that the limestone had kept hidden.

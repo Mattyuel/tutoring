@@ -34,34 +34,74 @@ b) Rewrite your paragraph using that one thing. Fix every spelling your tutor ci
 *Circle the letter. No calculator. ⚑ anything over 90 s and come back to it.*
 
 **1.** (45 s) *(S01)* 3.2 × 50 =
-**A** 16 · **B** 160 · **C** 1 600 · **D** 82 · **E** 150
+**A** 16
+**B** 160
+**C** 1 600
+**D** 82
+**E** 150
 
 **2.** (45 s) *(S02)* 35% of 240 =
-**A** 72 · **B** 96 · **C** 8.4 · **D** 84 · **E** 156
+**A** 72
+**B** 96
+**C** 8.4
+**D** 84
+**E** 156
 
 **3.** (45 s) *(S03)* What comes next? 2, 6, 12, 20, 30, …
-**A** 42 · **B** 40 · **C** 36 · **D** 44 · **E** 50
+**A** 42
+**B** 40
+**C** 36
+**D** 44
+**E** 50
 
 **4.** (1 min) *(S04)* A triangle has a base of 14 cm and a perpendicular height of 9 cm. What is its area?
-**A** 126 cm² · **B** 23 cm² · **C** 46 cm² · **D** 31.5 cm² · **E** 63 cm²
+**A** 126 cm²
+**B** 23 cm²
+**C** 46 cm²
+**D** 31.5 cm²
+**E** 63 cm²
 
 **5.** (1 min) *(S06)* A car uses 8 L of fuel per 100 km. How much fuel does it need for a 1 660 km trip?
-**A** 13.28 L · **B** 207.5 L · **C** 132.8 L · **D** 1 328 L · **E** 83 L
+**A** 13.28 L
+**B** 207.5 L
+**C** 132.8 L
+**D** 1 328 L
+**E** 83 L
 
 **6.** (1 min) *(S05)* What is the **median** of 7, 3, 9, 4, 12, 6?
-**A** 6.5 · **B** about 6.8 · **C** 9 · **D** 7 · **E** 6
+**A** 6.5
+**B** about 6.8
+**C** 9
+**D** 7
+**E** 6
 
 **7.** (1 min 15 s) *(S06)* In a class of 32, the ratio of boys to girls is 5 : 3. Then 4 more girls join. What is the new ratio of boys to girls?
-**A** 5 : 3 · **B** 5 : 7 · **C** 1 : 1 · **D** 5 : 4 · **E** 4 : 5
+**A** 5 : 3
+**B** 5 : 7
+**C** 1 : 1
+**D** 5 : 4
+**E** 4 : 5
 
 **8.** (1 min) *(S01)* I think of a number, add 9, divide by 4, then subtract 3. The answer is 5. What was my number?
-**A** 41 · **B** 23 · **C** 11 · **D** 8 · **E** 32
+**A** 41
+**B** 23
+**C** 11
+**D** 8
+**E** 32
 
 **9.** (45 s) *(S05)* Two fair coins are tossed. What is the probability of **exactly one** head?
-**A** ¼ · **B** ¾ · **C** ½ · **D** ⅓ · **E** 1
+**A** ¼
+**B** ¾
+**C** ½
+**D** ⅓
+**E** 1
 
 **10.** (1 min) *(S04)* A garden bed is 3.5 m long and 120 cm wide. What is its perimeter?
-**A** 4.7 m · **B** 247 m · **C** 4.2 m · **D** 940 m · **E** 9.4 m
+**A** 4.7 m
+**B** 247 m
+**C** 4.2 m
+**D** 940 m
+**E** 9.4 m
 
 Score in 10 min: ______ / 10  After finishing untimed: ______ / 10
 
@@ -109,24 +149,52 @@ Score in 6½ min: ______ / 11  After finishing untimed: ______ / 11
 > *R. Kowalski, Kalgoorlie*
 
 **1.** (45 s) The writer's main purpose is to
-**A** persuade readers that night skies should be protected from wasted light · **B** describe the fireball in detail · **C** complain about camping on the Nullarbor · **D** explain how meteors form · **E** argue that all outdoor lights should be switched off
+**A** persuade readers that night skies should be protected from wasted light
+**B** describe the fireball in detail
+**C** complain about camping on the Nullarbor
+**D** explain how meteors form
+**E** argue that all outdoor lights should be switched off
 
 **2.** (45 s) In ¶2, the verb *pour* suggests that the light is
-**A** liquid · **B** pleasant and warm · **C** wasted in large, careless amounts · **D** carefully aimed · **E** very expensive
+**A** liquid
+**B** pleasant and warm
+**C** wasted in large, careless amounts
+**D** carefully aimed
+**E** very expensive
 
 **3.** (1 min) Which sentence is a **fact** rather than an opinion?
-**A** "Let's keep it dark." · **B** "…the plain … deserves the same care." · **C** "Most Australians will never see a sky like that." · **D** "Shielded lights … cost little." · **E** "Some communities around the world have already been recognised as 'dark-sky places'."
+**A** "Let's keep it dark."
+**B** "…the plain … deserves the same care."
+**C** "Most Australians will never see a sky like that."
+**D** "Shielded lights … cost little."
+**E** "Some communities around the world have already been recognised as 'dark-sky places'."
 
 **4.** (1 min) In ¶3 the writer answers an objection before the reader can make it. What is the objection?
-**A** that the Nullarbor is too remote to visit · **B** that bright lights are needed for safety · **C** that fireballs are rare · **D** that warmer bulbs cost too much · **E** that stargazing is boring
+**A** that the Nullarbor is too remote to visit
+**B** that bright lights are needed for safety
+**C** that fireballs are rare
+**D** that warmer bulbs cost too much
+**E** that stargazing is boring
 
 **5.** (45 s) "the plain that stopped a whole state in its tracks last week" (¶4) refers to
-**A** the Milky Way · **B** a city sports ground · **C** a dark-sky place overseas · **D** the Nullarbor, where last week's fireball was seen · **E** the editor's newspaper
+**A** the Milky Way
+**B** a city sports ground
+**C** a dark-sky place overseas
+**D** the Nullarbor, where last week's fireball was seen
+**E** the editor's newspaper
 
 **6.** (45 s) In ¶3, *shielded* lights are lights that are
-**A** covered so that their light is aimed downwards · **B** protected from vandals · **C** extremely bright · **D** switched off at night · **E** powered by the sun
+**A** covered so that their light is aimed downwards
+**B** protected from vandals
+**C** extremely bright
+**D** switched off at night
+**E** powered by the sun
 
 **7.** ⭐⭐⭐ (1 min) How does the writer use the fireball to strengthen the argument?
-**A** It proves that light pollution causes fireballs. · **B** It is the main subject of the letter. · **C** It shows that the Nullarbor is dangerous at night. · **D** It explains how meteors form. · **E** It reminds readers of a dark-sky moment many of them shared, so they value dark skies.
+**A** It proves that light pollution causes fireballs.
+**B** It is the main subject of the letter.
+**C** It shows that the Nullarbor is dangerous at night.
+**D** It explains how meteors form.
+**E** It reminds readers of a dark-sky moment many of them shared, so they value dark skies.
 
 Score in 7 min: ______ / 7

@@ -36,34 +36,74 @@
 > **¶8** Outside, afterwards, she rang her grandfather. She meant to tell him about the knight. Instead she told him about the boy's hands around the water bottle, and how she had not known, until that moment, that he had been frightened too.
 
 **R1.** ⭐ In ¶2, what had the boy done ten minutes earlier?
-**A** pressed Mina's clock by mistake · **B** captured one of Mina's pieces · **C** offered to shake Mina's hand · **D** taken a drink from his water bottle · **E** rung a bell
+**A** pressed Mina's clock by mistake
+**B** captured one of Mina's pieces
+**C** offered to shake Mina's hand
+**D** taken a drink from his water bottle
+**E** rung a bell
 
 **R2.** ⭐ In ¶2, *flourish* most nearly means
-**A** a sudden illness · **B** a quiet apology · **C** a time of healthy growth · **D** a showy, confident movement · **E** a careless mistake
+**A** a sudden illness
+**B** a quiet apology
+**C** a time of healthy growth
+**D** a showy, confident movement
+**E** a careless mistake
 
 **R3.** ⭐⭐ Why is the boy sitting "very still" in ¶2?
-**A** He can see that the game has turned against him. · **B** He is bored of waiting for Mina. · **C** He is thirsty but not allowed to drink. · **D** He knows he is about to win. · **E** A parent has told him to keep quiet.
+**A** He can see that the game has turned against him.
+**B** He is bored of waiting for Mina.
+**C** He is thirsty but not allowed to drink.
+**D** He knows he is about to win.
+**E** A parent has told him to keep quiet.
 
 **R4.** ⭐⭐ Her grandfather's saying in ¶3 suggests that a chess position
-**A** should be written down after every game · **B** is harder to understand than a book · **C** should be described aloud to your opponent · **D** always has a hidden meaning · **E** needs careful reading before you act on it
+**A** should be written down after every game
+**B** is harder to understand than a book
+**C** should be described aloud to your opponent
+**D** always has a hidden meaning
+**E** needs careful reading before you act on it
 
 **R5.** ⭐⭐ The "obvious" move frightens Mina (¶3) because
-**A** she has forgotten how a knight moves · **B** her grandfather told her never to attack a king · **C** in her experience, easy-looking moves often hide a danger · **D** the boy in the striped cap is watching her · **E** her clock has stopped working
+**A** she has forgotten how a knight moves
+**B** her grandfather told her never to attack a king
+**C** in her experience, easy-looking moves often hide a danger
+**D** the boy in the striped cap is watching her
+**E** her clock has stopped working
 
 **R6.** ⭐⭐ The writer includes "eleven, ten, nine" in ¶4 mainly to
-**A** build tension as Mina's time runs out · **B** show that Mina can count backwards quickly · **C** tell the reader how long a chess game lasts · **D** show how noisy the hall has become · **E** prove that Mina is going to lose
+**A** build tension as Mina's time runs out
+**B** show that Mina can count backwards quickly
+**C** tell the reader how long a chess game lasts
+**D** show how noisy the hall has become
+**E** prove that Mina is going to lose
 
 **R7.** ⭐⭐ In ¶6, by laying his king on its side, the boy is
-**A** offering Mina a draw · **B** knocking it over by accident · **C** asking to start the game again · **D** protesting that Mina broke a rule · **E** admitting that he has lost
+**A** offering Mina a draw
+**B** knocking it over by accident
+**C** asking to start the game again
+**D** protesting that Mina broke a rule
+**E** admitting that he has lost
 
 **R8.** ⭐⭐⭐ "He sounded as if he meant it" (¶7) suggests that the boy is
-**A** being sarcastic · **B** relieved that the game is over · **C** sincere and gracious in defeat · **D** angry but hiding it · **E** proud of how he played
+**A** being sarcastic
+**B** relieved that the game is over
+**C** sincere and gracious in defeat
+**D** angry but hiding it
+**E** proud of how he played
 
 **R9.** ⭐⭐⭐ The last paragraph suggests that the most important thing Mina learnt that day was that
-**A** a knight can attack two pieces at once · **B** she should ring her grandfather more often · **C** winning is all that matters in chess · **D** her opponent had been as frightened as she was · **E** the boy had been unkind to her
+**A** a knight can attack two pieces at once
+**B** she should ring her grandfather more often
+**C** winning is all that matters in chess
+**D** her opponent had been as frightened as she was
+**E** the boy had been unkind to her
 
 **R10.** ⭐⭐⭐ Why does the writer mention the boy's hands around the water bottle in both ¶2 and ¶8?
-**A** to show that he was thirsty all game · **B** to link a detail Mina noticed early to what she understands at the end · **C** to show that the hall was hot · **D** to criticise him for bringing a drink to the board · **E** to suggest that he had been cheating
+**A** to show that he was thirsty all game
+**B** to link a detail Mina noticed early to what she understands at the end
+**C** to show that the hall was hot
+**D** to criticise him for bringing a drink to the board
+**E** to suggest that he had been cheating
 
 **■ STOP.** Pen down. Last question I reached: ______
 
@@ -74,22 +114,46 @@
 **▶ START** *(timer: 10 minutes)* About 1 minute per question. The questions get harder as you go.
 
 **Q1.** ⭐ 36 − 12 ÷ 4 + 2 =
-**A** 8 · **B** 31 · **C** 34 · **D** 35 · **E** 33
+**A** 8
+**B** 31
+**C** 34
+**D** 35
+**E** 33
 
 **Q2.** ⭐ What is the value of the digit 7 in 3 470 215?
-**A** 70 000 · **B** 7 000 · **C** 700 000 · **D** 7 · **E** 470 000
+**A** 70 000
+**B** 7 000
+**C** 700 000
+**D** 7
+**E** 470 000
 
 **Q3.** ⭐⭐ ¾ of 56 =
-**A** 14 · **B** 28 · **C** 42 · **D** 53 · **E** 168
+**A** 14
+**B** 28
+**C** 42
+**D** 53
+**E** 168
 
 **Q4.** ⭐⭐ A ribbon 2.4 m long is cut into pieces that are each 30 cm long. How many pieces are there?
-**A** 0.08 · **B** 72 · **C** 7 · **D** 80 · **E** 8
+**A** 0.08
+**B** 72
+**C** 7
+**D** 80
+**E** 8
 
 **Q5.** ⭐⭐ Which of these is equal to 35%?
-**A** 3⁄5 · **B** 7⁄20 · **C** 0.035 · **D** 1⁄35 · **E** 3.5
+**A** 3⁄5
+**B** 7⁄20
+**C** 0.035
+**D** 1⁄35
+**E** 3.5
 
 **Q6.** ⭐⭐ What is the next number? 3, 4, 7, 12, 19, ____
-**A** 26 · **B** 27 · **C** 28 · **D** 31 · **E** 38
+**A** 26
+**B** 27
+**C** 28
+**D** 31
+**E** 38
 
 **Q7.** ⭐⭐ The table shows the rain at a farm near Merredin over five days (made-up data). What was the **mean** daily rainfall?
 
@@ -97,16 +161,32 @@
 |---|---|---|---|---|---|
 | Rain (mm) | 4 | 0 | 12 | 7 | 2 |
 
-**A** 5 mm · **B** 6.25 mm · **C** 4 mm · **D** 25 mm · **E** 12 mm
+**A** 5 mm
+**B** 6.25 mm
+**C** 4 mm
+**D** 25 mm
+**E** 12 mm
 
 **Q8.** ⭐⭐⭐ Jess spent ⅓ of her money on a book, then \$12 on lunch. She had \$18 left. How much did she have at the start?
-**A** \$30 · **B** \$90 · **C** \$54 · **D** \$60 · **E** \$45
+**A** \$30
+**B** \$90
+**C** \$54
+**D** \$60
+**E** \$45
 
 **Q9.** ⭐⭐⭐ A square has the same perimeter as a rectangle that measures 10 cm by 6 cm. What is the area of the square?
-**A** 60 cm² · **B** 64 cm² · **C** 32 cm² · **D** 256 cm² · **E** 8 cm²
+**A** 60 cm²
+**B** 64 cm²
+**C** 32 cm²
+**D** 256 cm²
+**E** 8 cm²
 
 **Q10.** ⭐⭐⭐⭐ How many whole numbers from 1 to 100 are multiples of 4 but **not** multiples of 6?
-**A** 25 · **B** 8 · **C** 33 · **D** 17 · **E** 16
+**A** 25
+**B** 8
+**C** 33
+**D** 17
+**E** 16
 
 **■ STOP.** Pen down. Last question I reached: ______
 

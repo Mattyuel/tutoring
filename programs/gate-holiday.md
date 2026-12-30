@@ -43,7 +43,8 @@ plus a **longer home set** (~45 min) after every session.
   **sentence combining**. Grammar is never taught in isolation.
 - **Spacing beyond January.** The **February pack** (Session 10: four weekly timed mixed sets) and
   **Mock B** (Session 11, about 10 days before the test) keep skills warm until test day.
-- Multiple-choice items have **five options (A–E)**, and each has a **time target**. Answer keys explain the correct answer
+- Multiple-choice items have **five options (A–E), one per line** (write `**A** … · **B** …` and run
+  `python3 tools/gate_options.py <file>`), and each has a **time target**. Answer keys explain the correct answer
   **and why each distractor is wrong**, using the trap codes on the Error Log.
 - Reading: a main text (300–500 words) + **one** short companion text of a different type (house
   text-set rule relaxed for this program); one **cross-text question** replaces *Compare the texts*.
@@ -78,7 +79,7 @@ plus a **longer home set** (~45 min) after every session.
 Sessions 7–8 keep their timed-set format with the same warm-up, word-list, error-log and
 model-answer changes. Session 9 and Session 11 are full mocks.
 
-**Home set (`homework.md`, ~45 min, ≤ 6 pages):**
+**Home set (`homework.md`, ~45 min, ≤ 8 pages):**
 - **Rewrite one paragraph** of the session's writing after feedback, using the model in the key (8 min).
 - Spelling from memory: the list words plus "My words", by dictation and check.
 - A **mixed** timed QR set (8–10 items).

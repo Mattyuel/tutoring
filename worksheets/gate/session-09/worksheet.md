@@ -37,34 +37,74 @@
 > **¶6** So a line on the map that once promised to hold back a plague is remembered for other reasons: as a feat of hard labour, as a lesson in how difficult it is to undo the release of an introduced species, and as a path home.
 
 **1.** According to ¶1, why were the first rabbits released?
-**A** to control weeds · **B** to provide food during a drought · **C** so that they could be hunted · **D** to compete with sheep · **E** by accident
+**A** to control weeds
+**B** to provide food during a drought
+**C** so that they could be hunted
+**D** to compete with sheep
+**E** by accident
 
 **2.** Which detail in ¶2 best shows how hard the fence was to build?
-**A** Materials were hauled by camels, horses and men through very dry country. · **B** Alfred Canning marked out a route. · **C** Construction began in 1901. · **D** Two more fences were added. · **E** The fence ran from one coast to another.
+**A** Materials were hauled by camels, horses and men through very dry country.
+**B** Alfred Canning marked out a route.
+**C** Construction began in 1901.
+**D** Two more fences were added.
+**E** The fence ran from one coast to another.
 
 **3.** In ¶3, the word *Yet* at the start of the second sentence signals
-**A** an example · **B** a contrast with the sentence before · **C** a cause · **D** the next step in time · **E** a summary
+**A** an example
+**B** a contrast with the sentence before
+**C** a cause
+**D** the next step in time
+**E** a summary
 
 **4.** ¶3 gives all of these reasons that rabbits got past the fence **except**
-**A** some had crossed before it was finished · **B** floods made gaps · **C** fallen trees damaged it · **D** the holes in the netting were too large · **E** animals dug through it
+**A** some had crossed before it was finished
+**B** floods made gaps
+**C** fallen trees damaged it
+**D** the holes in the netting were too large
+**E** animals dug through it
 
 **5.** The writer says the boundary riders "could not be everywhere at once" (¶3) to suggest that
-**A** the riders were lazy · **B** bicycles were too slow for the job · **C** the fence should never have been built · **D** camels were better than bicycles · **E** the fence was too long to keep in perfect repair
+**A** the riders were lazy
+**B** bicycles were too slow for the job
+**C** the fence should never have been built
+**D** camels were better than bicycles
+**E** the fence was too long to keep in perfect repair
 
 **6.** In ¶4, "given a new purpose" means
-**A** sold to farmers · **B** pulled down · **C** used for a different job · **D** renamed after a person · **E** moved to a new place
+**A** sold to farmers
+**B** pulled down
+**C** used for a different job
+**D** renamed after a person
+**E** moved to a new place
 
 **7.** Which statement is supported by ¶5?
-**A** All three girls reached Jigalong. · **B** The girls used the fence to help them find their way home. · **C** The girls helped to build the fence. · **D** Their story was first told in a film. · **E** The girls walked from Jigalong to Moore River.
+**A** All three girls reached Jigalong.
+**B** The girls used the fence to help them find their way home.
+**C** The girls helped to build the fence.
+**D** Their story was first told in a film.
+**E** The girls walked from Jigalong to Moore River.
 
 **8.** The total length of all three fences was about how many times the length of No. 1 Fence?
-**A** about half · **B** about the same · **C** about three times · **D** nearly twice · **E** about ten times
+**A** about half
+**B** about the same
+**C** about three times
+**D** nearly twice
+**E** about ten times
 
 **9.** The main purpose of ¶6 is to
-**A** describe how the fence was built · **B** argue that the fence should be pulled down · **C** draw together the different meanings the fence now has · **D** give a new fact about emus · **E** criticise Alfred Canning
+**A** describe how the fence was built
+**B** argue that the fence should be pulled down
+**C** draw together the different meanings the fence now has
+**D** give a new fact about emus
+**E** criticise Alfred Canning
 
 **10.** Which title would best suit the whole text?
-**A** How to Build a Fence · **B** The Rabbits Who Crossed the Nullarbor · **C** The Fence That Worked · **D** Emus Versus Farmers · **E** One Fence, Many Stories
+**A** How to Build a Fence
+**B** The Rabbits Who Crossed the Nullarbor
+**C** The Fence That Worked
+**D** Emus Versus Farmers
+**E** One Fence, Many Stories
 
 > ### Text 2 · Born of Fire
 > Much of the bushland of south-west Western Australia has evolved alongside fire. For many of its plants, a bushfire is not only a disaster but also a signal. Some banksias, for example, hold their seeds inside tough, woody pods for years. The pods stay sealed until the heat of a fire opens them, dropping the seeds onto freshly cleared, ash-rich ground where there is less competition for light and water.
@@ -74,22 +114,46 @@
 > The discovery has practical uses. Restoration teams can soak seeds in "smoke water" before sowing them on old mine sites, helping bushland to return faster. A fire can end one chapter of a forest's life, and begin the next.
 
 **11.** What opens the sealed banksia pods?
-**A** smoke · **B** rain · **C** the heat of a fire · **D** birds · **E** sunlight
+**A** smoke
+**B** rain
+**C** the heat of a fire
+**D** birds
+**E** sunlight
 
 **12.** Why is freshly burnt ground a good place for seeds?
-**A** It holds no water. · **B** It is shaded. · **C** Animals avoid it. · **D** It is cooler. · **E** There is less competition for light and water.
+**A** It holds no water.
+**B** It is shaded.
+**C** Animals avoid it.
+**D** It is cooler.
+**E** There is less competition for light and water.
 
 **13.** In paragraph 2, *triggers* is closest in meaning to
-**A** sets off · **B** prevents · **C** slows · **D** measures · **E** hides
+**A** sets off
+**B** prevents
+**C** slows
+**D** measures
+**E** hides
 
 **14.** The word *karrikin* comes from
-**A** a scientist's name · **B** a Latin word for seed · **C** the name Kings Park · **D** a Noongar word for smoke · **E** a type of banksia
+**A** a scientist's name
+**B** a Latin word for seed
+**C** the name Kings Park
+**D** a Noongar word for smoke
+**E** a type of banksia
 
 **15.** The final sentence compares a forest's life to
-**A** a book · **B** a journey · **C** a fire · **D** a garden · **E** a building
+**A** a book
+**B** a journey
+**C** a fire
+**D** a garden
+**E** a building
 
 **16.** Which statement would the writer most likely agree with?
-**A** All bushfires are good for bushland. · **B** Smoke harms most native seeds. · **C** Scientists have always known why seeds sprout after fire. · **D** Banksias grow only on mine sites. · **E** Understanding how plants respond to fire can help to repair damaged land.
+**A** All bushfires are good for bushland.
+**B** Smoke harms most native seeds.
+**C** Scientists have always known why seeds sprout after fire.
+**D** Banksias grow only on mine sites.
+**E** Understanding how plants respond to fire can help to repair damaged land.
 
 > ### Text 3 · Quandong Season
 > Nan had always been the one who found them first. Every spring we drove out past the last farm gate north of Kalgoorlie, and before I had even undone my seatbelt she would be pointing. "There. And there." Small round fruit, bright as traffic lights against the grey-green leaves.
@@ -111,28 +175,60 @@
 > On the drive home she fell asleep against the window. I held the bucket on my knees the whole way, and I did not drop a single one.
 
 **17.** Where does the story take place?
-**A** on a farm near Perth · **B** in a town · **C** beside a river · **D** in the bush north of Kalgoorlie · **E** in a backyard
+**A** on a farm near Perth
+**B** in a town
+**C** beside a river
+**D** in the bush north of Kalgoorlie
+**E** in a backyard
 
 **18.** The simile "bright as traffic lights" mainly shows
-**A** that the fruit are dangerous · **B** how easy the fruit used to be to spot · **C** the colour of the leaves · **D** that cars were nearby · **E** that the fruit taste sour
+**A** that the fruit are dangerous
+**B** how easy the fruit used to be to spot
+**C** the colour of the leaves
+**D** that cars were nearby
+**E** that the fruit taste sour
 
 **19.** Nan stands "with one hand flat on the warm bonnet" most likely in order to
-**A** check whether the engine was hot · **B** stop the ute rolling · **C** steady herself · **D** wave goodbye · **E** rest after a long walk
+**A** check whether the engine was hot
+**B** stop the ute rolling
+**C** steady herself
+**D** wave goodbye
+**E** rest after a long walk
 
 **20.** What is the most likely real reason Nan says "Your eyes are younger"?
-**A** She wants a rest after the drive. · **B** Her eyesight is failing, and she doesn't want to say so directly. · **C** She is testing whether the narrator knows the trees. · **D** She is cross with the narrator. · **E** She has forgotten where the trees are.
+**A** She wants a rest after the drive.
+**B** Her eyesight is failing, and she doesn't want to say so directly.
+**C** She is testing whether the narrator knows the trees.
+**D** She is cross with the narrator.
+**E** She has forgotten where the trees are.
 
 **21.** Nan's voice sounds "pleased, not disappointed" because
-**A** she is glad the narrator is taking over the search · **B** seven is a record · **C** she doesn't like quandongs · **D** she wants to go home early · **E** she has found more herself
+**A** she is glad the narrator is taking over the search
+**B** seven is a record
+**C** she doesn't like quandongs
+**D** she wants to go home early
+**E** she has found more herself
 
 **22.** "I had only ever noticed the answers, because she gave them." This suggests that the narrator
-**A** is not interested in quandongs · **B** dislikes questions · **C** thinks Nan talks too much · **D** has always known how to find quandongs · **E** is realising how much Nan has quietly taught over the years
+**A** is not interested in quandongs
+**B** dislikes questions
+**C** thinks Nan talks too much
+**D** has always known how to find quandongs
+**E** is realising how much Nan has quietly taught over the years
 
 **23.** When Nan says "Every one of these could be a tree … If someone takes the trouble", she is most likely also talking about
-**A** planting a farm · **B** passing knowledge on to the next generation · **C** selling quandongs · **D** her pocketknife · **E** the weather
+**A** planting a farm
+**B** passing knowledge on to the next generation
+**C** selling quandongs
+**D** her pocketknife
+**E** the weather
 
 **24.** The last sentence shows the narrator
-**A** taking on responsibility carefully · **B** being clumsy · **C** feeling bored on the drive · **D** wanting to eat the fruit · **E** being afraid of Nan
+**A** taking on responsibility carefully
+**B** being clumsy
+**C** feeling bored on the drive
+**D** wanting to eat the fruit
+**E** being afraid of Nan
 
 > ### Text 4 · Letter to the Editor: Give Our Library a Seventh Day
 > *(A made-up letter to a country town newspaper.)*
@@ -148,22 +244,46 @@
 > *Isla T., Year 6*
 
 **25.** The writer's main purpose is to
-**A** describe the library building · **B** complain about Saturday sport · **C** thank the council · **D** persuade the council to open the library on Sundays · **E** explain how libraries work
+**A** describe the library building
+**B** complain about Saturday sport
+**C** thank the council
+**D** persuade the council to open the library on Sundays
+**E** explain how libraries work
 
 **26.** Which of these is a **fact** rather than an opinion?
-**A** "Our library is the best building in this town" · **B** "Opening on Sundays would not cost the earth" · **C** "Last term our class collected 214 signatures in two weeks" · **D** "Surely every family deserves that" · **E** "Please, councillors, give our library a seventh day"
+**A** "Our library is the best building in this town"
+**B** "Opening on Sundays would not cost the earth"
+**C** "Last term our class collected 214 signatures in two weeks"
+**D** "Surely every family deserves that"
+**E** "Please, councillors, give our library a seventh day"
 
 **27.** "Would not cost the earth" is
-**A** a simile · **B** a statistic · **C** a rhetorical question · **D** personification · **E** an idiom meaning "would not be very expensive"
+**A** a simile
+**B** a statistic
+**C** a rhetorical question
+**D** personification
+**E** an idiom meaning "would not be very expensive"
 
 **28.** In the third paragraph, the writer
-**A** states an objection and then answers it · **B** admits she might be wrong · **C** tells a personal story · **D** quotes an expert · **E** describes the library
+**A** states an objection and then answers it
+**B** admits she might be wrong
+**C** tells a personal story
+**D** quotes an expert
+**E** describes the library
 
 **29.** The question "Surely every family deserves that at the weekend, not just people who are free on a Tuesday?" mainly appeals to the reader's sense of
-**A** humour · **B** fear · **C** curiosity · **D** fairness · **E** pride
+**A** humour
+**B** fear
+**C** curiosity
+**D** fairness
+**E** pride
 
 **30.** The writer suggests closing on a weekday morning in order to
-**A** save money on books · **B** show that Sunday opening need not add extra hours · **C** punish weekday visitors · **D** give the staff a holiday · **E** make the library quieter
+**A** save money on books
+**B** show that Sunday opening need not add extra hours
+**C** punish weekday visitors
+**D** give the staff a holiday
+**E** make the library quieter
 
 > ### Text 5 · The Backyard Bird Count
 > Each spring, students at a Perth primary school count the birds they see in their own backyards for 20 minutes on the same weekend. The table shows the totals for the whole school. *(The numbers are made up for this test.)*
@@ -179,19 +299,39 @@
 > | **Number of students counting** | | **120** | **150** |
 
 **31.** Which species was counted most often in 2026?
-**A** rainbow lorikeet · **B** red wattlebird · **C** Australian magpie · **D** willie wagtail · **E** Carnaby's black-cockatoo
+**A** rainbow lorikeet
+**B** red wattlebird
+**C** Australian magpie
+**D** willie wagtail
+**E** Carnaby's black-cockatoo
 
 **32.** By how many did the count of rainbow lorikeets rise from 2025 to 2026?
-**A** 55 · **B** 75 · **C** 355 · **D** 65 · **E** 210
+**A** 55
+**B** 75
+**C** 355
+**D** 65
+**E** 210
 
 **33.** How many of the species in the table are **not** native to the Perth area?
-**A** 2 · **B** 1 · **C** 3 · **D** 4 · **E** 6
+**A** 2
+**B** 1
+**C** 3
+**D** 4
+**E** 6
 
 **34.** Raya says, "Carnaby's black-cockatoos are doing better in Perth, because the count went up." What is the best reason to be careful about her claim?
-**A** The cockatoo is an introduced species. · **B** More students counted in 2026, so a higher total does not necessarily mean more birds. · **C** The count only included magpies. · **D** Cockatoos cannot be counted. · **E** The table only shows 2025.
+**A** The cockatoo is an introduced species.
+**B** More students counted in 2026, so a higher total does not necessarily mean more birds.
+**C** The count only included magpies.
+**D** Cockatoos cannot be counted.
+**E** The table only shows 2025.
 
 **35.** Allowing for the number of students counting, which of these species was seen **more often per student** in 2026 than in 2025?
-**A** Australian magpie · **B** willie wagtail · **C** red wattlebird · **D** Carnaby's black-cockatoo · **E** rainbow lorikeet
+**A** Australian magpie
+**B** willie wagtail
+**C** red wattlebird
+**D** Carnaby's black-cockatoo
+**E** rainbow lorikeet
 
 **⏹ Stop. Check your answer sheet. Time finished: ______**
 
@@ -231,109 +371,249 @@ Form: ______________ Point of view: ______________ Angle most people won't choos
 *No calculator. The questions get harder as you go. Use the margins for working.*
 
 **1.** 4 008 − 1 009 =
-**A** 3 001 · **B** 2 999 · **C** 3 999 · **D** 2 899 · **E** 3 009
+**A** 3 001
+**B** 2 999
+**C** 3 999
+**D** 2 899
+**E** 3 009
 
 **2.** 9 + 6 × 4 − 3 =
-**A** 30 · **B** 57 · **C** 33 · **D** 42 · **E** 27
+**A** 30
+**B** 57
+**C** 33
+**D** 42
+**E** 27
 
 **3.** Which number is the largest?
-**A** 0.405 · **B** 0.45 · **C** 0.4 · **D** 0.045 · **E** 0.399
+**A** 0.405
+**B** 0.45
+**C** 0.4
+**D** 0.045
+**E** 0.399
 
 **4.** ¾ of 64 =
-**A** 16 · **B** 21 · **C** 32 · **D** 44 · **E** 48
+**A** 16
+**B** 21
+**C** 32
+**D** 44
+**E** 48
 
 **5.** A shirt costs \$40. In a sale it is reduced by 15%. What is the sale price?
-**A** \$25 · **B** \$34 · **C** \$35 · **D** \$6 · **E** \$46
+**A** \$25
+**B** \$34
+**C** \$35
+**D** \$6
+**E** \$46
 
 **6.** A film starts at 6:45 pm and runs for 1 hour 50 minutes. When does it finish?
-**A** 7:35 pm · **B** 8:05 pm · **C** 8:35 pm · **D** 8:45 pm · **E** 9:35 pm
+**A** 7:35 pm
+**B** 8:05 pm
+**C** 8:35 pm
+**D** 8:45 pm
+**E** 9:35 pm
 
 **7.** What is the perimeter of a rectangle 12 cm long and 7.5 cm wide?
-**A** 19.5 cm · **B** 90 cm · **C** 34.5 cm · **D** 39 cm · **E** 45 cm
+**A** 19.5 cm
+**B** 90 cm
+**C** 34.5 cm
+**D** 39 cm
+**E** 45 cm
 
 **8.** What comes next? 3, 7, 15, 31, …
-**A** 47 · **B** 62 · **C** 63 · **D** 64 · **E** 59
+**A** 47
+**B** 62
+**C** 63
+**D** 64
+**E** 59
 
 **9.** A bag holds 4 red, 5 blue and 3 green counters. One is taken out without looking. What is the probability that it is **not** blue?
-**A** 7⁄12 · **B** 5⁄12 · **C** 5⁄7 · **D** 1⁄3 · **E** 7⁄5
+**A** 7⁄12
+**B** 5⁄12
+**C** 5⁄7
+**D** 1⁄3
+**E** 7⁄5
 
 **10.** Sand and cement are mixed in the ratio 5 : 2. A builder uses 21 buckets altogether. How many buckets are cement?
-**A** 4 · **B** 5 · **C** 6 · **D** 15 · **E** 10
+**A** 4
+**B** 5
+**C** 6
+**D** 15
+**E** 10
 
 **11.** Three angles on a straight line are in the ratio 1 : 2 : 3. What is the largest angle?
-**A** 30° · **B** 60° · **C** 120° · **D** 90° · **E** 180°
+**A** 30°
+**B** 60°
+**C** 120°
+**D** 90°
+**E** 180°
 
 **12.** The mean of Ava's five test scores is 16. Her first four scores are 14, 19, 12 and 17. What is her fifth score?
-**A** 18 · **B** 16 · **C** 15.5 · **D** 62 · **E** 20
+**A** 18
+**B** 16
+**C** 15.5
+**D** 62
+**E** 20
 
 **13.** How many 2 cm cubes fit exactly into a box measuring 20 cm × 10 cm × 6 cm?
-**A** 1 200 · **B** 600 · **C** 150 · **D** 300 · **E** 75
+**A** 1 200
+**B** 600
+**C** 150
+**D** 300
+**E** 75
 
 **14.** A cyclist rides 18 km in 45 minutes. What is her average speed?
-**A** 13.5 km/h · **B** 40 km/h · **C** 22.5 km/h · **D** 27 km/h · **E** 24 km/h
+**A** 13.5 km/h
+**B** 40 km/h
+**C** 22.5 km/h
+**D** 27 km/h
+**E** 24 km/h
 
 **15.** If 3*n* + 7 = 31, what is 2*n* − 5?
-**A** 8 · **B** 11 · **C** 16 · **D** 19 · **E** 9
+**A** 8
+**B** 11
+**C** 16
+**D** 19
+**E** 9
 
 **16.** I think of a number, add 8, halve the result, then subtract 3. The answer is 10. What was my number?
-**A** 12 · **B** 15 · **C** 26 · **D** 18 · **E** 34
+**A** 12
+**B** 15
+**C** 26
+**D** 18
+**E** 34
 
 **17.** A Wheatbelt farm has 2 400 sheep. The flock grows by 15%. How many sheep are there now?
-**A** 2 760 · **B** 2 415 · **C** 2 040 · **D** 3 600 · **E** 2 750
+**A** 2 760
+**B** 2 415
+**C** 2 040
+**D** 3 600
+**E** 2 750
 
 **18.** Amir, Bea, Cal, Dee and Eli ran a race. Eli was neither first nor last. Dee finished immediately after Amir. Bea finished ahead of Cal but behind Eli. Who finished third?
-**A** Amir · **B** Bea · **C** Cal · **D** Dee · **E** Eli
+**A** Amir
+**B** Bea
+**C** Cal
+**D** Dee
+**E** Eli
 
 **19.** ⅔ + ¾ − ½ =
-**A** ½ · **B** 5⁄12 · **C** 1 1⁄12 · **D** 11⁄12 · **E** 4⁄7
+**A** ½
+**B** 5⁄12
+**C** 1 1⁄12
+**D** 11⁄12
+**E** 4⁄7
 
 **20.** 0.36 × 250 =
-**A** 9 · **B** 900 · **C** 0.9 · **D** 36 · **E** 90
+**A** 9
+**B** 900
+**C** 0.9
+**D** 36
+**E** 90
 
 **21.** Which bottle of juice is the best value (the cheapest per litre)?
-**A** 750 mL for \$3.00 · **B** 2 L for \$7.20 · **C** 1.25 L for \$4.75 · **D** 500 mL for \$1.95 · **E** 3 L for \$11.40
+**A** 750 mL for \$3.00
+**B** 2 L for \$7.20
+**C** 1.25 L for \$4.75
+**D** 500 mL for \$1.95
+**E** 3 L for \$11.40
 
 **22.** A rectangular lawn is 12 m long and 8 m wide. A 3 m by 2 m rectangular garden bed is dug out of one **corner** of the lawn. What is the perimeter of the lawn that is left?
-**A** 40 m · **B** 34 m · **C** 30 m · **D** 90 m · **E** 50 m
+**A** 40 m
+**B** 34 m
+**C** 30 m
+**D** 90 m
+**E** 50 m
 
 **23.** How many factors does 36 have?
-**A** 6 · **B** 8 · **C** 9 · **D** 10 · **E** 12
+**A** 6
+**B** 8
+**C** 9
+**D** 10
+**E** 12
 
 **24.** Two ordinary dice are rolled. What is the probability that the two numbers add up to 7?
-**A** 1⁄12 · **B** 7⁄36 · **C** 1⁄36 · **D** 1⁄11 · **E** 1⁄6
+**A** 1⁄12
+**B** 7⁄36
+**C** 1⁄36
+**D** 1⁄11
+**E** 1⁄6
 
 **25.** A plane leaves Perth at 11:20 pm (Perth time) and lands in Sydney 4 hours 10 minutes later. In summer, Sydney time is 3 hours ahead of Perth time. What is the time in Sydney when it lands?
-**A** 3:30 am · **B** 12:30 am · **C** 2:30 am · **D** 6:30 am · **E** 7:30 am
+**A** 3:30 am
+**B** 12:30 am
+**C** 2:30 am
+**D** 6:30 am
+**E** 7:30 am
 
 **26.** Matchsticks make a row of squares: 1 square uses 4 matches, 2 squares use 7, 3 squares use 10. How many matches are needed for 20 squares in a row?
-**A** 61 · **B** 80 · **C** 60 · **D** 64 · **E** 63
+**A** 61
+**B** 80
+**C** 60
+**D** 64
+**E** 63
 
 **27.** Mia, Noah and Olive share \$180 in the ratio 2 : 3 : 4. How much more does Olive receive than Mia?
-**A** \$20 · **B** \$60 · **C** \$40 · **D** \$80 · **E** \$45
+**A** \$20
+**B** \$60
+**C** \$40
+**D** \$80
+**E** \$45
 
 **28.** A square has the same perimeter as a rectangle measuring 9 cm by 5 cm. What is the difference between their areas?
-**A** 0 cm² · **B** 2 cm² · **C** 14 cm² · **D** 4 cm² · **E** 49 cm²
+**A** 0 cm²
+**B** 2 cm²
+**C** 14 cm²
+**D** 4 cm²
+**E** 49 cm²
 
 **29.** Two towns are 210 km apart. At 9:00 am, one car leaves each town and they drive towards each other, at 80 km/h and 60 km/h. At what time do they meet?
-**A** 10:00 am · **B** 10:15 am · **C** 10:30 am · **D** 11:00 am · **E** 11:37 am
+**A** 10:00 am
+**B** 10:15 am
+**C** 10:30 am
+**D** 11:00 am
+**E** 11:37 am
 
 **30.** After a 20% discount, a bike costs \$360. What was the price before the discount?
-**A** \$432 · **B** \$380 · **C** \$400 · **D** \$288 · **E** \$450
+**A** \$432
+**B** \$380
+**C** \$400
+**D** \$288
+**E** \$450
 
 **31.** In a class of 28 students, 17 play a sport, 12 play a musical instrument and 5 do neither. How many students do both?
-**A** 6 · **B** 1 · **C** 11 · **D** 23 · **E** 5
+**A** 6
+**B** 1
+**C** 11
+**D** 23
+**E** 5
 
 **32.** 1 + 3 + 5 + 7 + … + 39 = *(all the odd numbers from 1 to 39)*
-**A** 380 · **B** 390 · **C** 420 · **D** 800 · **E** 400
+**A** 380
+**B** 390
+**C** 420
+**D** 800
+**E** 400
 
 **33.** How many three-digit numbers have digits that add up to 5? *(For example, 104 and 320.)*
-**A** 10 · **B** 15 · **C** 20 · **D** 21 · **E** 12
+**A** 10
+**B** 15
+**C** 20
+**D** 21
+**E** 12
 
 **34.** What is the smaller angle between the hour hand and the minute hand of a clock at 4:20?
-**A** 0° · **B** 20° · **C** 5° · **D** 10° · **E** 30°
+**A** 0°
+**B** 20°
+**C** 5°
+**D** 10°
+**E** 30°
 
 **35.** Tap A fills a tank in 6 hours. Tap B fills it in 3 hours. A leak would empty the full tank in 4 hours. The tank starts empty, with both taps on and the leak open. How long does it take to fill?
-**A** 2 hours · **B** 4 hours · **C** 2 hours 24 minutes · **D** 13 hours · **E** 3 hours
+**A** 2 hours
+**B** 4 hours
+**C** 2 hours 24 minutes
+**D** 13 hours
+**E** 3 hours
 
 **⏹ Stop. Time finished: ______**
 
@@ -577,59 +857,131 @@ Fill each gap with a word from the list (1–12). Use each word only once. **Cha
 > Its diet is just as specialised. It eats ants, often thousands in a single day, flicking them up one at a time with its tongue. If it is threatened, it tucks its head down between its front legs, leaving a spiny knob on the back of its neck showing. A predator may mistake this "false head" for the real one.
 
 **X1.** ⭐⭐ *(WP)* The grooves between the scales are compared to
-**A** pipes · **B** needles · **C** drinking straws · **D** spines · **E** roots
+**A** pipes
+**B** needles
+**C** drinking straws
+**D** spines
+**E** roots
 
 **X2.** ⭐⭐ *(VOC · OPP)* In paragraph 2, *scarce* is closest in meaning to
-**A** in short supply · **B** salty · **C** dangerous · **D** plentiful · **E** hidden
+**A** in short supply
+**B** salty
+**C** dangerous
+**D** plentiful
+**E** hidden
 
 **X3.** ⭐⭐ *(TBI)* How do the spines help the thorny devil?
-**A** They collect water. · **B** They make it hard for birds to eat. · **C** They keep it cool. · **D** They help it dig. · **E** They catch ants.
+**A** They collect water.
+**B** They make it hard for birds to eat.
+**C** They keep it cool.
+**D** They help it dig.
+**E** They catch ants.
 
 **X4.** ⭐⭐⭐ *(NIT · MQ)* Which of these is **not** stated in the text?
-**A** It eats ants. · **B** It lives in deserts. · **C** It can change colour. · **D** It has a false head. · **E** It drinks through grooves in its skin.
+**A** It eats ants.
+**B** It lives in deserts.
+**C** It can change colour.
+**D** It has a false head.
+**E** It drinks through grooves in its skin.
 
 **X5.** ⭐⭐⭐ *(WP)* In "Its diet is just as specialised", *just as* links back to
-**A** its spines · **B** its size · **C** the ants · **D** the birds · **E** its unusual way of collecting water
+**A** its spines
+**B** its size
+**C** the ants
+**D** the birds
+**E** its unusual way of collecting water
 
 **X6.** ⭐⭐⭐ *(EXT)* Which statement goes **further** than the text allows?
-**A** It mostly eats ants. · **B** Its grooves carry water towards its mouth. · **C** A predator may be fooled by its false head. · **D** Every predator is fooled by its false head. · **E** It lives in dry places.
+**A** It mostly eats ants.
+**B** Its grooves carry water towards its mouth.
+**C** A predator may be fooled by its false head.
+**D** Every predator is fooled by its false head.
+**E** It lives in dry places.
 
 **X7.** ⭐⭐⭐ *(TBI)* The main purpose of the text is to
-**A** explain how the thorny devil is suited to its environment · **B** persuade people to keep thorny devils as pets · **C** tell a story about a lizard · **D** compare lizards with birds · **E** warn travellers about desert animals
+**A** explain how the thorny devil is suited to its environment
+**B** persuade people to keep thorny devils as pets
+**C** tell a story about a lizard
+**D** compare lizards with birds
+**E** warn travellers about desert animals
 
 **X8.** ⭐⭐⭐⭐ *(WP)* Which heading best fits the last paragraph?
-**A** Finding Water · **B** Eating and Escaping · **C** Where It Lives · **D** How Big It Grows · **E** Spines and Birds
+**A** Finding Water
+**B** Eating and Escaping
+**C** Where It Lives
+**D** How Big It Grows
+**E** Spines and Birds
 
 ### Quantitative fix-it
 **X9.** ⭐⭐ *(PC)* ⅖ of ¾ of 120 =
-**A** 18 · **B** 36 · **C** 45 · **D** 72 · **E** 90
+**A** 18
+**B** 36
+**C** 45
+**D** 72
+**E** 90
 
 **X10.** ⭐⭐ *(ORD)* 30 is what percentage of 120?
-**A** 4% · **B** 40% · **C** 90% · **D** 36% · **E** 25%
+**A** 4%
+**B** 40%
+**C** 90%
+**D** 36%
+**E** 25%
 
 **X11.** ⭐⭐ *(ORD)* If *a* = 4 and *b* = 3, then 2*a*² − 3*b* =
-**A** 23 · **B** 55 · **C** 7 · **D** 37 · **E** 19
+**A** 23
+**B** 55
+**C** 7
+**D** 37
+**E** 19
 
 **X12.** ⭐⭐ *(PC)* What is the area of a triangle with a base of 14 cm and a height of 9 cm?
-**A** 126 cm² · **B** 23 cm² · **C** 46 cm² · **D** 63 cm² · **E** 31.5 cm²
+**A** 126 cm²
+**B** 23 cm²
+**C** 46 cm²
+**D** 63 cm²
+**E** 31.5 cm²
 
 **X13.** ⭐⭐⭐ *(PC)* A printer prints 45 pages in 3 minutes. How long does it take to print 360 pages?
-**A** 8 min · **B** 12 min · **C** 24 min · **D** 120 min · **E** 36 min
+**A** 8 min
+**B** 12 min
+**C** 24 min
+**D** 120 min
+**E** 36 min
 
 **X14.** ⭐⭐⭐ *(MQ)* What is the median of 7, 3, 9, 4, 12 and 6?
-**A** 6.5 · **B** 6 · **C** 7 · **D** about 6.8 · **E** 9
+**A** 6.5
+**B** 6
+**C** 7
+**D** about 6.8
+**E** 9
 
 **X15.** ⭐⭐⭐ *(MQ)* A whole number from 1 to 20 is chosen at random. What is the probability that it is a multiple of 3 **or** a multiple of 5?
-**A** ½ · **B** 7⁄20 · **C** ⅖ · **D** 3⁄10 · **E** 9⁄20
+**A** ½
+**B** 7⁄20
+**C** ⅖
+**D** 3⁄10
+**E** 9⁄20
 
 **X16.** ⭐⭐⭐ *(UNIT)* A train travels 360 km in 2 hours 15 minutes. What is its average speed?
-**A** 180 km/h · **B** 160 km/h · **C** 150 km/h · **D** about 167 km/h · **E** 144 km/h
+**A** 180 km/h
+**B** 160 km/h
+**C** 150 km/h
+**D** about 167 km/h
+**E** 144 km/h
 
 **X17.** ⭐⭐⭐⭐ *(MQ)* What is the smallest number that can be divided exactly by 2, 3, 4, 5, 6 and 8?
-**A** 240 · **B** 60 · **C** 720 · **D** 120 · **E** 5 760
+**A** 240
+**B** 60
+**C** 720
+**D** 120
+**E** 5 760
 
 **X18.** ⭐⭐⭐⭐ *(PC)* How many rectangles of any size (squares count) are there in a grid of 2 rows × 3 columns of squares?
-**A** 6 · **B** 12 · **C** 18 · **D** 20 · **E** 24
+**A** 6
+**B** 12
+**C** 18
+**D** 20
+**E** 24
 
 <!-- work:4 -->
 

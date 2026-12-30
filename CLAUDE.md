@@ -34,7 +34,7 @@ work pitched *at or above* year level, never below.
   (Session 11) before the test. Session 1 opens with a Diagnostic (`-DX`) and hands out the program-long
   Error Log (`-EL`). Time is weighted to QR and AR (reading is the student's strength); word lists are Tier 2
   + question words + the student's own misspellings; the program overrides the house *Connections* and
-  *Compare the texts* rules (see its Principles and `programs/gate-review.md`). Longer home sets (~45 min, cap 6 pp). Original material only (never
+  *Compare the texts* rules (see its Principles and `programs/gate-review.md`). Longer home sets (~45 min). Multiple-choice options print one per line, so GATE page caps are higher (WS 20, 24 for the S09–S11 booklets; HW 8; see `tools/README.md`). Original material only (never
   imitate real ASET or commercial items). Abstract-reasoning SVGs are drawn with `tools/gate_ar.py`
   from each session's `diagrams/make.py`, which asserts each answer is unique. Next to write: see the program's status column.
 

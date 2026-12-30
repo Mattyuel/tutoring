@@ -16,13 +16,25 @@
 *Re-test: new versions of traps from Sessions 1 and 2. Circle the letter.*
 
 **R1.** ⏱ 30 s 36 − 12 ÷ 4 × 3 + 2 =
-**A** 20 · **B** 37 · **C** 29 · **D** 25 · **E** 27
+**A** 20
+**B** 37
+**C** 29
+**D** 25
+**E** 27
 
 **R2.** ⏱ 45 s An \$80 jacket goes **up** by 25%. Later the new price is cut by 25%. What is the final price?
-**A** \$75 · **B** \$80 · **C** \$60 · **D** \$56.25 · **E** \$100
+**A** \$75
+**B** \$80
+**C** \$60
+**D** \$56.25
+**E** \$100
 
 **R3.** ⏱ 30 s "After the storm, the mayor's speech was *measured*: she admitted the damage was serious but told people there was no need to panic." Here *measured* most nearly means
-**A** worked out in metres · **B** slow · **C** exact · **D** careful and controlled · **E** unkind
+**A** worked out in metres
+**B** slow
+**C** exact
+**D** careful and controlled
+**E** unkind
 
 **R4.** ⏱ 35 s **What comes next?**
 ![Re-test series R4: a square with a dot on its border, in four boxes, then a question mark, options A to E](diagrams/ar-a1.svg)
@@ -85,34 +97,74 @@
 *Circle the letter. Underline the line that proves it.*
 
 **1.** ⭐ ⏱ 30 s According to ¶2, why are only Nan, Toby and Jai at home?
-**A** The family has evacuated to the hospital. · **B** Both parents are at work and cannot get home. · **C** Dad is driving back from Perth. · **D** Mum has taken the dog to safety. · **E** The parents are helping the neighbours.
+**A** The family has evacuated to the hospital.
+**B** Both parents are at work and cannot get home.
+**C** Dad is driving back from Perth.
+**D** Mum has taken the dog to safety.
+**E** The parents are helping the neighbours.
 
 **2.** ⭐⭐ ⏱ 45 s Jai answers Toby's questions "in my most bored voice" (¶2) mainly because Jai
-**A** is tired of Toby's questions · **B** has lived through many cyclones · **C** thinks the questions are silly · **D** wants to hide his own fear so Toby won't worry · **E** is not paying attention
+**A** is tired of Toby's questions
+**B** has lived through many cyclones
+**C** thinks the questions are silly
+**D** wants to hide his own fear so Toby won't worry
+**E** is not paying attention
 
 **3.** ⭐⭐ ⏱ 45 s The figurative phrase "Inside, my stomach was a fist" (¶2) suggests that Jai feels
-**A** tight and tense with fear · **B** hungry · **C** angry and ready to fight · **D** sick from something he ate · **E** strong and determined
+**A** tight and tense with fear
+**B** hungry
+**C** angry and ready to fight
+**D** sick from something he ate
+**E** strong and determined
 
 **4.** ⭐⭐ ⏱ 45 s Which pair of words **best** describes Nan in ¶1 and ¶3?
-**A** nervous and fussy · **B** strict and unkind · **C** cheerful and careless · **D** bored and distracted · **E** practical and calm
+**A** nervous and fussy
+**B** strict and unkind
+**C** cheerful and careless
+**D** bored and distracted
+**E** practical and calm
 
 **5.** ⭐⭐ ⏱ 1 min The wind "roared like an ore train that never reached the end of its carriages" (¶4). The simile conveys that the wind was
-**A** carrying iron ore from the mines · **B** moving along a straight track · **C** loud, heavy and seemingly endless · **D** quieter than the trains Jai knew · **E** fast but over quickly
+**A** carrying iron ore from the mines
+**B** moving along a straight track
+**C** loud, heavy and seemingly endless
+**D** quieter than the trains Jai knew
+**E** fast but over quickly
 
 **6.** ⭐⭐ ⏱ 45 s Why does Nan hold on to Toby's collar in ¶6?
-**A** She knows the calm is the eye and the wind will soon return. · **B** She is angry that he woke up. · **C** She wants him to see the eye of the storm. · **D** The front door is locked. · **E** She thinks the cyclone is over.
+**A** She knows the calm is the eye and the wind will soon return.
+**B** She is angry that he woke up.
+**C** She wants him to see the eye of the storm.
+**D** The front door is locked.
+**E** She thinks the cyclone is over.
 
 **7.** ⭐⭐⭐ ⏱ 1 min "Toby's shoulders loosened, and strangely, so did mine" (¶5). The **best** explanation of why Jai relaxes is that
-**A** the wind has stopped · **B** Jai has just found out the roof is safe · **C** Toby has fallen asleep · **D** admitting his fear honestly, while comforting Toby, eases Jai's own fear · **E** Jai is no longer scared at all
+**A** the wind has stopped
+**B** Jai has just found out the roof is safe
+**C** Toby has fallen asleep
+**D** admitting his fear honestly, while comforting Toby, eases Jai's own fear
+**E** Jai is no longer scared at all
 
 **8.** ⭐⭐⭐ ⏱ 1 min Across the extract, the mood shifts from
-**A** cheerful to gloomy · **B** tense and menacing to battered but relieved · **C** calm to furious · **D** bored to excited · **E** frightened to triumphant and joyful
+**A** cheerful to gloomy
+**B** tense and menacing to battered but relieved
+**C** calm to furious
+**D** bored to excited
+**E** frightened to triumphant and joyful
 
 **9.** ⭐⭐⭐ ⏱ 1 min Which sentence best states a **theme** of Text 1?
-**A** Cyclones are dangerous and destructive. · **B** Children should never be left alone in a storm. · **C** Houses in the Pilbara are built to survive cyclones. · **D** Older people are always braver than younger people. · **E** Being brave means doing what needs doing even while you are afraid.
+**A** Cyclones are dangerous and destructive.
+**B** Children should never be left alone in a storm.
+**C** Houses in the Pilbara are built to survive cyclones.
+**D** Older people are always braver than younger people.
+**E** Being brave means doing what needs doing even while you are afraid.
 
 **10.** ⭐⭐⭐ ⏱ 1 min *(both texts)* Which detail in **Text 2** best explains why Nan was right in ¶6 of Text 1?
-**A** Cyclones form over warm ocean water. · **B** The eye is often tens of kilometres across. · **C** After the eye passes, the wind returns from the opposite direction. · **D** Cyclones weaken over land. · **E** Categories 3 to 5 are called severe.
+**A** Cyclones form over warm ocean water.
+**B** The eye is often tens of kilometres across.
+**C** After the eye passes, the wind returns from the opposite direction.
+**D** Cyclones weaken over land.
+**E** Categories 3 to 5 are called severe.
 
 ### Word power: roots of the weather ⏱ 3 min
 **cycl** = circle, wheel (Greek) · **meteor** = high in the air (Greek) · **baro** = weight, pressure (Greek) · **meter** = measure · **vent** = wind (Latin) · **pre** = before · **caut** = beware (Latin) · **e/ex** = out · **vac** = empty (Latin)
@@ -138,28 +190,52 @@ c) *ventilation* ________________________ d) *precaution* ______________________
 ### New-skill practice ⭐ → ⭐⭐⭐
 
 **C1.** ⭐ ⏱ 45 s What is the 20th term of 5, 9, 13, 17, …?
-**A** 81 · **B** 85 · **C** 80 · **D** 100 · **E** 77
+**A** 81
+**B** 85
+**C** 80
+**D** 100
+**E** 77
 
 **C2.** ⭐⭐ ⏱ 45 s Which rule gives the nth term of 3, 8, 13, 18, …?
-**A** multiply *n* by 5, then add 3 · **B** multiply *n* by 5, then subtract 2 · **C** add 5 to *n* · **D** multiply *n* by 3, then add 5 · **E** multiply *n* by 5
+**A** multiply *n* by 5, then add 3
+**B** multiply *n* by 5, then subtract 2
+**C** add 5 to *n*
+**D** multiply *n* by 3, then add 5
+**E** multiply *n* by 5
 
 **C3.** ⭐⭐ ⏱ 45 s 8 × □ − 15 = 3 × 23. What number goes in the box?
-**A** 6.75 · **B** 84 · **C** 9 · **D** 11 · **E** 10.5
+**A** 6.75
+**B** 84
+**C** 9
+**D** 11
+**E** 10.5
 
 **C4.** ⭐⭐ ⏱ 1 min Both scales balance. How many grams is **one cube**?
 
 ![Two balanced scales: Scale 1 has two cubes and one ball on the left and four balls on the right; Scale 2 has one cube and one ball on the left and a 15 g weight on the right](diagrams/balance.svg)
 
-**A** 6 g · **B** 7.5 g · **C** 9 g · **D** 10 g · **E** 5 g
+**A** 6 g
+**B** 7.5 g
+**C** 9 g
+**D** 10 g
+**E** 5 g
 
 **C5.** ⭐⭐⭐ ⏱ 1 min Matchsticks make a row of hexagons that share sides. How many matchsticks are needed for a row of **30** hexagons?
 
 ![A row of 1, 2 and 3 hexagons made of matchsticks that share sides: 6, 11 and 16 sticks](diagrams/hex-pattern.svg)
 
-**A** 180 · **B** 150 · **C** 146 · **D** 151 · **E** 156
+**A** 180
+**B** 150
+**C** 146
+**D** 151
+**E** 156
 
 **C6.** ⭐⭐⭐ ⏱ 1 min 30 s A torch and a pack of batteries cost \$14 altogether. Two torches and three packs of batteries cost \$33 *(made-up prices)*. How much is one pack of batteries?
-**A** \$5 · **B** \$7 · **C** \$19 · **D** \$9 · **E** \$4
+**A** \$5
+**B** \$7
+**C** \$19
+**D** \$9
+**E** \$4
 
 <!-- work:3 -->
 
@@ -167,28 +243,56 @@ c) *ventilation* ________________________ d) *precaution* ______________________
 *No calculator. Estimate first, and use the options.*
 
 **M1.** ⏱ 45 s 8 + 4 × (9 − 3)² ÷ 12 =
-**A** 36 · **B** 10 · **C** 56 · **D** 20 · **E** 152
+**A** 36
+**B** 10
+**C** 56
+**D** 20
+**E** 152
 
 **M2.** ⏱ 30 s 0.4 × 0.05 =
-**A** 0.2 · **B** 0.02 · **C** 0.002 · **D** 2 · **E** 0.45
+**A** 0.2
+**B** 0.02
+**C** 0.002
+**D** 2
+**E** 0.45
 
 **M3.** ⏱ 1 min Mia spent ⅓ of her money on a book, then \$12 on lunch. She had \$18 left. How much did she start with?
-**A** \$30 · **B** \$90 · **C** \$40 · **D** \$60 · **E** \$45
+**A** \$30
+**B** \$90
+**C** \$40
+**D** \$60
+**E** \$45
 
 **M4.** ⏱ 45 s A school's enrolment rose from 400 to 460 students. What was the percentage increase?
-**A** 60% · **B** 13% · **C** 15% · **D** 115% · **E** 6%
+**A** 60%
+**B** 13%
+**C** 15%
+**D** 115%
+**E** 6%
 
 **M5.** ⏱ 45 s Which is the **largest**?
-**A** 0.65 · **B** ⅝ · **C** 63% · **D** 13⁄20 · **E** ⅔
+**A** 0.65
+**B** ⅝
+**C** 63%
+**D** 13⁄20
+**E** ⅔
 
 **M6.** ⏱ 1 min After a 20% discount, a pair of runners costs \$64. What was the price before the discount?
-**A** \$76.80 · **B** \$80 · **C** \$84 · **D** \$51.20 · **E** \$320
+**A** \$76.80
+**B** \$80
+**C** \$84
+**D** \$51.20
+**E** \$320
 
 <!-- work:3 -->
 
 ### Connections: maths in the text ⏱ 1 min 30 s
 **K1.** At 6 am a cyclone's strongest gusts are 110 km/h. Each report, every 3 hours after that, shows gusts 15 km/h stronger than the report before *(made-up figures)*. Using the table in Text 2, at which report is the cyclone first **severe**?
-**A** 3 pm · **B** 9 am · **C** 6 pm · **D** 9 pm · **E** 5 pm
+**A** 3 pm
+**B** 9 am
+**C** 6 pm
+**D** 9 pm
+**E** 5 pm
 
 <!-- work:2 -->
 
@@ -259,28 +363,60 @@ Time: ______ min ______ s Score: ______ / 12 Pace per puzzle (time ÷ 12): _____
 > On a still, scorching afternoon in the Pilbara, a tall column of red dust may suddenly lift from a paddock and wander across the road like a spinning top. Many West Australians call this a *willy-willy*; scientists call it a *dust devil*. It forms when the sun heats the ground so strongly that a pocket of air near the surface becomes much warmer than the air above it. The warm air rises quickly, and if a light breeze sets it turning, it begins to spin, sucking up dust as it goes. Most dust devils are only a few metres to a few tens of metres wide and fade within minutes. A tropical cyclone, by contrast, can be hundreds of kilometres across and last for days. Confusingly, older West Australians sometimes used *willy-willy* for cyclones too, so when you read an old newspaper report about one, check how big it was before you picture it.
 
 **E1.** ⏱ 45 s In Text 3, *scorching* most nearly means
-**A** windy · **B** dusty · **C** very hot · **D** quiet · **E** cloudy
+**A** windy
+**B** dusty
+**C** very hot
+**D** quiet
+**E** cloudy
 
 **E2.** ⏱ 1 min According to Text 3, a dust devil begins to spin when
-**A** rising warm air is set turning by a light breeze · **B** a cyclone passes nearby · **C** cold air sinks to the ground · **D** it sucks up dust · **E** the sun goes down
+**A** rising warm air is set turning by a light breeze
+**B** a cyclone passes nearby
+**C** cold air sinks to the ground
+**D** it sucks up dust
+**E** the sun goes down
 
 **E3.** ⏱ 1 min Why does the writer mention old newspaper reports?
-**A** to prove cyclones were more common long ago · **B** to criticise old newspapers · **C** to show dust devils used to be bigger · **D** to explain where the word *willy-willy* comes from · **E** to warn that one word may describe two very different events
+**A** to prove cyclones were more common long ago
+**B** to criticise old newspapers
+**C** to show dust devils used to be bigger
+**D** to explain where the word *willy-willy* comes from
+**E** to warn that one word may describe two very different events
 
 **E4.** ⏱ 1 min Text 2 and Text 3 **both** explain that
-**A** these storms can last for days · **B** rising warm air is part of how the spinning system forms · **C** dust devils are dangerous · **D** the centre is calm · **E** the Pilbara is cyclone-prone
+**A** these storms can last for days
+**B** rising warm air is part of how the spinning system forms
+**C** dust devils are dangerous
+**D** the centre is calm
+**E** the Pilbara is cyclone-prone
 
 **E5.** ⏱ 45 s What comes next? 1, 3, 7, 15, 31, …
-**A** 47 · **B** 62 · **C** 64 · **D** 63 · **E** 33
+**A** 47
+**B** 62
+**C** 64
+**D** 63
+**E** 33
 
 **E6.** ⏱ 1 min If 4*y* − 7 = 2*y* + 9, then *y* =
-**A** 1 · **B** 8 · **C** 16 · **D** 2 · **E** 4
+**A** 1
+**B** 8
+**C** 16
+**D** 2
+**E** 4
 
 **E7.** ⏱ 45 s A \$60 torch is reduced by 15%. What is the new price?
-**A** \$45 · **B** \$9 · **C** \$69 · **D** \$54 · **E** \$51
+**A** \$45
+**B** \$9
+**C** \$69
+**D** \$54
+**E** \$51
 
 **E8.** ⏱ 1 min What is the 100th term of 6, 13, 20, 27, …?
-**A** 699 · **B** 700 · **C** 706 · **D** 693 · **E** 692
+**A** 699
+**B** 700
+**C** 706
+**D** 693
+**E** 692
 
 **E9.** ⏱ 30 s **Odd one out.**
 ![Mini-test odd one out E9: five shapes, some light and some dark](diagrams/ar-t1.svg)
@@ -351,10 +487,18 @@ What it does (one sentence): ________________________________________________
 *Beyond GATE level: competition-style QR and a three-change analogy.*
 
 **G1.** ⭐⭐⭐⭐ ⏱ 1 min 30 s What is 1 + 3 + 5 + 7 + … + 99 (all the odd numbers up to 99)? *(Hint: 1 = 1, 1 + 3 = 4, 1 + 3 + 5 = 9…)*
-**A** 2 550 · **B** 4 950 · **C** 2 500 · **D** 5 000 · **E** 2 450
+**A** 2 550
+**B** 4 950
+**C** 2 500
+**D** 5 000
+**E** 2 450
 
 **G2.** ⭐⭐⭐⭐ ⏱ 1 min 30 s I think of a number. Multiplying it by 5 and subtracting 12 gives the same answer as adding 18 to it and doubling the result. What is my number?
-**A** 8 · **B** 10 · **C** 24 · **D** 48 · **E** 16
+**A** 8
+**B** 10
+**C** 24
+**D** 48
+**E** 16
 
 <!-- work:2 -->
 
@@ -434,7 +578,11 @@ Fill each gap with a word from rows 1–12. Use each word only once. **Challenge
 
 ### Quantitative Reasoning bank
 **X1.** ⭐⭐ (30 s) What comes next? 2, 6, 18, 54, …
-**A** 108 · **B** 72 · **C** 216 · **D** 162 · **E** 58
+**A** 108
+**B** 72
+**C** 216
+**D** 162
+**E** 58
 
 **X2.** ⭐⭐ (45 s) The nth term of a sequence is 3*n* + 4. Which term number has the value 100? ________
 
@@ -443,13 +591,25 @@ Fill each gap with a word from rows 1–12. Use each word only once. **Challenge
 <!-- work:2 -->
 
 **X4.** ⭐⭐⭐ (1 min) If *a* = 4 and *b* = 3, what is the value of 5*a* − 2*b*²?
-**A** 2 · **B** 14 · **C** −16 · **D** 38 · **E** 11
+**A** 2
+**B** 14
+**C** −16
+**D** 38
+**E** 11
 
 **X5.** ⭐⭐⭐ (1 min) What is the 12th term of 2, 5, 10, 17, 26, …?
-**A** 122 · **B** 145 · **C** 144 · **D** 170 · **E** 37
+**A** 122
+**B** 145
+**C** 144
+**D** 170
+**E** 37
 
 **X6.** ⭐⭐⭐ (1 min 15 s) Five water bottles and two tins of food weigh 9 kg. Three bottles and two tins weigh 6 kg *(made-up)*. How much does **one tin** weigh?
-**A** 1.5 kg · **B** 3 kg · **C** 0.75 kg · **D** 0.5 kg · **E** 2.25 kg
+**A** 1.5 kg
+**B** 3 kg
+**C** 0.75 kg
+**D** 0.5 kg
+**E** 2.25 kg
 
 <!-- work:2 -->
 
@@ -501,13 +661,29 @@ Fill each gap with a word from rows 1–12. Use each word only once. **Challenge
 > the other half of the night comes back for us.
 
 **X16.** (45 s) In lines 1–2, the wind is presented as
-**A** a person in a long, angry quarrel · **B** a train on a tin track · **C** a teacher reading a word aloud · **D** a gentle voice · **E** a roof being repaired
+**A** a person in a long, angry quarrel
+**B** a train on a tin track
+**C** a teacher reading a word aloud
+**D** a gentle voice
+**E** a roof being repaired
 
 **X17.** (1 min) "Somewhere a dog remembers it is a dog" suggests that
-**A** the dog has forgotten its name · **B** the dog is lost · **C** the animals had been too frightened to act like themselves, and normal life is creeping back · **D** the storm has ended for good · **E** Nan owns a dog
+**A** the dog has forgotten its name
+**B** the dog is lost
+**C** the animals had been too frightened to act like themselves, and normal life is creeping back
+**D** the storm has ended for good
+**E** Nan owns a dog
 
 **X18.** (1 min) "A quiet is not the same as a peace" means
-**A** Nan dislikes silence · **B** the storm has gone forever · **C** peace is louder than quiet · **D** the family should go outside · **E** silence in the eye does not mean the danger is over
+**A** Nan dislikes silence
+**B** the storm has gone forever
+**C** peace is louder than quiet
+**D** the family should go outside
+**E** silence in the eye does not mean the danger is over
 
 **X19.** (1 min) *(Text 2 and Text 4)* The poem's last two lines match which idea in Text 2?
-**A** Cyclones form over warm water. · **B** After the eye, the wind returns from the opposite direction, often just as strong. · **C** Categories 3 to 5 are severe. · **D** Over land, a cyclone usually weakens. · **E** The eye is often tens of kilometres across.
+**A** Cyclones form over warm water.
+**B** After the eye, the wind returns from the opposite direction, often just as strong.
+**C** Categories 3 to 5 are severe.
+**D** Over land, a cyclone usually weakens.
+**E** The eye is often tens of kilometres across.

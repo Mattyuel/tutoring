@@ -38,34 +38,74 @@
 > **¶6** The island has changed too. Since the 2010s, a project called *Return to 1616* has removed sheep, goats and feral cats from Dirk Hartog Island and begun bringing back native animals that once lived there, so that the island looks more like the place Hartog saw. A few words scratched into metal have become a way of measuring how much a place can change, and how much people want to remember.
 
 **1.** According to ¶1, the new route was used because it was
-**A** safer · **B** shorter on the map · **C** faster · **D** better known · **E** closer to Africa
+**A** safer
+**B** shorter on the map
+**C** faster
+**D** better known
+**E** closer to Africa
 
 **2.** "If a ship turned too late, it met a coast that was missing from every European map." This sentence suggests that ships reached this coast
-**A** by mistake · **B** because their captains wanted to find new land · **C** because Hartog had drawn a map · **D** by turning north too early · **E** because the wind blew from the north
+**A** by mistake
+**B** because their captains wanted to find new land
+**C** because Hartog had drawn a map
+**D** by turning north too early
+**E** because the wind blew from the north
 
 **3.** In ¶2, the writer adds "but not to Aboriginal people" in order to
-**A** argue that the Dutch had no right to land · **B** correct the idea that the coast was unknown to everyone · **C** show that Hartog met Malgana people · **D** explain how the island got its name · **E** suggest that Hartog's record was wrong
+**A** argue that the Dutch had no right to land
+**B** correct the idea that the coast was unknown to everyone
+**C** show that Hartog met Malgana people
+**D** explain how the island got its name
+**E** suggest that Hartog's record was wrong
 
 **4.** In ¶3, *weathered* is closest in meaning to
-**A** forecast · **B** polished · **C** stolen · **D** brand-new · **E** worn by wind, rain and sun
+**A** forecast
+**B** polished
+**C** stolen
+**D** brand-new
+**E** worn by wind, rain and sun
 
 **5.** Why did Vlamingh put up a new plate?
-**A** to claim the island for France · **B** because Hartog's plate could no longer be read · **C** because his employers ordered him to · **D** because the old post had fallen into the sand · **E** so that the island still had a record of the visits after he took the old plate
+**A** to claim the island for France
+**B** because Hartog's plate could no longer be read
+**C** because his employers ordered him to
+**D** because the old post had fallen into the sand
+**E** so that the island still had a record of the visits after he took the old plate
 
 **6.** Which of these events happened **third**?
-**A** Freycinet took Vlamingh's plate to Paris. · **B** Vlamingh found Hartog's plate. · **C** The plate was given to Australia. · **D** Hamelin had Vlamingh's plate put back up. · **E** Hartog's crew nailed up the first plate.
+**A** Freycinet took Vlamingh's plate to Paris.
+**B** Vlamingh found Hartog's plate.
+**C** The plate was given to Australia.
+**D** Hamelin had Vlamingh's plate put back up.
+**E** Hartog's crew nailed up the first plate.
 
 **7.** Hamelin's order in ¶4 suggests that he believed
-**A** the plate was worthless · **B** the plate should stay where it had been placed · **C** France owned the island · **D** Vlamingh had broken the rules · **E** the plate belonged in a museum
+**A** the plate was worthless
+**B** the plate should stay where it had been placed
+**C** France owned the island
+**D** Vlamingh had broken the rules
+**E** the plate belonged in a museum
 
 **8.** What makes Freycinet's action in 1818 **ironic**?
-**A** He was French. · **B** He had been on the voyage whose commander ordered the plate to stay. · **C** The plate was later lost in Paris. · **D** He left a plate of his own. · **E** He gave the plate back in 1947.
+**A** He was French.
+**B** He had been on the voyage whose commander ordered the plate to stay.
+**C** The plate was later lost in Paris.
+**D** He left a plate of his own.
+**E** He gave the plate back in 1947.
 
 **9.** How many years passed between Hartog's visit and Vlamingh's visit?
-**A** 61 · **B** 101 · **C** 81 · **D** 185 · **E** 91
+**A** 61
+**B** 101
+**C** 81
+**D** 185
+**E** 91
 
 **10.** Which sentence best states the main idea of the whole text?
-**A** Dutch sailors were the first people ever to see Western Australia. · **B** Two small plates, moved and copied over the centuries, record how people have visited, remembered and changed one island. · **C** The French took Australia's oldest objects to Paris. · **D** Hartog was a better captain than Vlamingh. · **E** Feral cats have been removed from Dirk Hartog Island.
+**A** Dutch sailors were the first people ever to see Western Australia.
+**B** Two small plates, moved and copied over the centuries, record how people have visited, remembered and changed one island.
+**C** The French took Australia's oldest objects to Paris.
+**D** Hartog was a better captain than Vlamingh.
+**E** Feral cats have been removed from Dirk Hartog Island.
 
 > ### Text 2 · Cool Without Ice
 > In the 1890s, tens of thousands of people rushed to the Eastern Goldfields around Coolgardie and Kalgoorlie. Summer days often passed 40 °C, there was no electricity, and ice was rare and costly. Keeping perishable food such as butter, milk and meat from spoiling was a daily battle.
@@ -77,22 +117,46 @@
 > You can feel the same effect when you step out of a pool on a windy day.
 
 **11.** Why was keeping food cool so hard on the Goldfields in the 1890s?
-**A** It was very hot, there was no electricity and ice was rare. · **B** There was no food to buy. · **C** The hessian was too expensive. · **D** Ants ate everything. · **E** The miners lived on verandahs.
+**A** It was very hot, there was no electricity and ice was rare.
+**B** There was no food to buy.
+**C** The hessian was too expensive.
+**D** Ants ate everything.
+**E** The miners lived on verandahs.
 
 **12.** The strips of flannel work "like wicks" because they
-**A** can be lit at night · **B** keep the ants out · **C** block the breeze · **D** hold the door shut · **E** carry water from the tray onto the hessian
+**A** can be lit at night
+**B** keep the ants out
+**C** block the breeze
+**D** hold the door shut
+**E** carry water from the tray onto the hessian
 
 **13.** According to the text, where does the evaporating water get its energy from?
-**A** the heat of the air inside the safe · **B** the sun shining on the safe · **C** the tins under the legs · **D** the breeze · **E** the food
+**A** the heat of the air inside the safe
+**B** the sun shining on the safe
+**C** the tins under the legs
+**D** the breeze
+**E** the food
 
 **14.** Why did the safe work less well in humid weather?
-**A** The hessian rotted. · **B** The tray leaked. · **C** There was no breeze. · **D** Water evaporates slowly when the air already holds a lot of water vapour. · **E** Humid days are colder.
+**A** The hessian rotted.
+**B** The tray leaked.
+**C** There was no breeze.
+**D** Water evaporates slowly when the air already holds a lot of water vapour.
+**E** Humid days are colder.
 
 **15.** Which change would most likely make a Coolgardie safe keep food **cooler**?
-**A** moving it into a closed cupboard · **B** hanging it where a dry breeze blows through it · **C** letting the hessian dry out · **D** putting it in the sun · **E** filling the tray less often
+**A** moving it into a closed cupboard
+**B** hanging it where a dry breeze blows through it
+**C** letting the hessian dry out
+**D** putting it in the sun
+**E** filling the tray less often
 
 **16.** The writer ends with stepping out of a pool on a windy day in order to
-**A** link the science to something the reader has probably felt · **B** suggest that swimming is healthy · **C** explain who invented the safe · **D** warn readers about cold winds · **E** change the topic to sport
+**A** link the science to something the reader has probably felt
+**B** suggest that swimming is healthy
+**C** explain who invented the safe
+**D** warn readers about cold winds
+**E** change the topic to sport
 
 > ### Text 3 · Second Violin
 > The list went up on the music-room door on a Tuesday. I found my name in the second column, under *Second violins*, and read it three times in case it moved.
@@ -116,28 +180,60 @@
 > Afterwards my brother said he could hear the boring bit. "Good," I said.
 
 **17.** How does the narrator feel when she first reads the list?
-**A** thrilled · **B** angry with Priya · **C** relieved · **D** bored · **E** disappointed, and hoping she has misread it
+**A** thrilled
+**B** angry with Priya
+**C** relieved
+**D** bored
+**E** disappointed, and hoping she has misread it
 
 **18.** The narrator compares "Seconds are essential" with "it's not about winning" to suggest that she
-**A** agrees with Mr Okafor · **B** thinks Mr Okafor is unkind · **C** has never heard the saying before · **D** thinks it is something adults say to comfort people, not something they mean · **E** thinks winning is all that matters
+**A** agrees with Mr Okafor
+**B** thinks Mr Okafor is unkind
+**C** has never heard the saying before
+**D** thinks it is something adults say to comfort people, not something they mean
+**E** thinks winning is all that matters
 
 **19.** The simile "rocking back and forth like a gate in the wind" describes
-**A** Priya's melody · **B** the little brother · **C** the repeated two-note pattern · **D** the music-room door · **E** the weather on the concert night
+**A** Priya's melody
+**B** the little brother
+**C** the repeated two-note pattern
+**D** the music-room door
+**E** the weather on the concert night
 
 **20.** "Nobody stops to listen to a gate." This line shows that the narrator feels
-**A** proud of her part · **B** annoyed by the noise in the corridor · **C** afraid of Priya · **D** overlooked compared with Priya · **E** bored by music
+**A** proud of her part
+**B** annoyed by the noise in the corridor
+**C** afraid of Priya
+**D** overlooked compared with Priya
+**E** bored by music
 
 **21.** Why does Mr Okafor make each group play alone?
-**A** to punish the second violins · **B** to save rehearsal time · **C** because the first violins were too loud · **D** to show the players how much the parts need each other · **E** to choose a new leader
+**A** to punish the second violins
+**B** to save rehearsal time
+**C** because the first violins were too loud
+**D** to show the players how much the parts need each other
+**E** to choose a new leader
 
 **22.** Priya's look and her words "Put it back" show that she
-**A** is jealous that the narrator plays better · **B** wants the narrator to leave · **C** has suddenly realised how much her tune relies on the second violins · **D** thinks the narrator has stolen something · **E** wants to swap parts
+**A** is jealous that the narrator plays better
+**B** wants the narrator to leave
+**C** has suddenly realised how much her tune relies on the second violins
+**D** thinks the narrator has stolen something
+**E** wants to swap parts
 
 **23.** "Steady as a floor … I knew where the floor was." By the end, the narrator sees her part as
-**A** too easy for her · **B** something to hide · **C** louder than the melody · **D** the most beautiful part · **E** the support the melody stands on
+**A** too easy for her
+**B** something to hide
+**C** louder than the melody
+**D** the most beautiful part
+**E** the support the melody stands on
 
 **24.** Which statement best expresses the **theme** of the story?
-**A** Practice makes perfect. · **B** Always aim for the lead part. · **C** A supporting role can be essential even when no one notices it. · **D** Younger brothers are usually right. · **E** Teachers are always right.
+**A** Practice makes perfect.
+**B** Always aim for the lead part.
+**C** A supporting role can be essential even when no one notices it.
+**D** Younger brothers are usually right.
+**E** Teachers are always right.
 
 > ### Text 4 · Speech to the Shire Council: Let Our Street Play
 > *(A made-up speech by a Year 6 student, given at a council meeting in a made-up country town.)*
@@ -155,22 +251,46 @@
 > Give us three hours. We will give you back a street.
 
 **25.** The speaker's main purpose is to
-**A** describe Tuart Close · **B** persuade the council to close the street to through traffic for a few hours each month · **C** complain about screens · **D** thank the council for its signs · **E** explain how street cricket is played
+**A** describe Tuart Close
+**B** persuade the council to close the street to through traffic for a few hours each month
+**C** complain about screens
+**D** thank the council for its signs
+**E** explain how street cricket is played
 
 **26.** Which of these is a **fact** rather than an opinion?
-**A** "Last month we knocked on all 23 doors in our street." · **B** "A Play Street would make our street safer, friendlier and healthier." · **C** "I am asking you to try something small." · **D** "When did you last see a game of street cricket?" · **E** "Give us three hours."
+**A** "Last month we knocked on all 23 doors in our street."
+**B** "A Play Street would make our street safer, friendlier and healthier."
+**C** "I am asking you to try something small."
+**D** "When did you last see a game of street cricket?"
+**E** "Give us three hours."
 
 **27.** "Some of you are thinking about residents who need to drive out." In this sentence the speaker
-**A** anticipates an objection so that she can answer it · **B** admits the idea will not work · **C** tells a story about her grandparents · **D** quotes a councillor · **E** describes the street
+**A** anticipates an objection so that she can answer it
+**B** admits the idea will not work
+**C** tells a story about her grandparents
+**D** quotes a councillor
+**E** describes the street
 
 **28.** The speaker gives the results of the door-knock mainly to
-**A** prove that every resident agrees · **B** show that she is good at maths · **C** complain about the household that said no · **D** describe her neighbours · **E** show that most of the street supports the idea
+**A** prove that every resident agrees
+**B** show that she is good at maths
+**C** complain about the household that said no
+**D** describe her neighbours
+**E** show that most of the street supports the idea
 
 **29.** The last two sentences are effective mainly because they
-**A** use a simile · **B** give a statistic · **C** ask a rhetorical question · **D** form a balanced pair that offers a big reward for a small request · **E** exaggerate the danger of cars
+**A** use a simile
+**B** give a statistic
+**C** ask a rhetorical question
+**D** form a balanced pair that offers a big reward for a small request
+**E** exaggerate the danger of cars
 
 **30.** Which statement would the speaker most likely agree with?
-**A** Cars should be banned from every street. · **B** Grandparents played more sport than children today. · **C** Small, low-cost changes can make a neighbourhood friendlier. · **D** Councils waste money on signs. · **E** Screens should be banned on Sundays.
+**A** Cars should be banned from every street.
+**B** Grandparents played more sport than children today.
+**C** Small, low-cost changes can make a neighbourhood friendlier.
+**D** Councils waste money on signs.
+**E** Screens should be banned on Sundays.
 
 > ### Text 5 · The Canteen Waste Audit
 > A Year 6 class weighed all the rubbish thrown into the canteen bins for one school week. Then the school ran a two-week campaign asking students to bring reusable containers, and the class weighed the rubbish again for another school week. *(The numbers are made up for this test.)*
@@ -186,19 +306,39 @@
 > | **Days the canteen was open** | **5** | **4** (public holiday) |
 
 **31.** Which type of waste fell by the **most** from week 1 to week 2?
-**A** food scraps · **B** plastic wrap and bags · **C** drink bottles and cans · **D** paper and cardboard · **E** other
+**A** food scraps
+**B** plastic wrap and bags
+**C** drink bottles and cans
+**D** paper and cardboard
+**E** other
 
 **32.** Which type of waste **increased**?
-**A** food scraps · **B** plastic wrap and bags · **C** paper and cardboard · **D** drink bottles and cans · **E** none of them
+**A** food scraps
+**B** plastic wrap and bags
+**C** paper and cardboard
+**D** drink bottles and cans
+**E** none of them
 
 **33.** In week 1, about what percentage of the total waste was food scraps?
-**A** 18% · **B** 40% · **C** 54% · **D** 46% · **E** 4.6%
+**A** 18%
+**B** 40%
+**C** 54%
+**D** 46%
+**E** 4.6%
 
 **34.** The principal says, "The campaign cut our canteen waste by 7 kg in one week." Which is the best reason why this claim may not be **valid**?
-**A** The canteen was open on fewer days in week 2. · **B** Paper is heavier than plastic. · **C** The class weighed the waste twice. · **D** Food scraps are not really rubbish. · **E** The table does not show week 1.
+**A** The canteen was open on fewer days in week 2.
+**B** Paper is heavier than plastic.
+**C** The class weighed the waste twice.
+**D** Food scraps are not really rubbish.
+**E** The table does not show week 1.
 
 **35.** Allowing for the days the canteen was open, which statement is true?
-**A** The waste fell from 8 kg to 6.6 kg a day. · **B** The waste fell by 7 kg a day. · **C** The waste per day stayed exactly the same. · **D** The plastic waste per day went up. · **E** The waste per day was slightly higher in week 2 than in week 1.
+**A** The waste fell from 8 kg to 6.6 kg a day.
+**B** The waste fell by 7 kg a day.
+**C** The waste per day stayed exactly the same.
+**D** The plastic waste per day went up.
+**E** The waste per day was slightly higher in week 2 than in week 1.
 
 **⏹ Stop. Check your answer sheet. Time finished: ______**
 
@@ -238,109 +378,249 @@ Form: ______________ Point of view: ______________ My angle: ___________________
 *No calculator. The questions get harder as you go. Use the margins for working.*
 
 **1.** 6 003 − 2 997 =
-**A** 3 106 · **B** 4 006 · **C** 3 994 · **D** 2 006 · **E** 3 006
+**A** 3 106
+**B** 4 006
+**C** 3 994
+**D** 2 006
+**E** 3 006
 
 **2.** 48 ÷ 6 + 2 × 7 =
-**A** 70 · **B** 42 · **C** 8 · **D** 22 · **E** 15
+**A** 70
+**B** 42
+**C** 8
+**D** 22
+**E** 15
 
 **3.** Which decimal is equal to ⅜?
-**A** 0.38 · **B** 0.3 · **C** 0.375 · **D** 0.83 · **E** 3.8
+**A** 0.38
+**B** 0.3
+**C** 0.375
+**D** 0.83
+**E** 3.8
 
 **4.** 30% of 70 =
-**A** 2.1 · **B** 210 · **C** 49 · **D** 21 · **E** 23
+**A** 2.1
+**B** 210
+**C** 49
+**D** 21
+**E** 23
 
 **5.** A rectangle has an area of 54 cm² and a length of 9 cm. What is its perimeter?
-**A** 15 cm · **B** 30 cm · **C** 24 cm · **D** 63 cm · **E** 27 cm
+**A** 15 cm
+**B** 30 cm
+**C** 24 cm
+**D** 63 cm
+**E** 27 cm
 
 **6.** A bus leaves at 10:48 am and arrives at 1:15 pm. How long is the trip?
-**A** 3 h 27 min · **B** 2 h 27 min · **C** 2 h 33 min · **D** 1 h 27 min · **E** 3 h 33 min
+**A** 3 h 27 min
+**B** 2 h 27 min
+**C** 2 h 33 min
+**D** 1 h 27 min
+**E** 3 h 33 min
 
 **7.** What comes next? 2, 5, 11, 23, 47, …
-**A** 94 · **B** 71 · **C** 95 · **D** 96 · **E** 69
+**A** 94
+**B** 71
+**C** 95
+**D** 96
+**E** 69
 
 **8.** An ordinary die is rolled once. What is the probability of rolling a number **greater than 4**?
-**A** 1⁄6 · **B** 2⁄3 · **C** ½ · **D** ¼ · **E** ⅓
+**A** 1⁄6
+**B** 2⁄3
+**C** ½
+**D** ¼
+**E** ⅓
 
 **9.** Cordial is mixed with water in the ratio 1 : 4. How much cordial is needed to make 3 L of drink?
-**A** 750 mL · **B** 600 mL · **C** 1 200 mL · **D** 2 400 mL · **E** 300 mL
+**A** 750 mL
+**B** 600 mL
+**C** 1 200 mL
+**D** 2 400 mL
+**E** 300 mL
 
 **10.** Two angles of a triangle are 47° and 68°. What is the third angle?
-**A** 75° · **B** 65° · **C** 115° · **D** 245° · **E** 55°
+**A** 75°
+**B** 65°
+**C** 115°
+**D** 245°
+**E** 55°
 
 **11.** What is the **mean** of 7, 12, 9, 15 and 7?
-**A** 10 · **B** 9 · **C** 7 · **D** 50 · **E** 8
+**A** 10
+**B** 9
+**C** 7
+**D** 50
+**E** 8
 
 **12.** How many 250 g bags can be filled from 4.5 kg of rice?
-**A** 1.8 · **B** 180 · **C** 1 125 · **D** 20 · **E** 18
+**A** 1.8
+**B** 180
+**C** 1 125
+**D** 20
+**E** 18
 
 **13.** A car uses 8 L of fuel for every 100 km. How much fuel does it use for 350 km?
-**A** 43.75 L · **B** 35 L · **C** 24 L · **D** 32 L · **E** 28 L
+**A** 43.75 L
+**B** 35 L
+**C** 24 L
+**D** 32 L
+**E** 28 L
 
 **14.** If 5*n* − 9 = 26, what is *n*²?
-**A** 49 · **B** 14 · **C** 7 · **D** 35 · **E** 289
+**A** 49
+**B** 14
+**C** 7
+**D** 35
+**E** 289
 
 **15.** I think of a number, multiply it by 3, subtract 4, then double the result. The answer is 34. What was my number?
-**A** 13 · **B** 21 · **C** 17 · **D** 10 · **E** 7
+**A** 13
+**B** 21
+**C** 17
+**D** 10
+**E** 7
 
 **16.** A \$50 jacket goes up in price by 20%. Later the new price is cut by 20%. What is the final price?
-**A** \$50 · **B** \$48 · **C** \$52 · **D** \$40 · **E** \$60
+**A** \$50
+**B** \$48
+**C** \$52
+**D** \$40
+**E** \$60
 
 **17.** A 4 cm cube is painted on all six faces, then cut into 1 cm cubes. How many of the small cubes have paint on **exactly two** faces?
-**A** 8 · **B** 12 · **C** 16 · **D** 24 · **E** 32
+**A** 8
+**B** 12
+**C** 16
+**D** 24
+**E** 32
 
 **18.** Ana, Ben, Cara, Dev and Eli are in a queue. Cara is first and Eli is last. Ana is directly behind Ben. Dev is not next to Cara. Who is third?
-**A** Ben · **B** Cara · **C** Ana · **D** Dev · **E** Eli
+**A** Ben
+**B** Cara
+**C** Ana
+**D** Dev
+**E** Eli
 
 **19.** ⅖ + 3⁄10 − ¼ =
-**A** 9⁄20 · **B** 4⁄11 · **C** ½ · **D** 7⁄10 · **E** 1⁄20
+**A** 9⁄20
+**B** 4⁄11
+**C** ½
+**D** 7⁄10
+**E** 1⁄20
 
 **20.** 1.5 × 0.24 =
-**A** 3.6 · **B** 0.036 · **C** 0.306 · **D** 1.74 · **E** 0.36
+**A** 3.6
+**B** 0.036
+**C** 0.306
+**D** 1.74
+**E** 0.36
 
 **21.** Which bag of rice is the best value (the cheapest per kilogram)?
-**A** 5 kg for \$9.50 · **B** 2 kg for \$4.10 · **C** 1 kg for \$2.20 · **D** 750 g for \$1.50 · **E** 10 kg for \$19.90
+**A** 5 kg for \$9.50
+**B** 2 kg for \$4.10
+**C** 1 kg for \$2.20
+**D** 750 g for \$1.50
+**E** 10 kg for \$19.90
 
 **22.** A rectangular garden is 15 m long and 10 m wide. A path 1 m wide runs all the way round the **inside** edge of the garden. What is the area of the path?
-**A** 50 m² · **B** 104 m² · **C** 46 m² · **D** 44 m² · **E** 54 m²
+**A** 50 m²
+**B** 104 m²
+**C** 46 m²
+**D** 44 m²
+**E** 54 m²
 
 **23.** How many prime numbers are there between 20 and 50?
-**A** 5 · **B** 6 · **C** 8 · **D** 9 · **E** 7
+**A** 5
+**B** 6
+**C** 8
+**D** 9
+**E** 7
 
 **24.** Two coins are tossed and an ordinary die is rolled. What is the probability of getting two heads **and** a 6?
-**A** 1⁄12 · **B** 1⁄8 · **C** 1⁄24 · **D** 5⁄12 · **E** 1⁄36
+**A** 1⁄12
+**B** 1⁄8
+**C** 1⁄24
+**D** 5⁄12
+**E** 1⁄36
 
 **25.** A video call starts at 4:30 pm Perth time and lasts 1 hour 45 minutes. In winter, Adelaide time is 1 hour 30 minutes ahead of Perth time. What time is it in Adelaide when the call ends?
-**A** 6:15 pm · **B** 4:45 pm · **C** 7:45 pm · **D** 7:15 pm · **E** 8:15 pm
+**A** 6:15 pm
+**B** 4:45 pm
+**C** 7:45 pm
+**D** 7:15 pm
+**E** 8:15 pm
 
 **26.** Matchsticks make a row of triangles: 1 triangle uses 3 matches, 2 triangles use 5, and 3 triangles use 7. How many matches are needed for 25 triangles in a row?
-**A** 75 · **B** 51 · **C** 50 · **D** 53 · **E** 49
+**A** 75
+**B** 51
+**C** 50
+**D** 53
+**E** 49
 
 **27.** In a chess club, boys and girls are in the ratio 4 : 5. There are 6 more girls than boys. How many members does the club have?
-**A** 54 · **B** 45 · **C** 30 · **D** 24 · **E** 36
+**A** 54
+**B** 45
+**C** 30
+**D** 24
+**E** 36
 
 **28.** A square and an equilateral triangle have the same perimeter. The square's area is 36 cm². How long is each side of the triangle?
-**A** 6 cm · **B** 12 cm · **C** 9 cm · **D** 8 cm · **E** 24 cm
+**A** 6 cm
+**B** 12 cm
+**C** 9 cm
+**D** 8 cm
+**E** 24 cm
 
 **29.** Two cyclists leave the same place at the same time and ride along the same road in the **same direction**, at 18 km/h and 24 km/h. How long until they are 5 km apart?
-**A** 30 min · **B** about 7 min · **C** 1 hour · **D** 50 min · **E** 1 h 23 min
+**A** 30 min
+**B** about 7 min
+**C** 1 hour
+**D** 50 min
+**E** 1 h 23 min
 
 **30.** After a 25% increase, a club membership costs \$90. What did it cost before the increase?
-**A** \$67.50 · **B** \$65 · **C** \$72 · **D** \$112.50 · **E** \$70
+**A** \$67.50
+**B** \$65
+**C** \$72
+**D** \$112.50
+**E** \$70
 
 **31.** In a class of 30, 18 students like cricket, 15 like footy and 4 like neither. How many like cricket but **not** footy?
-**A** 11 · **B** 7 · **C** 14 · **D** 18 · **E** 4
+**A** 11
+**B** 7
+**C** 14
+**D** 18
+**E** 4
 
 **32.** 2 + 4 + 6 + 8 + … + 50 = *(all the even numbers from 2 to 50)*
-**A** 625 · **B** 600 · **C** 1 300 · **D** 650 · **E** 676
+**A** 625
+**B** 600
+**C** 1 300
+**D** 650
+**E** 676
 
 **33.** How many three-digit numbers have digits that **multiply** to 12? *(For example, 134 and 322.)*
-**A** 12 · **B** 15 · **C** 9 · **D** 18 · **E** 6
+**A** 12
+**B** 15
+**C** 9
+**D** 18
+**E** 6
 
 **34.** What is the smaller angle between the hour hand and the minute hand of a clock at 2:30?
-**A** 105° · **B** 90° · **C** 120° · **D** 75° · **E** 255°
+**A** 105°
+**B** 90°
+**C** 120°
+**D** 75°
+**E** 255°
 
 **35.** Pens are sold only in packs of 3 for \$2. Notebooks cost \$5 each. Mia spends exactly \$31 and buys at least one pack of pens and at least one notebook. How many different combinations could she buy?
-**A** 2 · **B** 4 · **C** 5 · **D** 3 · **E** 1
+**A** 2
+**B** 4
+**C** 5
+**D** 3
+**E** 1
 
 **⏹ Stop. Time finished: ______**
 
@@ -556,48 +836,104 @@ Fill each gap with one of words 1–12. Use each word only once. **Challenge:** 
 > Today the rock draws many visitors each year, many of whom are surprised to learn that it has never been near an ocean.
 
 **X1.** ⭐⭐ *(NIT)* Which of these is **not** stated in the text?
-**A** Wave Rock is near Hyden. · **B** It is made of granite. · **C** It is more than 100 m long. · **D** It is the largest rock in Australia. · **E** Rainwater leaves streaks on it.
+**A** Wave Rock is near Hyden.
+**B** It is made of granite.
+**C** It is more than 100 m long.
+**D** It is the largest rock in Australia.
+**E** Rainwater leaves streaks on it.
 
 **X2.** ⭐⭐ *(VOC)* In paragraph 2, *exposing* is closest in meaning to
-**A** hiding · **B** uncovering · **C** breaking · **D** filling · **E** measuring
+**A** hiding
+**B** uncovering
+**C** breaking
+**D** filling
+**E** measuring
 
 **X3.** ⭐⭐⭐ *(OPP)* According to the text, the curve of Wave Rock was shaped
-**A** by ocean waves · **B** by wind blowing sand · **C** by visitors climbing it · **D** by rivers in flood · **E** by water weakening the rock while it was still underground
+**A** by ocean waves
+**B** by wind blowing sand
+**C** by visitors climbing it
+**D** by rivers in flood
+**E** by water weakening the rock while it was still underground
 
 **X4.** ⭐⭐⭐ *(EXT)* Which statement goes **further** than the text allows?
-**A** Every visitor is shocked that the rock was never near an ocean. · **B** The granite is very old. · **C** Soil once covered the base of the rock. · **D** Wave Rock draws many visitors. · **E** The streaks run up and down the rock face.
+**A** Every visitor is shocked that the rock was never near an ocean.
+**B** The granite is very old.
+**C** Soil once covered the base of the rock.
+**D** Wave Rock draws many visitors.
+**E** The streaks run up and down the rock face.
 
 **X5.** ⭐⭐⭐ *(TBI)* Why does the writer say "The curve was not carved by the sea"?
-**A** to show the rock is in the Wheatbelt · **B** to give its height · **C** to correct a guess that many readers would make · **D** to describe the streaks · **E** to persuade people to visit
+**A** to show the rock is in the Wheatbelt
+**B** to give its height
+**C** to correct a guess that many readers would make
+**D** to describe the streaks
+**E** to persuade people to visit
 
 **X6.** ⭐⭐⭐⭐ *(MQ)* All of these happened to the rock **except**
-**A** soil rested against its base · **B** water weakened the granite · **C** the soil was worn away · **D** waves crashed against it · **E** rain ran down its face
+**A** soil rested against its base
+**B** water weakened the granite
+**C** the soil was worn away
+**D** waves crashed against it
+**E** rain ran down its face
 
 ### Quantitative fix-it ⏱ 10 min
 
 **X7.** ⭐⭐ *(PC)* ⅗ of ⅚ of 90 =
-**A** 45 · **B** 75 · **C** 54 · **D** 30 · **E** 9
+**A** 45
+**B** 75
+**C** 54
+**D** 30
+**E** 9
 
 **X8.** ⭐⭐ *(ORD)* 36 − 12 ÷ 4 × 3 =
-**A** 18 · **B** 35 · **C** 27 · **D** 6 · **E** 33
+**A** 18
+**B** 35
+**C** 27
+**D** 6
+**E** 33
 
 **X9.** ⭐⭐ *(UNIT)* A rug is 2.4 m long and 150 cm wide. What is its area?
-**A** 360 m² · **B** 36 m² · **C** 0.36 m² · **D** 7.8 m² · **E** 3.6 m²
+**A** 360 m²
+**B** 36 m²
+**C** 0.36 m²
+**D** 7.8 m²
+**E** 3.6 m²
 
 **X10.** ⭐⭐ *(MQ)* Which of these is **not** a factor of 84?
-**A** 12 · **B** 16 · **C** 14 · **D** 21 · **E** 28
+**A** 12
+**B** 16
+**C** 14
+**D** 21
+**E** 28
 
 **X11.** ⭐⭐⭐ *(OPP)* After a 15% discount, a backpack costs \$68. What was the price before the discount?
-**A** \$78.20 · **B** \$83 · **C** \$57.80 · **D** \$80 · **E** \$85
+**A** \$78.20
+**B** \$83
+**C** \$57.80
+**D** \$80
+**E** \$85
 
 **X12.** ⭐⭐⭐ *(PC)* Sam rides 30 km at 60 km/h, then another 30 km at 30 km/h. What is his average speed for the whole ride?
-**A** 40 km/h · **B** 45 km/h · **C** 50 km/h · **D** 30 km/h · **E** 60 km/h
+**A** 40 km/h
+**B** 45 km/h
+**C** 50 km/h
+**D** 30 km/h
+**E** 60 km/h
 
 **X13.** ⭐⭐⭐ *(ORD)* I halve a number, add 7, then multiply by 3. The answer is 45. What was the number?
-**A** 31 · **B** 19 · **C** 8 · **D** 23 · **E** 16
+**A** 31
+**B** 19
+**C** 8
+**D** 23
+**E** 16
 
 **X14.** ⭐⭐⭐⭐ *(MQ)* How many whole numbers between 1 and 100 are multiples of 6 but **not** multiples of 4?
-**A** 16 · **B** 4 · **C** 8 · **D** 24 · **E** 12
+**A** 16
+**B** 4
+**C** 8
+**D** 24
+**E** 12
 
 <!-- work:3 -->
 

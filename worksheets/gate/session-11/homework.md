@@ -78,36 +78,76 @@
 > On many summer afternoons in Perth, a cool south-westerly wind blows in from the Indian Ocean. Locals call it the Fremantle Doctor, because it brings relief from the heat. It happens because land heats up faster than water. By early afternoon, air over the hot land has warmed and risen, and cooler, heavier air from over the sea flows in to take its place. The breeze usually reaches the coast first and suburbs further inland later, if at all. When a strong easterly wind blows from inland, the Doctor may be held back until evening, and those are often Perth's hottest days.
 
 **H1.** Why is the wind called "the Doctor"?
-**A** It was named after a doctor from Fremantle. · **B** It blows in the morning. · **C** It brings relief from the heat. · **D** It makes people ill. · **E** It comes from the east.
+**A** It was named after a doctor from Fremantle.
+**B** It blows in the morning.
+**C** It brings relief from the heat.
+**D** It makes people ill.
+**E** It comes from the east.
 
 **H2.** According to the text, the sea breeze happens because
-**A** land heats up faster than water · **B** the ocean is warmer than the land · **C** easterly winds push it · **D** the sun sets over the ocean · **E** Perth is near Fremantle
+**A** land heats up faster than water
+**B** the ocean is warmer than the land
+**C** easterly winds push it
+**D** the sun sets over the ocean
+**E** Perth is near Fremantle
 
 **H3.** In the last sentence, *held back* is closest in meaning to
-**A** made stronger · **B** turned around · **C** cooled down · **D** delayed · **E** sent inland
+**A** made stronger
+**B** turned around
+**C** cooled down
+**D** delayed
+**E** sent inland
 
 **H4.** Which place is likely to feel the Doctor **latest** on a summer afternoon?
-**A** a beach near Fremantle · **B** a suburb far inland · **C** a boat off the coast · **D** a coastal suburb · **E** the port of Fremantle
+**A** a beach near Fremantle
+**B** a suburb far inland
+**C** a boat off the coast
+**D** a coastal suburb
+**E** the port of Fremantle
 
 ### Quantitative ⏱ 6 min
 
 **Q1.** 7.2 ÷ 0.08 =
-**A** 0.9 · **B** 9 · **C** 900 · **D** 0.09 · **E** 90
+**A** 0.9
+**B** 9
+**C** 900
+**D** 0.09
+**E** 90
 
 **Q2.** ¾ − ⅔ =
-**A** ½ · **B** 1⁄12 · **C** 5⁄12 · **D** 1⁄7 · **E** ¼
+**A** ½
+**B** 1⁄12
+**C** 5⁄12
+**D** 1⁄7
+**E** ¼
 
 **Q3.** A box is 6 cm long, 5 cm wide and 4 cm high. How many millilitres does it hold?
-**A** 1 200 mL · **B** 12 mL · **C** 60 mL · **D** 120 mL · **E** 15 mL
+**A** 1 200 mL
+**B** 12 mL
+**C** 60 mL
+**D** 120 mL
+**E** 15 mL
 
 **Q4.** What comes next? 1, 4, 9, 16, 25, …
-**A** 36 · **B** 30 · **C** 34 · **D** 35 · **E** 49
+**A** 36
+**B** 30
+**C** 34
+**D** 35
+**E** 49
 
 **Q5.** On a map with a scale of 1 : 50 000, two towns are 6 cm apart. How far apart are they in real life?
-**A** 30 km · **B** 0.3 km · **C** 3 km · **D** 300 km · **E** 12 km
+**A** 30 km
+**B** 0.3 km
+**C** 3 km
+**D** 300 km
+**E** 12 km
 
 **Q6.** Three friends share \$84 in the ratio 1 : 2 : 4. What is the largest share?
-**A** \$12 · **B** \$48 · **C** \$28 · **D** \$42 · **E** \$36
+**A** \$12
+**B** \$48
+**C** \$28
+**D** \$42
+**E** \$36
 
 ### Abstract ⏱ 3 min
 

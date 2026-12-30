@@ -38,34 +38,74 @@ Words I got wrong (add them to *My words* on the Error Log): ___________________
 *Circle the letter. No calculator. Use the margin for working.*
 
 **1.** (45 s) 125 × 8 − 64 ÷ 8 =
-**A** 117 · **B** 992 · **C** 1 008 · **D** 984 · **E** 125
+**A** 117
+**B** 992
+**C** 1 008
+**D** 984
+**E** 125
 
 **2.** (45 s) I subtract 15 from a number, then multiply the result by 3. I get 42. What was my number?
-**A** 9 · **B** 19 · **C** 27 · **D** 29 · **E** 57
+**A** 9
+**B** 19
+**C** 27
+**D** 29
+**E** 57
 
 **3.** (45 s) Which is closest to 4 012 ÷ 19?
-**A** 2 · **B** 20 · **C** 200 · **D** 2 000 · **E** 20 000
+**A** 2
+**B** 20
+**C** 200
+**D** 2 000
+**E** 20 000
 
 **4.** ↺ (1 min) A rainwater tank holds 240 L. It is ⅜ full. How many more litres are needed to fill it?
-**A** 150 · **B** 90 · **C** 135 · **D** 160 · **E** 200
+**A** 150
+**B** 90
+**C** 135
+**D** 160
+**E** 200
 
 **5.** (1 min) Ella reads 18 pages on Monday. Each day after that she reads 4 more pages than the day before. How many pages has she read altogether by the end of Friday?
-**A** 34 · **B** 110 · **C** 120 · **D** 130 · **E** 150
+**A** 34
+**B** 110
+**C** 120
+**D** 130
+**E** 150
 
 **6.** (1 min) What is the smallest number greater than 100 that is divisible by both 6 and 8?
-**A** 104 · **B** 112 · **C** 144 · **D** 148 · **E** 120
+**A** 104
+**B** 112
+**C** 144
+**D** 148
+**E** 120
 
 **7.** ↺ (1 min 15 s) A rectangle's length is 3 times its width. Its perimeter is 64 cm. What is its area?
-**A** 48 cm² · **B** 96 cm² · **C** 192 cm² · **D** 256 cm² · **E** 384 cm²
+**A** 48 cm²
+**B** 96 cm²
+**C** 192 cm²
+**D** 256 cm²
+**E** 384 cm²
 
 **8.** (1 min 30 s) How many two-digit numbers have digits that add up to 9?
-**A** 8 · **B** 9 · **C** 10 · **D** 11 · **E** 18
+**A** 8
+**B** 9
+**C** 10
+**D** 11
+**E** 18
 
 **9.** ↺ (1 min) The mean of four test scores is 15. Three of the scores are 12, 18 and 11. What is the fourth score?
-**A** 19 · **B** 15 · **C** 41 · **D** 60 · **E** 14
+**A** 19
+**B** 15
+**C** 41
+**D** 60
+**E** 14
 
 **10.** ↺ (1 min 15 s) A \$80 game is reduced by 25%. Then the sale price is reduced by a further 10%. What is the new price?
-**A** \$52 · **B** \$6 · **C** \$60 · **D** \$45 · **E** \$54
+**A** \$52
+**B** \$6
+**C** \$60
+**D** \$45
+**E** \$54
 
 <!-- work:2 -->
 
@@ -111,10 +151,18 @@ Score in 6 min: ______ / 11  After finishing untimed: ______ / 11
 > **¶4** A map of Shark Bay is therefore a kind of record, with layers of names laid down by different visitors, much as a stromatolite records its layers of sediment. The newest layers, however, do not erase the oldest. Today the region is increasingly known by both names, Shark Bay and Gathaagudu, and the Malgana people are recognised as its Traditional Owners.
 
 **1.** (45 s) In ¶2, *recording* most nearly means
-**A** playing music · **B** measuring · **C** making a lasting note of · **D** hiding · **E** claiming
+**A** playing music
+**B** measuring
+**C** making a lasting note of
+**D** hiding
+**E** claiming
 
 **2.** (1 min) How many years after Hartog's visit did Dampier name Shark Bay?
-**A** 81 · **B** 83 · **C** 102 · **D** 185 · **E** 1 699
+**A** 81
+**B** 83
+**C** 102
+**D** 185
+**E** 1 699
 
 **3.** (1 min) Which list puts the events in order, **earliest first**?
 **A** Vlamingh replaces the plate → Hartog lands → Dampier names the bay → Hamelin's expedition
@@ -124,16 +172,32 @@ Score in 6 min: ______ / 11  After finishing untimed: ______ / 11
 **E** Hartog lands → Vlamingh replaces the plate → Dampier names the bay → Hamelin's expedition
 
 **4.** (45 s) In ¶3, *weathered* most nearly means
-**A** worn by sun, wind and rain over time · **B** forecast · **C** stolen · **D** newly made · **E** flattened
+**A** worn by sun, wind and rain over time
+**B** forecast
+**C** stolen
+**D** newly made
+**E** flattened
 
 **5.** (1 min) Why does the writer compare the map to a stromatolite in ¶4?
-**A** to show that maps are made of rock · **B** to argue that the Dutch names should be removed · **C** to prove that stromatolites were found by Europeans · **D** to suggest that names, like layers, build up over time while older ones remain underneath · **E** to explain how sediment is trapped
+**A** to show that maps are made of rock
+**B** to argue that the Dutch names should be removed
+**C** to prove that stromatolites were found by Europeans
+**D** to suggest that names, like layers, build up over time while older ones remain underneath
+**E** to explain how sediment is trapped
 
 **6.** (1 min) Which statement is **best supported** by the text?
-**A** The Malgana people first arrived in 1616. · **B** Dirk Hartog named the bay Gathaagudu. · **C** The area had names long before Europeans arrived. · **D** Every place in Shark Bay now has two official names. · **E** Vlamingh's plate is in Amsterdam.
+**A** The Malgana people first arrived in 1616.
+**B** Dirk Hartog named the bay Gathaagudu.
+**C** The area had names long before Europeans arrived.
+**D** Every place in Shark Bay now has two official names.
+**E** Vlamingh's plate is in Amsterdam.
 
 **7.** (1 min 15 s) How does the title *Two Waters, Many Names* connect the beginning and the end of the text?
-**A** It lists the ships that visited the bay. · **B** "Two Waters" is the meaning of the Malgana name in ¶1, and "Many Names" are the later names; ¶4 brings both together. · **C** It shows that Shark Bay has two kinds of water. · **D** It shows that Europeans named the bay twice. · **E** It suggests that only the newest names matter.
+**A** It lists the ships that visited the bay.
+**B** "Two Waters" is the meaning of the Malgana name in ¶1, and "Many Names" are the later names; ¶4 brings both together.
+**C** It shows that Shark Bay has two kinds of water.
+**D** It shows that Europeans named the bay twice.
+**E** It suggests that only the newest names matter.
 
 Score in 9 min: ______ / 7
 

@@ -83,48 +83,104 @@
 > *(A poem written for this home set. A header is a combine harvester.)*
 
 **R1.** *(WP)* Why are the headers working so late?
-**A** Dad prefers working at night. · **B** It is cooler at night. · **C** The moon is full. · **D** The truck has broken down. · **E** Rain is forecast, so the wheat must be harvested first.
+**A** Dad prefers working at night.
+**B** It is cooler at night.
+**C** The moon is full.
+**D** The truck has broken down.
+**E** Rain is forecast, so the wheat must be harvested first.
 
 **R2.** *(VOC · WP)* "Two moons of light" are
-**A** the headers' lights · **B** the real moon · **C** the stars · **D** the verandah light · **E** the truck's lights in town
+**A** the headers' lights
+**B** the real moon
+**C** the stars
+**D** the verandah light
+**E** the truck's lights in town
 
 **R3.** *(MQ)* Which of these is **not** mentioned in the poem?
-**A** chaff drifting past the moon · **B** the verandah step · **C** rain forecast for Thursday · **D** a storm breaking over the paddock · **E** Mum driving the truck to town
+**A** chaff drifting past the moon
+**B** the verandah step
+**C** rain forecast for Thursday
+**D** a storm breaking over the paddock
+**E** Mum driving the truck to town
 
 **R4.** *(OPP)* The speaker's mood is best described as
-**A** bored · **B** watchful and quietly proud · **C** frightened · **D** angry · **E** sleepy and uninterested
+**A** bored
+**B** watchful and quietly proud
+**C** frightened
+**D** angry
+**E** sleepy and uninterested
 
 **R5.** *(EXT)* Which statement goes **further** than the poem allows?
-**A** The family grows wheat. · **B** The speaker is still up past bedtime. · **C** The harvest will certainly be finished before the rain. · **D** Mum will take the grain to town to be weighed. · **E** Dad is working at night.
+**A** The family grows wheat.
+**B** The speaker is still up past bedtime.
+**C** The harvest will certainly be finished before the rain.
+**D** Mum will take the grain to town to be weighed.
+**E** Dad is working at night.
 
 **R6.** *(TBI)* Which line shows most clearly that the family depends on good timing?
-**A** "Past ten, and still the headers crawl" · **B** "I'm meant to be in bed by now." · **C** "the lights that turn, the lights that bow" · **D** "Tomorrow Mum will drive the truck" · **E** "The forecast's rain by Thursday noon."
+**A** "Past ten, and still the headers crawl"
+**B** "I'm meant to be in bed by now."
+**C** "the lights that turn, the lights that bow"
+**D** "Tomorrow Mum will drive the truck"
+**E** "The forecast's rain by Thursday noon."
 
 ### Box Q · Quantitative traps (PC · ORD · UNIT · MQ) ⏱ 7 min
 
 **Q1.** *(UNIT)* 1.2 × 0.3 =
-**A** 3.6 · **B** 0.36 · **C** 0.036 · **D** 36 · **E** 1.5
+**A** 3.6
+**B** 0.36
+**C** 0.036
+**D** 36
+**E** 1.5
 
 **Q2.** *(PC)* A jacket costs \$80. It is reduced by 25%, and then the sale price is reduced by a further 10%. What is the final price?
-**A** \$52 · **B** \$60 · **C** \$54 · **D** \$26 · **E** \$72
+**A** \$52
+**B** \$60
+**C** \$54
+**D** \$26
+**E** \$72
 
 **Q3.** *(ORD)* 48 ÷ 4 × 2 + 6 =
-**A** 12 · **B** 96 · **C** 24 · **D** 30 · **E** 18
+**A** 12
+**B** 96
+**C** 24
+**D** 30
+**E** 18
 
 **Q4.** *(UNIT)* How many 250 mL cups can be filled from a 1.5 L bottle?
-**A** 6 · **B** 60 · **C** 4 · **D** 0.6 · **E** 5
+**A** 6
+**B** 60
+**C** 4
+**D** 0.6
+**E** 5
 
 **Q5.** *(PC)* A group of 40 students has boys and girls in the ratio 3 : 5. How many more girls than boys are there?
-**A** 5 · **B** 15 · **C** 8 · **D** 25 · **E** 10
+**A** 5
+**B** 15
+**C** 8
+**D** 25
+**E** 10
 
 **Q6.** *(MQ)* Which of these is **not** a factor of 72?
-**A** 8 · **B** 9 · **C** 12 · **D** 16 · **E** 24
+**A** 8
+**B** 9
+**C** 12
+**D** 16
+**E** 24
 
 **Q7.** *(ORD)* I double a number, then subtract 7, and get 25. What was my number?
-**A** 9 · **B** 16 · **C** 43 · **D** 32 · **E** 18
+**A** 9
+**B** 16
+**C** 43
+**D** 32
+**E** 18
 
 **Q8.** *(PC)* A rectangle has an area of 48 cm² and a length of 8 cm. What is its perimeter?
-**A** 6 cm · **B** 14 cm · **C** 28 cm · **D** 96 cm · **E** 32 cm
+**A** 6 cm
+**B** 14 cm
+**C** 28 cm
+**D** 96 cm
+**E** 32 cm
 
 <!-- work:3 -->
 
