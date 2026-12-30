@@ -1,4 +1,5 @@
-"""Session 7 abstract-reasoning diagrams (timed mixed practice A). Run from the repo root:
+"""Session 7 abstract-reasoning diagrams (timed mixed practice A; revised Dec 2026: AR banks for the
+Extension Sheet and an 11-puzzle home sprint). Run from the repo root:
     python3 worksheets/gate/session-07/diagrams/make.py
 Every puzzle asserts that its intended answer is the only matching option (check_unique in
 tools/gate_ar.py). The ANSWERS printed at the end must match answers.md.
@@ -319,6 +320,47 @@ ana('ar-x3', x3('white', 'dark'), transform(x3('dark', 'hatch'), 0, mirror=True)
      transform([Item('L', 40, 50, 24, 'dark'), Item('circle', 76, 24, 10, 'hatch')], 180),
      transform([Item('L', 40, 50, 24, 'white'), Item('circle', 76, 24, 10, 'dark')], 0, mirror=True)], ax3, 'A')
 
+# X-AR4 matrix (2 rules): number of shapes = row (1, 2, 3); shading by column; shape once per row and column
+def manyf(kind, n, f):
+    xs = {1: [50], 2: [32, 68], 3: [22, 50, 78]}[n]
+    return [Item(kind, x, 52, 11, f) for x in xs]
+K4 = [('circle', 'triangle', 'square'), ('square', 'circle', 'triangle'), ('triangle', 'square', 'circle')]
+F4 = ('white', 'light', 'dark')
+g4 = [[manyf(K4[r][c], r + 1, F4[c]) for c in range(3)] for r in range(3)]
+ax4 = g4[2][2]
+g4[2][2] = None
+mat('ar-x4', g4, [manyf('circle', 2, 'dark'), manyf('square', 3, 'dark'), ax4, manyf('circle', 3, 'light'),
+                  manyf('triangle', 3, 'dark')], ax4, 'C')
+
+# X-AR5 odd one out: the number of dots equals the number of sides, except E (pentagon, 4 dots)
+p5 = [('triangle', 3), ('pentagon', 5), ('square', 4), ('hexagon', 6), ('pentagon', 4)]
+f5 = [[Item(k, 50, 54 if k == 'triangle' else 50, 42, 'white')] + dots(n, r=4, cy=60 if k == 'triangle' else 50, gap=12)
+      for k, n in p5]
+odd('ar-x5', f5, 'E', lambda f: SIDES[f[0].kind] == len(f) - 1)
+
+# X-AR6 series (3 rules): dot jumps 3 places clockwise round 8 border positions; ring moves 1 place
+# anticlockwise; centre arrow turns 90 deg clockwise
+def c6(d, w, rot):
+    (dx, dy), (wx, wy) = EDGE8[d], EDGE8[w]
+    return [Item('arrow', 50, 50, 15, 'light', rot=rot), Item('circle', wx, wy, 10, 'white'), Item('dot', dx, dy, 6)]
+seq('ar-x6', [c6(d, w, r) for d, w, r in ((0, 7, 0), (3, 6, 90), (6, 5, 180), (1, 4, 270))],
+    [c6(4, 3, 0), c6(4, 5, 0), c6(2, 3, 0), c6(4, 3, 90), c6(1, 3, 0)], c6(4, 3, 0), 'A')
+
+# X-AR7 analogy (2 changes): turn 90 deg anticlockwise AND one more dot underneath
+def c7(kind, rot, n, fill, flip=False):
+    return [Item(kind, 50, 40, 22, fill, rot=rot, flip=flip)] + dots(n, r=4, cy=84, per_row=5, gap=12)
+ax7 = c7('flag', 270, 2, 'hatch')
+ana('ar-x7', c7('arrow', 0, 2, 'dark'), c7('arrow', 270, 3, 'dark'), c7('flag', 0, 1, 'hatch'),
+    [c7('flag', 90, 2, 'hatch'), c7('flag', 270, 1, 'hatch'), c7('flag', 270, 3, 'hatch'), ax7,
+     c7('flag', 270, 2, 'hatch', flip=True)], ax7, 'D')
+
+# X-AR8 rotation: which option is the figure turned 90 deg ANTIclockwise?
+fx8 = [Item('L', 44, 52, 24, 'hatch'), Item('dot', 80, 20, 7), Item('square', 80, 80, 8, 'dark')]
+ax8 = transform(fx8, 270)
+put('ar-x8', [('cell', fx8), ('txt', '↺ 90°')],
+    [transform(fx8, 90), ax8, transform(fx8, 0, mirror=True), transform(fx8, 180),
+     transform([fx8[0]], 270) + fx8[1:]], ax8, 'B')
+
 # ================================================================ Home set (8, timed 5 min)
 # H1 series: triangle turns 90 deg clockwise; shading alternates dark / white
 seq('ar-h1', [[Item('triangle', fill=('dark', 'white')[i % 2], rot=90 * i, r=28)] for i in range(4)],
@@ -374,6 +416,23 @@ gh8[2][2] = None
 ah8 = [Item('diamond', fill='dark', r=25)]
 mat('ar-h8', gh8, [[Item('diamond', fill='dots', r=25)], [Item('circle', fill='dark', r=25)], [Item('pentagon', fill='dark', r=25)],
                    [Item('diamond', fill='light', r=25)], ah8], ah8, 'E')
+
+# H9 series: dots go down by 2: 11, 9, 7, 5 -> 3
+seq('ar-h9', [dots(n, r=4.5, gap=13) for n in (11, 9, 7, 5)], [dots(n, r=4.5, gap=13) for n in (4, 3, 2, 5, 1)],
+    dots(3, r=4.5, gap=13), 'B')
+
+# H10 odd one out: four are the same L turned; D is a mirror image
+odd('ar-h10', [[Item('L', fill='mid', rot=0, r=30)], [Item('L', fill='mid', rot=90, r=30)], [Item('L', fill='mid', rot=180, r=30)],
+               [Item('L', fill='mid', rot=90, flip=True, r=30)], [Item('L', fill='mid', rot=270, r=30)]], 'D',
+    lambda f: not f[0].flip)
+
+# H11 matrix (cancel overlay): column 3 = columns 1 and 2 overlaid; lines in both boxes disappear
+r11 = [([T, Rt], [Rt, B_]), ([Lf, D1], [D1, T]), ([B_, Lf, Rt], [B_, T, Lf])]
+g11 = [[a, b, xor(a, b)] for a, b in r11]
+ah11 = g11[2][2]
+assert same(ah11, [Rt, T])
+g11[2][2] = None
+mat('ar-h11', g11, [[B_, Lf, Rt, T], ah11, [B_, Lf], [T], [Rt, T, D1]], ah11, 'B')
 
 for k, v in ANSWERS.items():
     print(k, v)

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 506 98" width="506" height="98" font-family="Inter, Arial, sans-serif">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a1a1a" stroke-width="2.2"/></pattern>
+<pattern id="xhatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><path d="M0 0V8M0 0H8" stroke="#1a1a1a" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="1.7" fill="#1a1a1a"/></pattern>
+</defs>
+<rect width="506" height="98" fill="#ffffff"/>
+<rect x="10" y="19.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="27.8,35.8 34.2,35.8 34.2,58.1 46.5,58.1 46.5,64.6 27.8,64.6" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="58.0" cy="31.0" r="4.2" fill="#1a1a1a" stroke="none"/>
+<polygon points="54.3,63.3 61.7,63.3 61.7,70.7 54.3,70.7" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="95.0" y="55.0" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">↺ 90°</text>
+<line x1="130" y1="8" x2="130" y2="90" stroke="#bdbdbd" stroke-width="1.4"/>
+<rect x="148" y="8.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="191.2,25.8 191.2,32.2 168.9,32.2 168.9,44.5 162.4,44.5 162.4,25.8" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="196.0" cy="56.0" r="4.2" fill="#1a1a1a" stroke="none"/>
+<polygon points="163.7,52.3 163.7,59.7 156.3,59.7 156.3,52.3" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="178.0" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">A</text>
+<rect x="220" y="8.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="236.8,50.2 236.8,43.8 259.1,43.8 259.1,31.5 265.6,31.5 265.6,50.2" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="232.0" cy="20.0" r="4.2" fill="#1a1a1a" stroke="none"/>
+<polygon points="264.3,23.7 264.3,16.3 271.7,16.3 271.7,23.7" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="250.0" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">B</text>
+<rect x="292" y="8.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="334.2,24.8 327.8,24.8 327.8,47.1 315.5,47.1 315.5,53.6 334.2,53.6" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="304.0" cy="20.0" r="4.2" fill="#1a1a1a" stroke="none"/>
+<polygon points="307.7,52.3 300.3,52.3 300.3,59.7 307.7,59.7" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="322.0" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">C</text>
+<rect x="364" y="8.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="406.2,51.2 399.8,51.2 399.8,28.9 387.5,28.9 387.5,22.4 406.2,22.4" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="376.0" cy="56.0" r="4.2" fill="#1a1a1a" stroke="none"/>
+<polygon points="379.7,23.7 372.3,23.7 372.3,16.3 379.7,16.3" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="394.0" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">D</text>
+<rect x="436" y="8.0" width="60" height="60" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="452.8,50.2 452.8,43.8 475.1,43.8 475.1,31.5 481.6,31.5 481.6,50.2" fill="url(#hatch)" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="484.0" cy="20.0" r="4.2" fill="#1a1a1a" stroke="none"/>
+<polygon points="480.3,52.3 487.7,52.3 487.7,59.7 480.3,59.7" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="466.0" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">E</text>
+</svg>

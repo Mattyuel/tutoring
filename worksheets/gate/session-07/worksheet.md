@@ -10,21 +10,36 @@
 - decide **which items to skip**, and make a smart **guess** when time runs out
 - keep my **answer grid** lined up with the question numbers
 - choose a **form** for my writing in 1 minute and finish a piece in 25 minutes
-- record my mistakes by **trap type** so I know what to fix
+- log every mistake on my **Error Log** with its trap code, and re-test old traps in the warm-up
 
 > **Week 3 starts today.** Sessions 1–6 taught one skill at a time. Today you put them all together **against the clock**, as in the real test. Four timed sets, each with a 2-minute refresher first. Use a timer, stop when it goes off, and keep going **in a different pen** if you want to finish: that shows both your timed and untimed score. No calculators.
 
 ---
 
-## Part A · Warm-up ⏱ ~5 min
-*Spaced retrieval from Sessions 1–6. Quick answers only.*
+## Part A · Warm-up & re-test ⏱ ~6 min
+*New versions of traps from Sessions 1–6, mixed tests. About 30 seconds each; your tutor marks them straight away.*
 
-| | |
-|---|---|
-| a) 15% of 60 = ________ *(S02)* | b) A flag points **right**. Reflect it in a vertical mirror. It now points ________ *(S04)* |
-| c) A fair die is rolled. P(a number greater than 4) = ________ *(S05)* | d) A road train covers 240 km in 3 h. Average speed = ________ km/h *(S06)* |
-| e) Spell the word your tutor reads (1): ________________ | f) Spell the word your tutor reads (2): ________________ |
-| g) One word for *a long public disagreement* (S02): ________________ | h) What does *aqua* mean in *aqueduct*? ________________ |
+**Re-test**
+**a)** *(QR, S02)* A \$90 helmet is reduced by 20%, then a \$10 voucher is taken off the **sale** price. You pay \$________
+**b)** *(QR, S06)* A road train travels 210 km in 2 h 30 min. Its average speed is ________ km/h
+**c)** *(AR, S04)* The letter **b** reflected in a vertical mirror line becomes ____ . The letter **b** turned 180° becomes ____ .
+**d)** *(Reading, S01)* *"Some meteorites are found within days of falling; others lie undiscovered for thousands of years."* Which claim is supported? **A** Meteorites are always found quickly. · **B** Most meteorites are never found. · **C** How long a meteorite lies undiscovered varies. ______
+
+**e) From my Error Log.** *Your tutor writes in a new version of one item you logged.*
+
+<!-- work:3 -->
+
+**Sentence combining.** Join the sentences into **one** strong sentence. Change or drop words if you like, but keep every idea.
+**f)** Iron ore is mined in the Pilbara. Long trains carry it to the coast. At ports such as Port Hedland it is loaded onto ships. *(S06)*
+
+<!-- lines:2 -->
+
+**g)** The western swamp tortoise is one of Australia's rarest reptiles. It lives in a few swamps, most of them near Perth. Its swamps dry out every summer. *(S05)*
+
+<!-- lines:2 -->
+
+**Spelling from memory.** Your tutor reads 3 words from your last Word List or My words. Write them, then check.
+**h)** 1 ________________ 2 ________________ 3 ________________
 
 ---
 
@@ -156,7 +171,7 @@ The ASET gives you about **1 minute per item** in Reading and QR, but only **abo
 **A** "It covers roughly 200 000 square kilometres." · **B** "Its name comes from the Latin *nullus arbor*." · **C** "…completed in 1917…" · **D** "The terrain is mostly limestone…" · **E** "Driving across the Nullarbor is one of the great Australian adventures."
 
 **14.** ⭐⭐⭐ ⏱ 1 min Text 2 calls the railway "**thought to be** the longest straight stretch of railway in the world". The words *thought to be* show that the writer is
-**A** doubtful that the railway exists · **B** being careful, because the record is widely claimed but hard to prove · **C** criticising the people who built the railway · **D** giving a personal opinion of the railway · **E** quoting a newspaper
+**A** doubtful that the railway exists · **B** being cautious, because the record is widely claimed but hard to prove · **C** criticising the people who built the railway · **D** giving a personal opinion of the railway · **E** quoting a newspaper
 
 **15.** ⭐ ⏱ 30 s According to the table in Text 3, a **meteorite** is
 **A** a lump of rock travelling in space · **B** the streak of light in the sky · **C** a very bright meteor · **D** a fragment that survives the fall to the ground · **E** dust that vaporises
@@ -232,8 +247,8 @@ Time taken: ______ min Score in 20 min: ______ / 20 After finishing untimed: ___
 **9.** ⭐⭐ ⏱ 45 s \$84 is shared between two people in the ratio 3 : 4. What is the **larger** share?
 **A** \$36 · **B** \$12 · **C** \$63 · **D** \$42 · **E** \$48
 
-**10.** ⭐⭐ ⏱ 45 s A car travels 165 km in 1 hour 30 minutes. What is its average speed?
-**A** 165 km/h · **B** about 127 km/h · **C** 110 km/h · **D** 82.5 km/h · **E** 120 km/h
+**10.** ⭐⭐ ⏱ 1 min 🔗 *(uses Text 1)* Mia counted about **211 seconds** between the flash and the boom (¶7). Sound travels about **340 m** each second. About how far did the sound travel?
+**A** about 7 km · **B** about 0.6 km · **C** about 72 km · **D** about 720 km · **E** about 211 km
 
 **11.** ⭐⭐ ⏱ 1 min Three times a number, plus 7, equals five times the same number, minus 9. What is the number?
 **A** 1 · **B** 8 · **C** −1 · **D** 16 · **E** 4
@@ -282,20 +297,11 @@ Time taken: ______ min Score in 20 min: ______ / 20 After finishing untimed: ___
 
 Time taken: ______ min Score in 20 min: ______ / 20 After finishing untimed: ______ / 20 Flagged: ______
 
-### 🔗 Connections ⏱ ~4 min *(the texts' numbers, after the timer)*
-**K1.** ⭐⭐ Mia counted about **211 seconds** between the flash and the boom (Text 1, ¶7). Sound travels about **340 m** per second in air. Roughly how far did the sound travel, in kilometres? Is that consistent with Text 3? ________________
-
-<!-- work:2 -->
-
-**K2.** ⭐⭐ In the diagram, Camera 1 sees the fireball 50° above the ground and Camera 2 sees it 70° above the ground. What is the angle at F, between the two sight lines? ________ Why do the cameras need to be **far apart** for a good fix? ________________________________
-
-**K3.** ⭐⭐⭐ A train crosses the 478 km straight (Text 2) at an average of 80 km/h. About how long does the straight take, to the nearest hour? ________
-
 ---
 
 ## Set 3 · Abstract Reasoning ⏱ 12 min (20 puzzles)
 
-> **2-minute refresher (Sessions 1–6).** **SNAP-R:** Shape · Number · Arrangement · Pattern (shading) · Rotation/reflection. **Series:** one rule at a time (S01). **Matrices:** rows, then columns; two rules can run at once (S02, S05). **Odd one out:** find the rule four share, then test each (S03). **Analogies:** say the change from the first box to the second in words, then apply it (S03). **Rotation vs reflection:** track an asymmetric part, such as a dot or the short arm of an L (S04). **Overlays:** see-through shapes add; in "cancel" puzzles, parts in both boxes disappear (S05). **Predict before you look**, and ⚑ anything over 60 s. Pace: about **35 s** each.
+> **2-minute refresher (Sessions 1–6).** **Every puzzle, the same routine: Cover → Name → Sketch → Match.** **Cover** the options with your hand · **Name** the rule with SNAP-R and jot it in the margin (*"+2 dots"*, *"↻ 90°, dark/white"*) · **Sketch** the answer in the margin · then uncover and **Match**. **SNAP-R:** Shape · Number · Arrangement · Pattern (shading) · Rotation/reflection. **Series:** one rule at a time (S01). **Matrices:** rows, then columns; two rules can run at once (S02, S05). **Odd one out:** find the rule four share, then test each (S03). **Analogies:** say the change from the first box to the second in words, then apply it (S03). **Rotation vs reflection:** track an asymmetric part, such as a dot or the short arm of an L (S04). **Overlays:** see-through shapes add; in "cancel" puzzles, parts in both boxes disappear (S05). ⚑ anything over 60 s. Pace: about **35 s** each.
 
 **Start the timer: 12 minutes.** *Circle the letter in the grid.*
 
@@ -339,6 +345,8 @@ Time taken: ______ min Score in 20 min: ______ / 20 After finishing untimed: ___
 
 **AR20.** ⏱ 50 s ⭐⭐⭐⭐ *Which option completes the grid? (three rules)* ![AR20: a three by three grid of triangles, arrows and flags, options A to E](diagrams/ar-20.svg)
 
+<div style="break-before: page"></div>
+
 **Answer grid · AR**
 
 | Q | | | | | | ⚑ | Q | | | | | | ⚑ |
@@ -360,7 +368,7 @@ Time taken: ______ min Score in 12 min: ______ / 20 After finishing untimed: ___
 
 ## Set 4 · Writing: your choice of form ⏱ 25 min
 
-> **2-minute refresher.** Plan **4** · write **17** · check **4**. The marker rewards an **original angle**, a clear **shape**, **precise words**, a sense of **audience**, and **accurate spelling**. Stop planning at 4 minutes, even mid-thought. Leave the last 4 minutes for checking: circle 3 words you are unsure how to spell and try them two ways in the margin.
+> **2-minute refresher.** Plan **3** · write **18** · check **4**. The marker rewards an **original angle**, a clear **shape**, **precise words**, a sense of **audience**, and **accurate spelling**. Stop planning at 3 minutes, even mid-thought. Leave the last 4 minutes for checking: circle 3 words you are unsure how to spell and try them two ways in the margin.
 
 ![Picture prompt: at an agricultural show, a giant pumpkin with entry tag No. 14 bulges over the tray of a wheelbarrow with a squashed tyre; a first-prize rosette lies face up in the sawdust beside the barrow; behind it, smaller pumpkins sit on a table under a GIANT VEGETABLES sign and bunting](diagrams/stimulus-pumpkin-barrow-large.svg)
 
@@ -377,14 +385,16 @@ Time taken: ______ min Score in 12 min: ______ / 20 After finishing untimed: ___
 
 **Choose the form whose *ending* you can already see.** Then pick an angle most people won't: the obvious story is "I won the prize". Why is the ribbon **lying on the ground**? Decide in 60 seconds and don't change your mind.
 
-**Plan (4 min).** My form: ______________ My angle: ________________________________________
+**3-minute plan box** *(includes the 1-minute form choice)*
+My form: ______________ My angle: ________________________________________
 Audience: ______________ The one idea or feeling I want the reader left with: ______________________
 
 | Opening | Middle 1 | Middle 2 / turning point | Ending (echo the opening?) |
 |---|---|---|---|
 | | | | |
+| | | | |
 
-**Write (17 min).** Aim for **250–350 words**. Paragraph each time the time, place, speaker, focus or argument changes.
+**Write (18 min).** Aim for **250–350 words**. Paragraph each time the time, place, speaker, focus or argument changes.
 
 <!-- lines:28 -->
 
@@ -399,19 +409,18 @@ Audience: ______________ The one idea or feeling I want the reader left with: __
 
 ---
 
-## After the sets · Error log ⏱ ~4 min
-*Mark the sets with your tutor. For every wrong answer, decide **why** it was wrong and tally it here. The biggest row is your Session 8 target.*
+## After the sets · Error Log ⏱ ~4 min
+*Mark the sets with your tutor. **Log every wrong answer on your Error Log (GATE-S01-EL)** with its trap code and the one thing you missed. Then tally the codes here: the biggest row is your Session 8 target.*
 
-| Why I lost the mark | Reading | QR | AR | Total |
+| Trap code | Reading | QR | AR | Total |
 |---|---|---|---|---|
-| **Opposite** / **too extreme** | | | | |
-| **True but irrelevant** / **not in the text** / **wrong part** | | | | |
-| **Partial calculation** (stopped a step early) / **wrong order** | | | | |
-| **Wrong unit** or place-value slip | | | | |
-| **One rule only** (AR) / mirror mistaken for a turn | | | | |
-| **Misread the question** (missed NOT, *largest*, *best*) | | | | |
-| **Grid slip** (right answer, wrong line) | | | | |
-| **Ran out of time** / guessed | | | | |
+| **OPP** opposite · **EXT** too extreme | | | | |
+| **TBI** true but irrelevant · **NIT** not in the text · **WP** wrong part | | | | |
+| **MQ** misread the question (*NOT, least, best*) · **VOC** did not know a word | | | | |
+| **PC** partial calculation · **ORD** wrong order | | | | |
+| **UNIT** wrong unit or place-value slip | | | | |
+| **1R** one rule only · **MIR** mirror mistaken for a turn | | | | |
+| **TIME** ran out of time or guessed · **GRID** wrong line on the grid | | | | |
 
 My biggest trap today: ________________________ One thing I will do differently in Session 8: ________________________________
 
@@ -422,64 +431,81 @@ My biggest trap today: ________________________ One thing I will do differently 
 - [ ] I flagged slow items, came back to them, and never left a blank.
 - [ ] I checked my grid every 5 items.
 - [ ] I chose a writing form in about a minute and finished in 25.
+- [ ] I logged every wrong answer on my Error Log with a trap code.
 
 **My pace today:** Reading ______ items in 20 min · QR ______ in 20 min · AR ______ in 12 min. The set that felt most rushed: ________________
 
 ---
 
 ## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
-*This session's 15 words: sky and desert words from the texts. Tricky letter strings to watch: **-ous** (luminous), **-escent** with **sc** (incandescent), **-oid / -ite** (meteoroid, meteorite: the **o** after *meteor* in meteoroid), **-ise** (vaporise, Australian spelling), **-ity** (velocity), **ject** (trajectory), **frag** (fragment), the soft **c** in **cel** (celestial), and **-rr-** in extraterrestrial and terrain.*
+*This session's list: **8 Tier 2 words** from today's texts (useful in any subject), **4 question words** that appear in test questions, and **3 of your own words** from your Error Log. Tricky parts to watch: **-ate** (desol**ate**), **-ous** (lumin**ous**), **-anse** not -ance (exp**anse**), **frag** + **ment**, **pre** + **serve**, **ject** (tra**ject**ory), double **f** (e**ff**ect) and double **g** (su**gg**est), double **p** (su**pp**ort), **au** and **-ious** (c**au**t**ious**).*
+
+**Tier 2 words** *(all from Texts 1–3)*
 
 | # | Word | Root/origin | Meaning | Use it in a sentence |
 |---|---|---|---|---|
-| 1 | **luminous** | Latin *lumen*, light | giving off or reflecting bright light | The fireball turned the sky a **luminous** white. |
-| 2 | **incandescent** | Latin *in-* + *candescere*, to begin to glow white | glowing because it is extremely hot; dazzlingly bright | An **incandescent** ball streaked across the sky. |
-| 3 | **desolate** | Latin *de-* + *solus*, alone | empty, bleak and lonely | At night the **desolate** plain seemed to go on forever. |
-| 4 | **arid** | Latin *aridus*, dry | having very little rain; very dry | The **arid** Nullarbor gets too little rain for trees. |
-| 5 | **expanse** | Latin *expandere*, to spread out | a wide, open area of land, sea or sky | A flat **expanse** of saltbush stretched in every direction. |
-| 6 | **terrain** | Latin *terra*, earth | land, especially its shape and surface | The limestone **terrain** is pale, flat and stony. |
-| 7 | **meteoroid** | Greek *meteōros*, high in the air + *-oid*, like | a lump of rock or metal travelling through space | A **meteoroid** becomes a meteor when it enters the atmosphere. |
-| 8 | **meteorite** | Greek *meteōros* + *-ite*, a stone | a piece of rock or metal from space that reaches the ground | The search team found a small black **meteorite**. |
-| 9 | **vaporise** | Latin *vapor*, steam | to turn into a gas | Most meteoroids **vaporise** high above the ground. |
-| 10 | **velocity** | Latin *velox*, swift | speed in a particular direction | Meteoroids arrive at a **velocity** of many kilometres per second. |
-| 11 | **trajectory** | Latin *trans*, across + *jacere*, to throw | the path an object follows as it moves | The cameras recorded the fireball's whole **trajectory**. |
-| 12 | **triangulate** | Latin *tri-*, three + *angulus*, corner | to find a position from the directions seen from two known places | Two cameras allowed scientists to **triangulate** the fireball. |
-| 13 | **fragment** | Latin *frangere*, to break | a small piece broken off something | Only one **fragment** of the meteoroid survived the fall. |
-| 14 | **celestial** | Latin *caelum*, sky, heaven | of the sky or outer space | Stars, planets and meteors are **celestial** objects. |
-| 15 | **extraterrestrial** | Latin *extra*, outside + *terra*, earth | coming from beyond the Earth | A meteorite is an **extraterrestrial** rock you can hold. |
+| 1 | **desolate** | Latin *de-* + *solus*, alone | empty, bleak and lonely | At night the **desolate** plain seemed to go on forever. |
+| 2 | **luminous** | Latin *lumen*, light | giving off or reflecting bright light; glowing | The fireball left a **luminous** streak across the sky. |
+| 3 | **startled** | Old English *steartlian*, to rush, to stumble | suddenly surprised and alarmed | A **startled** kangaroo froze beside the fuel tanks. |
+| 4 | **expanse** | Latin *expandere*, to spread out | a wide, open area of land, sea or sky | A flat **expanse** of saltbush stretched in every direction. |
+| 5 | **arid** | Latin *aridus*, dry | having very little rain; very dry | Few trees can survive in such **arid** country. |
+| 6 | **fragment** | Latin *frangere*, to break | a small piece broken off something | The searchers found one **fragment** no bigger than a walnut. |
+| 7 | **preserve** | Latin *prae*, before + *servare*, to keep | to keep something safe from damage or decay | The dry climate helps to **preserve** meteorites for thousands of years. |
+| 8 | **trajectory** | Latin *trans*, across + *jacere*, to throw | the path an object follows as it moves | Two cameras recorded the fireball's **trajectory**. |
+
+**Question words** *(you meet these in test questions)*
+
+| # | Word | Root/origin | Meaning | Use it in a sentence |
+|---|---|---|---|---|
+| 9 | **effect** | Latin *ex-* + *facere*, to make | the result something produces, e.g. in the reader's mind | The **effect** of the silence is to make the fireball seem eerie. |
+| 10 | **suggest** | Latin *suggerere*, to bring up | to show an idea without stating it directly | Holding the broom like a rifle **suggests** that Pop is on guard. |
+| 11 | **support** | Latin *sub*, from below + *portare*, to carry | to give evidence that helps to prove a claim | Which two details best **support** the writer's claim? |
+| 12 | **cautious** | Latin *cavere*, to take care | careful not to claim more than you can prove | *Thought to be* is a **cautious** phrase: the writer avoids claiming certainty. |
+
+**My words** *(copy from your Error Log: words you misspelt or did not know)*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
 
 ### Cloze passage
-Fill each gap with a word from the list. Use each word only once. **Challenge:** cover the word bank and try without it first.
+Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover the word bank and try without it first.
 
-> **Word bank:** arid · fragment · trajectory · luminous · vaporise · expanse · extraterrestrial · triangulate · velocity · celestial · terrain · meteorite
+> **Word bank:** support · fragment · arid · cautious · luminous · preserve · expanse · effect · startled · trajectory · suggest · desolate
 >
-> On clear nights, the sky above the (1) __________ inland is crowded with stars, because there is so little moisture or dust to hide them. Watching this (2) __________ display, you may see a sudden (3) __________ streak: a meteor. It is travelling at an enormous (4) __________, and most of it will (5) __________ in seconds. Occasionally a larger rock survives. Cameras on the ground record its (6) __________, and scientists use two or more cameras to (7) __________ where it was. Then the hunt begins. Searchers walk in lines across a huge (8) __________ of flat, stony ground, looking for one dark (9) __________ no bigger than a golf ball. On pale limestone (10) __________ it is easier to spot. If they find it, they hold a genuine (11) __________, a piece of (12) __________ material that may be older than any rock on Earth.
+> Imagine joining a meteorite search team. For days you walk in a line across a vast (1) __________ of pale limestone, a land so (2) __________ that only low saltbush survives. At night the camp feels (3) __________: no lights, no traffic, no trees. Then a (4) __________ streak flashes overhead, and everyone around the fire is (5) __________ into silence. Next morning the scientists explain that their cameras recorded the fireball's (6) __________, so they know roughly where any pieces fell. The dry climate will (7) __________ the stones, they say, so there is no need to panic. On the fourth day someone finds a dark (8) __________ the size of a walnut. Back at school you write a report. "What (9) __________ did the find have on the team?" your teacher asks. "Their grins (10) __________ they were thrilled," you reply. "Which details (11) __________ that?" she asks. You decide to be (12) __________: "Most of them grinned. I can't be sure what everyone felt."
 
-### Look · Say · Cover · Write · Check
-| Word | Write it | ✓ | Write it again | ✓ |
-|---|---|---|---|---|
-| luminous | | | | |
-| incandescent | | | | |
-| desolate | | | | |
-| arid | | | | |
-| expanse | | | | |
-| terrain | | | | |
-| meteoroid | | | | |
-| meteorite | | | | |
-| vaporise | | | | |
-| velocity | | | | |
-| trajectory | | | | |
-| triangulate | | | | |
-| fragment | | | | |
-| celestial | | | | |
-| extraterrestrial | | | | |
+<div style="break-before: page"></div>
+
+### Say it → Cover → Write from memory → Check → Fix
+*Say the word in parts. Cover it. Write it **from memory**. Uncover and check letter by letter. If it is wrong, circle the tricky part, cover it again and make attempt 2. Never copy letter by letter.*
+
+| Word | Say it in parts | Attempt 1 (from memory) | ✓ or fix | Attempt 2 (from memory) | ✓ |
+|---|---|---|---|---|---|
+| desolate | des·o·late | | | | |
+| luminous | lu·mi·nous | | | | |
+| startled | star·tled | | | | |
+| expanse | ex·panse | | | | |
+| arid | ar·id | | | | |
+| fragment | frag·ment | | | | |
+| preserve | pre·serve | | | | |
+| trajectory | tra·jec·to·ry | | | | |
+| effect | ef·fect | | | | |
+| suggest | sug·gest | | | | |
+| support | sup·port | | | | |
+| cautious | cau·tious | | | | |
+| *(my word 13)* | | | | | |
+| *(my word 14)* | | | | | |
+| *(my word 15)* | | | | | |
 
 ---
 
 ## ⚡ Fast-finisher bank ⏱ ~35 min
-*Graded ⭐⭐ → ⭐⭐⭐⭐. Use it for spare minutes, or as a second timed round. Time targets in brackets.*
+*Graded ⭐⭐ → ⭐⭐⭐⭐. Use it for spare minutes or as a second timed round. Time targets in brackets. Log any wrong answer on your Error Log.*
 
-### Quantitative Reasoning
+### Quantitative Reasoning bank
 **X1.** ⭐⭐ (30 s) 0.45 × 40 = ________
 
 **X2.** ⭐⭐⭐ (45 s) A meteoroid travels at 15 km per second. How far does it travel in 4.2 seconds? ________ km
@@ -488,44 +514,67 @@ Fill each gap with a word from the list. Use each word only once. **Challenge:**
 
 <!-- work:2 -->
 
-**X4.** ⭐⭐⭐⭐ (1 min 30 s) Exactly one of Ava, Ben and Cara saw the fireball first. Ava says, "Ben didn't." Ben says, "Cara did." Cara says, "Ben is lying." Exactly **one** of the three statements is true. Who saw it first?
+**X4.** ⭐⭐⭐ (1 min) A bag holds 40 counters. ⅜ of them are dark and the rest are light. How many **more** light counters than dark ones are there?
+**A** 10 · **B** 15 · **C** 25 · **D** 2 · **E** 40
+
+**X5.** ⭐⭐⭐ (1 min) A pattern adds the same number each time. Its 5th term is 23 and its 9th term is 39. What is its **1st** term?
+**A** 3 · **B** 11 · **C** 7 · **D** 4 · **E** 19
+
+**X6.** ⭐⭐⭐ (1 min 15 s) A \$120 tent is reduced by 25%. A week later the **sale** price is increased by 25%. What is the new price?
+**A** \$120 · **B** \$90 · **C** \$150 · **D** \$22.50 · **E** \$112.50
+
+**X7.** ⭐⭐⭐⭐ (1 min 30 s) A water tank is a rectangular prism 1.2 m long, 0.8 m wide and 0.5 m deep. It is half full. How many litres must be added to fill it? *(1 m³ = 1 000 L)*
+**A** 480 L · **B** 240 L · **C** 24 L · **D** 2 400 L · **E** 120 L
+
+<!-- work:2 -->
+
+**X8.** ⭐⭐⭐⭐ (1 min 30 s) Exactly one of Ava, Ben and Cara saw the fireball first. Ava says, "Ben didn't." Ben says, "Cara did." Cara says, "Ben is lying." Exactly **one** of the three statements is true. Who saw it first?
 **A** Ava · **B** Ben · **C** Cara · **D** either Ava or Cara · **E** it cannot be worked out
 
 <!-- work:3 -->
 
-**X5.** ⭐⭐⭐⭐ (1 min 30 s) A chocolate block is 2 squares tall and 3 squares wide. How many rectangles of **any** size can be traced along its lines? *(Squares count as rectangles.)*
+**X9.** ⭐⭐⭐⭐ (1 min 30 s) Four searchers stand in a line. Jo must stand at one **end**. How many different orders are possible?
+**A** 12 · **B** 24 · **C** 6 · **D** 18 · **E** 8
+
+<!-- work:2 -->
+
+**X10.** ⭐⭐⭐⭐ (1 min 30 s) A chocolate block is 2 squares tall and 3 squares wide. How many rectangles of **any** size can be traced along its lines? *(Squares count as rectangles.)*
 **A** 6 · **B** 12 · **C** 15 · **D** 18 · **E** 24
 
 <!-- work:3 -->
 
-**X6.** ⭐⭐⭐⭐ Investigation: *counting thunder.* Many people use the rule "divide the seconds by 3 to get the distance in kilometres". Using sound ≈ 340 m/s, explain where the rule comes from and how accurate it is. Then use it on Mia's 211 seconds. Why might a fireball's boom take longer to arrive than its distance along the ground suggests? *(Hint: Text 3 says how high meteors glow.)*
+### Abstract Reasoning bank
+*Same routine every time: Cover → Name → Sketch → Match. Note the rule in the margin.*
 
-<!-- work:6 -->
+**X11.** ⭐⭐⭐ (40 s) *Which option completes the grid?* ![Extension X11: a three by three grid of groups of shapes, options A to E](diagrams/ar-x4.svg)
 
-### Abstract Reasoning
-**X7.** ⭐⭐⭐ (45 s) *Which option completes the grid? (dots in both boxes cancel)* ![Extension X7: a three by three grid of dot patterns, options A to E](diagrams/ar-x1.svg)
+**X12.** ⭐⭐⭐ (40 s) *Which is the odd one out?* ![Extension X12: five shapes with dots inside, A to E](diagrams/ar-x5.svg)
 
-**X8.** ⭐⭐⭐⭐ (50 s) *What comes next? (three rules at different speeds)* ![Extension X8: shapes that grow and change shading, then a question mark, options A to E](diagrams/ar-x2.svg)
+**X13.** ⭐⭐⭐ (40 s) *Which option is the figure turned 90° anticlockwise?* ![Extension X13: an L-shape with a dot and a small square, then options A to E](diagrams/ar-x8.svg)
 
-**X9.** ⭐⭐⭐⭐ (50 s) *Complete the analogy. (two changes)* ![Extension X9: a flag with a triangle changes, as an L-shape with a circle changes to a question mark, options A to E](diagrams/ar-x3.svg)
+**X14.** ⭐⭐⭐ (45 s) *Which option completes the grid? (dots in both boxes cancel)* ![Extension X14: a three by three grid of dot patterns, options A to E](diagrams/ar-x1.svg)
 
-### Reading and writing
+**X15.** ⭐⭐⭐⭐ (50 s) *What comes next? (three rules at different speeds)* ![Extension X15: shapes that grow and change shading, then a question mark, options A to E](diagrams/ar-x2.svg)
+
+**X16.** ⭐⭐⭐⭐ (50 s) *Complete the analogy. (two changes)* ![Extension X16: a flag with a triangle changes, as an L-shape with a circle changes to a question mark, options A to E](diagrams/ar-x3.svg)
+
+**X17.** ⭐⭐⭐⭐ (50 s) *Complete the analogy. (two changes)* ![Extension X17: an arrow with dots underneath changes, as a flag with one dot changes to a question mark, options A to E](diagrams/ar-x7.svg)
+
+**X18.** ⭐⭐⭐⭐ (55 s) *What comes next? (three rules)* ![Extension X18: a dot and a ring moving round the border and an arrow turning in the centre, then a question mark, options A to E](diagrams/ar-x6.svg)
+
+### Timed reading set ⏱ 4 min
 > ### Text 4 · Search log, day 3
 > *(An imagined entry by a volunteer on a meteorite search.)*
 > Seven of us, five metres apart, walking a line across the limestone in the heat. The scientists say the stone should be somewhere in a strip two kilometres long and a few hundred metres wide. That sounds small until you walk it. Every dark pebble makes your heart jump. Most are just ironstone, or a lump of old rubber from a truck tyre, or once, embarrassingly, my own shadow's head. At 3:40 pm Jo stopped and raised her hand without a word. We all knew what that meant. It sat in a shallow hollow, black and glossy as burnt toffee, the size of a walnut. Nobody touched it. We just stood around it in the silence, seven grown adults, grinning like children.
 
-**X10.** ⭐⭐⭐ Explain the simile "black and glossy as burnt toffee". Why is it effective here?
+**X19.** ⭐⭐ (45 s) The simile "black and glossy as burnt toffee" mainly helps the reader to
+**A** taste the stone · **B** feel how hot the day was · **C** picture the stone's dark, shiny surface through a familiar image · **D** understand what the stone is made of · **E** see that the stone is soft
 
-<!-- lines:3 -->
+**X20.** ⭐⭐⭐ (45 s) Which detail **best** shows how hard the search is?
+**A** "Seven of us, five metres apart" · **B** "That sounds small until you walk it." · **C** "Nobody touched it." · **D** "At 3:40 pm Jo stopped" · **E** "the size of a walnut"
 
-**X11.** ⭐⭐⭐ Find **two** details that show how hard the search is, and one that shows how the searchers feel at the end.
+**X21.** ⭐⭐⭐ (45 s) "seven grown adults, grinning like children" suggests that the searchers feel
+**A** embarrassed by their mistakes · **B** tired and ready to go home · **C** nervous about touching the stone · **D** pure, unguarded delight · **E** proud of being better than the scientists
 
-<!-- lines:4 -->
-
-**X12.** ⭐⭐⭐⭐ *(compare the texts)* Text 1 ends with the plain "keeping a secret". How does Text 4 continue that idea? Refer to both texts and to one fact from Text 3.
-
-<!-- lines:5 -->
-
-**X13.** ⭐⭐⭐⭐ Extended task (~12 min). Write a 150-word **news report** for a Year 5 audience about the night of the fireball at Bluebush Roadhouse. Include a headline, the 5 Ws (who, what, when, where, why), a quotation from a witness, and an explanation of how scientists will find the meteorite. Use at least four words from this session's list.
-
-<!-- lines:14 -->
+**X22.** ⭐⭐⭐⭐ (1 min) Text 1 ends with the plain "keeping a secret". Which statement best links Text 4 to that idea?
+**A** Text 4 shows that the plain has no secrets at all. · **B** Text 4 explains how the cameras work. · **C** Text 4 proves that Pop was wrong. · **D** Text 4 is set at Bluebush Roadhouse. · **E** Text 4 shows a "secret" being found: a stone that the limestone had kept hidden.
