@@ -23,7 +23,11 @@
 > At dawn the ranger checked the rain gauge, frowned, and turned the sign at the start of the walking track to **CLOSED**. She phoned the camp kitchen to cancel the morning walk.
 
 a) Which statement is an **inference** (it is suggested, but not stated)? Circle one.
-**A** The ranger checked the rain gauge at dawn. · **B** The track had been closed all week. · **C** The ranger thought heavy rain had made the track unsafe. · **D** The ranger always closes the track when it rains. · **E** The ranger was pleased about the rain.
+**A** The ranger checked the rain gauge at dawn.
+**B** The track had been closed all week.
+**C** The ranger thought heavy rain had made the track unsafe.
+**D** The ranger always closes the track when it rains.
+**E** The ranger was pleased about the rain.
 
 b) Write the trap code for option **B** ______ and option **D** ______
 
@@ -59,7 +63,12 @@ b) The footy was stuck high in the gum tree. The ladder was too short. Sam fetch
 
 **Purpose** = *why* the writer wrote it (or included a detail): *inform · explain · persuade · criticise · mock · warn · reflect · commemorate*. **Tone** = the writer's *attitude*, shown by word choice: a *bold, visionary* project (admiring) · a *large* project (neutral) · a *reckless, extravagant* project (critical). Prove a tone with two or three words from the text.
 
-> **Think-aloud.** *In ¶5, **vindicated** most nearly means* **A** blamed · **B** proved right · **C** forgotten · **D** rewarded · **E** exhausted.
+> **Think-aloud.** *In ¶5, **vindicated** most nearly means*
+> **A** blamed
+> **B** proved right
+> **C** forgotten
+> **D** rewarded
+> **E** exhausted.
 > I cover the word: "It worked. O'Connor was ____, but he did not live to see it." The clue before is a cause: **"It worked."** The clue after, **"but he did not live to see it"**, says it was something good that he missed. I predict "proved right". *Blamed* is the opposite of "It worked" (**OPP**). *Forgotten*: ¶6 says a suburb carries his name (**OPP**). *Exhausted* is in ¶4, not here (**WP**). *Rewarded*: no reward is mentioned (**NIT**). Answer **B**.
 
 🌏 **Text 1** is a history information text (main text) · 📣 **Text 2** is an opinion column written in the style of a 1901 newspaper. Both are about the same pipeline.
@@ -68,34 +77,74 @@ b) The footy was stuck high in the gum tree. The ladder was too short. Sam fetch
 *Questions first (Session 1): skim these 10, underline the key word in each, then read the texts on the next pages. Circle the letter. Use the substitution test for every vocabulary item.*
 
 **1.** ⭐ ⏱ 30 s According to ¶2–3, why were pumping stations needed?
-**A** The pipes were too narrow for the water. · **B** Steam was needed to clean the water. · **C** Kalgoorlie is higher than the dam, so the water had to be pushed uphill. · **D** The Romans had used them in their aqueducts. · **E** The Helena River flowed too slowly.
+**A** The pipes were too narrow for the water.
+**B** Steam was needed to clean the water.
+**C** Kalgoorlie is higher than the dam, so the water had to be pushed uphill.
+**D** The Romans had used them in their aqueducts.
+**E** The Helena River flowed too slowly.
 
 **2.** ⭐⭐ ⏱ 45 s In ¶2, "Premier John Forrest's government **backed** the plan". *Backed* most nearly means
-**A** reversed · **B** delayed · **C** redesigned · **D** supported · **E** copied
+**A** reversed
+**B** delayed
+**C** redesigned
+**D** supported
+**E** copied
 
 **3.** ⭐⭐ ⏱ 45 s In ¶3, *unprecedented* most nearly means
-**A** very expensive · **B** never done before on that scale · **C** dangerous · **D** unpopular · **E** carefully planned
+**A** very expensive
+**B** never done before on that scale
+**C** dangerous
+**D** unpopular
+**E** carefully planned
 
 **4.** ⭐⭐ ⏱ 1 min Why does the writer mention Roman aqueducts in ¶2?
-**A** to show, by contrast, how much harder O'Connor's task was · **B** to prove that O'Connor copied a Roman design · **C** to explain how water was stored at Mundaring · **D** to suggest the pipeline was not really new · **E** to show that the Romans also had gold rushes
+**A** to show, by contrast, how much harder O'Connor's task was
+**B** to prove that O'Connor copied a Roman design
+**C** to explain how water was stored at Mundaring
+**D** to suggest the pipeline was not really new
+**E** to show that the Romans also had gold rushes
 
 **5.** ⭐⭐⭐ ⏱ 1 min Which best describes the writer's tone towards O'Connor in ¶4–5?
-**A** critical · **B** objective and uninterested · **C** sarcastic · **D** hopeful · **E** sympathetic and admiring
+**A** critical
+**B** objective and uninterested
+**C** sarcastic
+**D** hopeful
+**E** sympathetic and admiring
 
 **6.** ⭐⭐⭐ ⏱ 1 min The writer ends Text 1 with a question (¶6) mainly to
-**A** test whether the reader remembers the facts · **B** criticise Premier Forrest · **C** make the reader reflect on how people with bold ideas are treated · **D** argue that the pipeline should never have been built · **E** suggest that O'Connor's ideas were proved wrong
+**A** test whether the reader remembers the facts
+**B** criticise Premier Forrest
+**C** make the reader reflect on how people with bold ideas are treated
+**D** argue that the pipeline should never have been built
+**E** suggest that O'Connor's ideas were proved wrong
 
 **7.** ⭐⭐ ⏱ 45 s In Text 2, "then **sink** more wells". *Sink* most nearly means
-**A** dig · **B** drown · **C** lower slowly into water · **D** fill in · **E** give up on
+**A** dig
+**B** drown
+**C** lower slowly into water
+**D** fill in
+**E** give up on
 
 **8.** ⭐⭐ ⏱ 45 s The tone of Text 2 is best described as
-**A** cautious · **B** sarcastic and scornful · **C** sympathetic · **D** objective · **E** nostalgic
+**A** cautious
+**B** sarcastic and scornful
+**C** sympathetic
+**D** objective
+**E** nostalgic
 
 **9.** ⭐⭐⭐ ⏱ 1 min In Text 2, the writer says water is to be "persuaded to run uphill" mainly to
-**A** explain how the pumps work · **B** praise the engineers for their cleverness · **C** inform readers about the length of the pipe · **D** show that the writer has studied engineering · **E** make the scheme sound ridiculous, as if water could be talked into it
+**A** explain how the pumps work
+**B** praise the engineers for their cleverness
+**C** inform readers about the length of the pipe
+**D** show that the writer has studied engineering
+**E** make the scheme sound ridiculous, as if water could be talked into it
 
 **10.** ⭐⭐⭐ ⏱ 1 min *(both texts)* Which prediction in Text 2 does Text 1 show to be **wrong**?
-**A** that the scheme would cost a lot of money · **B** that gold does not last for ever · **C** that people would criticise the Engineer-in-Chief · **D** that the water might never arrive · **E** that the pipe would be about 330 miles long
+**A** that the scheme would cost a lot of money
+**B** that gold does not last for ever
+**C** that people would criticise the Engineer-in-Chief
+**D** that the water might never arrive
+**E** that the pipe would be about 330 miles long
 
 Time taken: ______ min Score: ______ / 10
 
@@ -151,24 +200,48 @@ c) *infrastructure* ________________________ d) *precede* ______________________
 ### Practice: percentages ⭐ → ⭐⭐⭐
 
 **1.** ⭐ ⏱ 45 s Which is the **largest**?
-**A** 0.6 · **B** 62% · **C** 3⁄5 · **D** 5⁄8 · **E** 0.059
+**A** 0.6
+**B** 62%
+**C** 3⁄5
+**D** 5⁄8
+**E** 0.059
 
 **2.** ⭐⭐ ⏱ 45 s A \$120 pair of running shoes is reduced by 15%. What is the sale price?
-**A** \$102 · **B** \$105 · **C** \$18 · **D** \$138 · **E** \$100
+**A** \$102
+**B** \$105
+**C** \$18
+**D** \$138
+**E** \$100
 
 **3.** ⭐⭐ ⏱ 1 min A town's population grows from 2 500 to 3 000. What is the percentage increase?
-**A** 16⅔% · **B** 25% · **C** 20% · **D** 500% · **E** 120%
+**A** 16⅔%
+**B** 25%
+**C** 20%
+**D** 500%
+**E** 120%
 
 **4.** ⭐⭐ ⏱ 1 min A \$60 lamp's price rises by 20%. Later the new price falls by 20%. What is the final price?
-**A** \$60 · **B** \$57.60 · **C** \$48 · **D** \$72 · **E** \$56
+**A** \$60
+**B** \$57.60
+**C** \$48
+**D** \$72
+**E** \$56
 
 **5.** ⭐⭐⭐ ⏱ 1 min After a 30% discount, a bike costs \$210. What was the original price? *(Work backwards: \$210 is what percentage of the original?)*
-**A** \$240 · **B** \$273 · **C** \$630 · **D** \$300 · **E** \$280
+**A** \$240
+**B** \$273
+**C** \$630
+**D** \$300
+**E** \$280
 
 <!-- work:2 -->
 
 **6.** ⭐⭐⭐ ⏱ 1 min 30 s In a survey of 240 students, 45% chose cricket as their favourite sport, ⅓ chose football and the rest chose basketball. How many **more** students chose cricket than basketball?
-**A** 28 · **B** 108 · **C** 52 · **D** 80 · **E** 56
+**A** 28
+**B** 108
+**C** 52
+**D** 80
+**E** 56
 
 <!-- work:3 -->
 
@@ -176,28 +249,56 @@ c) *infrastructure* ________________________ d) *precede* ______________________
 *Number sense, order of operations, place value, working backwards, time.*
 
 **7.** ⏱ 30 s 72 ÷ (4 + 2) × 3 − 6 =
-**A** 18 · **B** 30 · **C** 36 · **D** 54 · **E** 12
+**A** 18
+**B** 30
+**C** 36
+**D** 54
+**E** 12
 
 **8.** ⏱ 30 s Which number is **10 thousandths** more than 4.395?
-**A** 4.396 · **B** 4.495 · **C** 4.305 · **D** 4.3105 · **E** 4.405
+**A** 4.396
+**B** 4.495
+**C** 4.305
+**D** 4.3105
+**E** 4.405
 
 **9.** ⏱ 1 min Jai gives away ⅓ of his footy cards, then buys 15 more. He now has 63. How many did he start with?
-**A** 72 · **B** 48 · **C** 144 · **D** 78 · **E** 96
+**A** 72
+**B** 48
+**C** 144
+**D** 78
+**E** 96
 
 **10.** ⏱ 1 min How many of these numbers are divisible by **12**? 135 · 248 · 372 · 410 · 516 · 624
-**A** 1 · **B** 2 · **C** 3 · **D** 4 · **E** 6
+**A** 1
+**B** 2
+**C** 3
+**D** 4
+**E** 6
 
 **11.** ⏱ 1 min Four consecutive **even** numbers add up to 156. What is the smallest of them?
-**A** 36 · **B** 39 · **C** 42 · **D** 38 · **E** 37.5
+**A** 36
+**B** 39
+**C** 42
+**D** 38
+**E** 37.5
 
 **12.** ⏱ 1 min A train trip from Kalgoorlie to Perth takes 6 h 50 min (made-up time). The train arrives at 3:25 pm. When did it leave?
-**A** 9:15 am · **B** 10:15 pm · **C** 9:35 am · **D** 8:35 pm · **E** 8:35 am
+**A** 9:15 am
+**B** 10:15 pm
+**C** 9:35 am
+**D** 8:35 pm
+**E** 8:35 am
 
 <!-- work:3 -->
 
 ### 🔗 Connections: the pipeline in numbers ⏱ 1 min 30 s
 **13.** Text 1 says "more than 60 000" pipes, each about 8.5 m long, and a pipeline "roughly 530 kilometres long". Exactly 60 000 pipes laid end to end would cover about what **percentage** of 530 km?
-**A** 9.6% · **B** 104% · **C** 96% · **D** 51% · **E** 4%
+**A** 9.6%
+**B** 104%
+**C** 96%
+**D** 51%
+**E** 4%
 
 <!-- work:2 -->
 
@@ -268,28 +369,60 @@ Rule note: ______________________________________
 > When O'Connor arrived in Western Australia in 1891, the colony had no safe harbour for large ships close to Perth. A bar of rock and sand stretched across the mouth of the Swan River at Fremantle, so big ships had to anchor in open water while cargo and passengers were carried ashore in small boats: slow, costly and, in winter storms, dangerous. Some engineers had judged the bar too **formidable** to remove and suggested building a harbour elsewhere. O'Connor disagreed. He proposed blasting and dredging away the bar and building long stone breakwaters to shelter a harbour inside the river mouth itself. Fremantle's Inner Harbour opened in 1897, and it remains one of Western Australia's busiest ports.
 
 **E1.** ⏱ 45 s In Text 3, *formidable* most nearly means
-**A** beautiful · **B** ancient · **C** difficult to overcome · **D** easy to see · **E** made of rock
+**A** beautiful
+**B** ancient
+**C** difficult to overcome
+**D** easy to see
+**E** made of rock
 
 **E2.** ⏱ 45 s Before the Inner Harbour opened, why did large ships anchor in open water?
-**A** A bar of rock and sand blocked the river mouth. · **B** Small boats were cheaper. · **C** The river was too far from Perth. · **D** Winter storms had destroyed the old harbour. · **E** O'Connor had not yet arrived.
+**A** A bar of rock and sand blocked the river mouth.
+**B** Small boats were cheaper.
+**C** The river was too far from Perth.
+**D** Winter storms had destroyed the old harbour.
+**E** O'Connor had not yet arrived.
 
 **E3.** ⏱ 1 min The sentence "O'Connor disagreed." is very short mainly to
-**A** show that O'Connor was rude · **B** suggest the writer is unsure of the facts · **C** explain how the bar was removed · **D** criticise the other engineers · **E** emphasise the turning point where O'Connor goes against expert opinion
+**A** show that O'Connor was rude
+**B** suggest the writer is unsure of the facts
+**C** explain how the bar was removed
+**D** criticise the other engineers
+**E** emphasise the turning point where O'Connor goes against expert opinion
 
 **E4.** ⏱ 1 min Which idea is found in **both** Text 1 and Text 3?
-**A** O'Connor's projects were completed after his death. · **B** O'Connor proposed bold solutions that others doubted. · **C** O'Connor worked mainly on harbours. · **D** O'Connor was criticised in Parliament for the harbour. · **E** Ships carried water to the goldfields.
+**A** O'Connor's projects were completed after his death.
+**B** O'Connor proposed bold solutions that others doubted.
+**C** O'Connor worked mainly on harbours.
+**D** O'Connor was criticised in Parliament for the harbour.
+**E** Ships carried water to the goldfields.
 
 **E5.** ⏱ 45 s What is 37.5% of 480?
-**A** 18 · **B** 120 · **C** 192 · **D** 180 · **E** 48
+**A** 18
+**B** 120
+**C** 192
+**D** 180
+**E** 48
 
 **E6.** ⏱ 45 s Which of these is **not** equal to ⅝?
-**A** 0.625 · **B** 62.5% · **C** 0.58 · **D** 15⁄24 · **E** 25⁄40
+**A** 0.625
+**B** 62.5%
+**C** 0.58
+**D** 15⁄24
+**E** 25⁄40
 
 **E7.** ⏱ 1 min The price of petrol rises from \$1.80 to \$2.07 a litre. What is the percentage increase?
-**A** 15% · **B** 27% · **C** 13% · **D** 12% · **E** 85%
+**A** 15%
+**B** 27%
+**C** 13%
+**D** 12%
+**E** 85%
 
 **E8.** ⏱ 1 min 15 s Leah spent 40% of her savings on a bike, then \$30 on a helmet. She had \$150 left. How much did she have at the start?
-**A** \$180 · **B** \$252 · **C** \$375 · **D** \$300 · **E** \$280
+**A** \$180
+**B** \$252
+**C** \$375
+**D** \$300
+**E** \$280
 
 <!-- work:2 -->
 
@@ -353,12 +486,20 @@ Time taken: ______ min Score: ______ / 12 Questions flagged: ______
 *Beyond GATE level: QR and AR only.*
 
 **G1.** ⭐⭐⭐⭐ ⏱ 1 min 30 s A \$250 skateboard is on sale in two shops. Shop A takes 40% off. Shop B takes 25% off, and then a further 20% off the reduced price. Which is true?
-**A** Both shops charge the same price · **B** Shop B is cheaper by \$12.50 · **C** Shop B is cheaper by \$25 · **D** Shop A is cheaper by \$12.50 · **E** Shop A is cheaper by \$25
+**A** Both shops charge the same price
+**B** Shop B is cheaper by \$12.50
+**C** Shop B is cheaper by \$25
+**D** Shop A is cheaper by \$12.50
+**E** Shop A is cheaper by \$25
 
 <!-- work:2 -->
 
 **G2.** ⭐⭐⭐⭐ ⏱ 1 min 30 s A rectangle's length is increased by 20% and its width is decreased by 20%. What happens to its area?
-**A** It stays the same. · **B** It decreases by 4%. · **C** It increases by 4%. · **D** It decreases by 20%. · **E** It decreases by 40%.
+**A** It stays the same.
+**B** It decreases by 4%.
+**C** It increases by 4%.
+**D** It decreases by 20%.
+**E** It decreases by 40%.
 
 <!-- work:2 -->
 
@@ -447,29 +588,57 @@ Fill each gap with a word from the list (1–12). Use each word once. **Challeng
 ### Quantitative Reasoning bank
 
 **X1.** ⭐⭐ (45 s) A farm water tank is full. Then ⅜ of the water is used. What **percentage** of the water is left?
-**A** 37.5% · **B** 60% · **C** 0.625% · **D** 35% · **E** 62.5%
+**A** 37.5%
+**B** 60%
+**C** 0.625%
+**D** 35%
+**E** 62.5%
 
 **X2.** ⭐⭐ (1 min) Which list is in order from **smallest to largest**?
-**A** 0.35, ⅜, ⅖, 41% · **B** ⅜, 0.35, 41%, ⅖ · **C** 0.35, ⅖, ⅜, 41% · **D** 41%, ⅖, ⅜, 0.35 · **E** ⅖, 0.35, ⅜, 41%
+**A** 0.35, ⅜, ⅖, 41%
+**B** ⅜, 0.35, 41%, ⅖
+**C** 0.35, ⅖, ⅜, 41%
+**D** 41%, ⅖, ⅜, 0.35
+**E** ⅖, 0.35, ⅜, 41%
 
 **X3.** ⭐⭐⭐ (1 min) A price of \$55 **includes** 10% GST. What was the price **before** GST was added?
-**A** \$49.50 · **B** \$50 · **C** \$45 · **D** \$60.50 · **E** \$5.50
+**A** \$49.50
+**B** \$50
+**C** \$45
+**D** \$60.50
+**E** \$5.50
 
 **X4.** ⭐⭐⭐ (1 min) A town's population falls by 10% one year, then rises by 10% the next. Overall, the population has
-**A** stayed the same · **B** risen by 1% · **C** fallen by 1% · **D** fallen by 10% · **E** risen by 20%
+**A** stayed the same
+**B** risen by 1%
+**C** fallen by 1%
+**D** fallen by 10%
+**E** risen by 20%
 
 **X5.** ⭐⭐⭐ (1 min) Ruby spends 25% of her money, then \$12 more. She has \$33 left. How much did she start with?
-**A** \$45 · **B** \$56.25 · **C** \$80 · **D** \$60 · **E** \$56
+**A** \$45
+**B** \$56.25
+**C** \$80
+**D** \$60
+**E** \$56
 
 <!-- work:2 -->
 
 **X6.** ⭐⭐⭐⭐ (1 min 30 s) At a school, 60% of the students are girls. 25% of the girls and 50% of the boys play in a footy team. What percentage of **all** the students play footy?
-**A** 37.5% · **B** 75% · **C** 30% · **D** 40% · **E** 35%
+**A** 37.5%
+**B** 75%
+**C** 30%
+**D** 40%
+**E** 35%
 
 <!-- work:2 -->
 
 **X7.** ⭐⭐⭐⭐ (1 min 30 s) A shop marks up the price it paid for a jacket by 50%. In a sale it takes 20% off that marked price, and still makes \$40 profit. How much did the shop pay for the jacket?
-**A** \$200 · **B** \$133.33 · **C** \$80 · **D** \$48 · **E** \$240
+**A** \$200
+**B** \$133.33
+**C** \$80
+**D** \$48
+**E** \$240
 
 <!-- work:3 -->
 
@@ -509,13 +678,29 @@ Fill each gap with a word from the list (1–12). Use each word once. **Challeng
 > Tonight I had a bath. A whole bath, Diary, all to myself, and nobody had to use the water after me.
 
 **X14.** (45 s) *Sceptical* most nearly means
-**A** excited · **B** angry · **C** doubtful · **D** frightened · **E** well-informed
+**A** excited
+**B** angry
+**C** doubtful
+**D** frightened
+**E** well-informed
 
 **X15.** (1 min) Why does Mother most likely cry?
-**A** She is upset by the heat and the crowd. · **B** She thinks the water will run out. · **C** Father has refused to believe in the water. · **D** The water brings relief, but also reminds her of the child the family lost to disease. · **E** She is sad that the speeches were so long.
+**A** She is upset by the heat and the crowd.
+**B** She thinks the water will run out.
+**C** Father has refused to believe in the water.
+**D** The water brings relief, but also reminds her of the child the family lost to disease.
+**E** She is sad that the speeches were so long.
 
 **X16.** (1 min) Father's long silence on the walk home most likely suggests that he
-**A** is tired after the long walk · **B** regrets his doubts and is saddened that O'Connor did not live to see the day · **C** is angry that the speeches went on too long · **D** still believes the water will run out · **E** wishes he had given a speech himself
+**A** is tired after the long walk
+**B** regrets his doubts and is saddened that O'Connor did not live to see the day
+**C** is angry that the speeches went on too long
+**D** still believes the water will run out
+**E** wishes he had given a speech himself
 
 **X17.** (1 min) *(Text 1 and Text 4)* The last paragraph suggests that before the pipeline
-**A** the family had never had a bath · **B** the girl was not allowed to have baths · **C** baths were only for special days · **D** Father always had the first bath · **E** fresh water was so scarce that bathwater was shared
+**A** the family had never had a bath
+**B** the girl was not allowed to have baths
+**C** baths were only for special days
+**D** Father always had the first bath
+**E** fresh water was so scarce that bathwater was shared

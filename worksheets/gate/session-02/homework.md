@@ -49,34 +49,74 @@ d) "Oh, *wonderful*, another delay," said Dad, as the train stopped again. Dad's
 *Circle the letter. No calculator. Use the margin for working. Questions 1, 7, 8 and 9 revise Session 1.*
 
 **1.** (45 s) Which is closest to 3 985 ÷ 21?
-**A** 19 · **B** 1 900 · **C** 190 · **D** 200 · **E** 180
+**A** 19
+**B** 1 900
+**C** 190
+**D** 200
+**E** 180
 
 **2.** (45 s) What is ⅜ as a percentage?
-**A** 37.5% · **B** 38% · **C** 3.8% · **D** 0.375% · **E** 62.5%
+**A** 37.5%
+**B** 38%
+**C** 3.8%
+**D** 0.375%
+**E** 62.5%
 
 **3.** (45 s) A \$45 shirt is reduced by 20%. What is the sale price?
-**A** \$9 · **B** \$25 · **C** \$43 · **D** \$54 · **E** \$36
+**A** \$9
+**B** \$25
+**C** \$43
+**D** \$54
+**E** \$36
 
 **4.** (45 s) Which is the **smallest**?
-**A** 0.09 · **B** 8% · **C** 1⁄10 · **D** 0.1 · **E** 11⁄100
+**A** 0.09
+**B** 8%
+**C** 1⁄10
+**D** 0.1
+**E** 11⁄100
 
 **5.** (1 min) A family's water bill rises from \$250 to \$280. What is the percentage increase?
-**A** 30% · **B** 10.7% · **C** 112% · **D** 12% · **E** 28%
+**A** 30%
+**B** 10.7%
+**C** 112%
+**D** 12%
+**E** 28%
 
 **6.** (1 min) After a 15% discount, a pair of headphones costs \$68. What was the original price?
-**A** \$80 · **B** \$78.20 · **C** \$83 · **D** \$453.33 · **E** \$57.80
+**A** \$80
+**B** \$78.20
+**C** \$83
+**D** \$453.33
+**E** \$57.80
 
 **7.** (45 s) 48 ÷ (6 − 2) × 3 + 1 =
-**A** 5 · **B** 3 · **C** 37 · **D** 13 · **E** 48
+**A** 5
+**B** 3
+**C** 37
+**D** 13
+**E** 48
 
 **8.** (1 min) I think of a number, multiply it by 3, subtract 8, then halve the result. I get 11. What was my number?
-**A** 30 · **B** 14 · **C** 19 · **D** 25 · **E** 10
+**A** 30
+**B** 14
+**C** 19
+**D** 25
+**E** 10
 
 **9.** (1 min) What comes next? 2, 6, 12, 20, 30, ____
-**A** 40 · **B** 42 · **C** 36 · **D** 44 · **E** 38
+**A** 40
+**B** 42
+**C** 36
+**D** 44
+**E** 38
 
 **10.** (1 min 15 s) What is 25% of 25% of 640?
-**A** 160 · **B** 80 · **C** 320 · **D** 40 · **E** 4
+**A** 160
+**B** 80
+**C** 320
+**D** 40
+**E** 4
 
 <!-- work:3 -->
 
@@ -116,24 +156,52 @@ Score in 10 min: ______ / 10  After finishing untimed: ______ / 10
 > **¶5** Gravity can also help. Once water has been pumped up to a high point, such as a tank on a hill, it can flow down to the homes below without any more pumping. Many towns rely on exactly this idea.
 
 **1.** (45 s) In ¶3, *resists* most nearly means
-**A** speeds up · **B** pushes against, slowing · **C** cools down · **D** cleans · **E** measures
+**A** speeds up
+**B** pushes against, slowing
+**C** cools down
+**D** cleans
+**E** measures
 
 **2.** (45 s) Why does the writer mention a car tyre in ¶2?
-**A** to explain how tyres are made · **B** to persuade readers to check their tyres · **C** to show that pumps are dangerous · **D** to give the reader a familiar sense of how big those pressures are · **E** to show that cars use water
+**A** to explain how tyres are made
+**B** to persuade readers to check their tyres
+**C** to show that pumps are dangerous
+**D** to give the reader a familiar sense of how big those pressures are
+**E** to show that cars use water
 
 **3.** (1 min) Using ¶2, about how much pressure is needed **just for the height** if water must rise 400 metres?
-**A** 4 000 kPa · **B** 400 kPa · **C** 40 kPa · **D** 40 000 kPa · **E** 1 000 kPa
+**A** 4 000 kPa
+**B** 400 kPa
+**C** 40 kPa
+**D** 40 000 kPa
+**E** 1 000 kPa
 
 **4.** (45 s) According to ¶3, which would have the **most** friction?
-**A** a short, wide pipe with slow water · **B** a short, narrow pipe with slow water · **C** a long, wide pipe with slow water · **D** a garden hose · **E** a long, narrow pipe with fast water
+**A** a short, wide pipe with slow water
+**B** a short, narrow pipe with slow water
+**C** a long, wide pipe with slow water
+**D** a garden hose
+**E** a long, narrow pipe with fast water
 
 **5.** (45 s) ¶4 mainly
-**A** describes how pumps were made · **B** argues that the pipeline was too expensive · **C** explains why several pumping stations were used instead of one · **D** compares the pipeline with a garden hose · **E** criticises the engineers
+**A** describes how pumps were made
+**B** argues that the pipeline was too expensive
+**C** explains why several pumping stations were used instead of one
+**D** compares the pipeline with a garden hose
+**E** criticises the engineers
 
 **6.** (1 min) *(with Text 1 from the worksheet)* The water rose "almost 400 metres". Why did the pumps have to work even harder than that height alone suggests?
-**A** Friction in a very long pipe added a large extra load. · **B** The pipes leaked, so the water had to be pumped twice. · **C** Gravity is stronger on the goldfields. · **D** The pipe was short and wide. · **E** Car tyres need 200 to 250 kPa.
+**A** Friction in a very long pipe added a large extra load.
+**B** The pipes leaked, so the water had to be pumped twice.
+**C** Gravity is stronger on the goldfields.
+**D** The pipe was short and wide.
+**E** Car tyres need 200 to 250 kPa.
 
 **7.** (45 s) Using ¶5, why are town water tanks often built on hills?
-**A** to catch more rain · **B** so gravity can carry the water down to homes without more pumping · **C** to keep the water cool · **D** because pumps cannot work on flat ground · **E** because there is more friction on a hill
+**A** to catch more rain
+**B** so gravity can carry the water down to homes without more pumping
+**C** to keep the water cool
+**D** because pumps cannot work on flat ground
+**E** because there is more friction on a hill
 
 Score in 8 min: ______ / 7

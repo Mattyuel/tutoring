@@ -101,6 +101,10 @@ figure img, p > img { max-width: 100%; max-height: 260px; }
 figure img.large, p > img.large { width: 88%; max-height: 560px; }
 body.gate figure img, body.gate p > img { max-height: 180px; }   /* GATE: compact puzzle rows */
 body.gate figure img.large, body.gate p > img.large { max-height: 430px; }
+/* GATE multiple choice: one option per line, indented under the question stem */
+body.gate p.mc { break-inside: avoid; }
+body.gate p.mc .opt { display: block; margin-left: 1.4em; padding-left: 1.5em; text-indent: -1.5em; line-height: 1.32; }
+body.gate p.mc .opt strong { display: inline-block; width: 1.5em; text-indent: 0; }
 figcaption { font-size: 8.5pt; color: #6b7280; margin-top: 4px; font-style: italic; }
 
 /* ---------- Misc ---------- */

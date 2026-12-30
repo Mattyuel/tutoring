@@ -50,7 +50,8 @@ const SUBJECTS = { maths: { code: 'MA', label: 'Mathematics' }, english: { code:
 // Sessions 1–9 are the January program; 10 is the February maintenance pack; 11 is Mock B.
 const GATE = { code: 'GT', label: 'GATE · ASET prep', sessions: 9, perWeek: 3 };
 const GATE_CHIPS = { 10: 'February · Maintenance sets', 11: 'Mock B · ~10 days before the test' };
-const PAGE_CAP_GATE = { ...PAGE_CAP, HW: 6, AK: 14, DX: 8, EL: 3 };
+// GATE multiple choice prints one option per line (tools/gate_options.py), so its caps are higher.
+const PAGE_CAP_GATE = { ...PAGE_CAP, WS: 20, EX: 10, HW: 8, AK: 14, DX: 10, EL: 3 };
 
 function collect(p) {
   const abs = path.resolve(ROOT, p);
@@ -151,6 +152,18 @@ function toHtml(meta) {
   body = body.replace(/<!--\s*draw:(\d+)\s*-->/g, (_, n) => `<div class="working" style="min-height:calc(${n} * var(--line))"><span>Draw here</span></div>`);
   body = body.replace(/<!--\s*work:(\d+)\s*-->/g, (_, n) => `<div class="working" style="min-height:calc(${n} * var(--line))"><span>Working</span></div>`);
   // Diagrams named *-large.svg print bigger (maps, diagrams students label)
+  // GATE: multiple-choice options sit one per line (tools/gate_options.py); indent each under its stem.
+  if (meta.gate) body = body.replace(/<p>([\s\S]*?)<\/p>/g, (m, inner) => {
+    const segs = inner.split(/<br\s*\/?>\n?/);
+    const isOpt = s => /^\s*<strong>[A-E]<\/strong>\s/.test(s);
+    if (segs.filter(isOpt).length < 2) return m;
+    let out = '';
+    segs.forEach((s, i) => {
+      if (isOpt(s)) out += `<span class="opt">${s}</span>`;
+      else out += (i && !isOpt(segs[i - 1]) ? '<br />' : '') + s;
+    });
+    return `<p class="mc">${out}</p>`;
+  });
   body = body.replace(/<img src="([^"]*-large\.svg)"/g, '<img class="large" src="$1"');
   // Checklists: "- [ ] item" -> tick box
   body = body.replace(/<li>\[ \]\s*/g, '<li class="tick"><span class="box"></span>');
