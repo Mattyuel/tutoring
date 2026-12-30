@@ -141,8 +141,8 @@ representative, eligible…*) · S09 review list (the 15 most-missed words from 
 | Reading | Figurative language, theme, mood | **03**, 07 |
 | Reading | Fact vs opinion, evaluating arguments | **04**, 08 |
 | Reading | Tables and graphs in texts; synthesis | **05**, 06, 09 |
-| Reading | Structure, paragraph purpose; comparing texts | **06**, every session's *Compare the texts* |
-| Reading | Timed sets | 06 (half), 07, 08, **09** (full) |
+| Reading | Structure, paragraph purpose; comparing texts | **06**, every session's cross-text item |
+| Reading | Timed sets | every Part B (10 timed items), 06 (15), 07, 08, **09** and **11** (full), 10 (Feb sets) |
 | Writing | Narrative | **01**, 04, 07, 09 |
 | Writing | Persuasive (essay, speech) | **02**, **06**, 08 |
 | Writing | Informative / explanatory | **03** |
@@ -161,4 +161,8 @@ representative, eligible…*) · S09 review list (the 15 most-missed words from 
 | AR | Overlays, counting elements | **05**, 07–09 |
 | AR | Spatial: nets, folding, cube views | **06**, 07–09 |
 | Test skills | Pacing, flag and return, elimination, guessing | 01 (intro), **06**, **07**, **08**, 09 |
-| Spelling & vocabulary | Roots, word list, dictation (student's weak area) | every session and home set |
+| Spelling & vocabulary | Roots, Tier 2 + question-word lists, My words, spelling from memory | every session, home set and the February pack |
+| Test skills | Diagnostic, Error Log, re-tests in warm-ups | **01** (DX, EL), every warm-up, 10 |
+| QR | Mixed revision (interleaved) | every QR block from 01, home sets, 10 |
+| AR | Sprint at ASET pace (12 in 7 min) | every skill session from 01, 10 (14 in 8 min) |
+| Writing | 3-min plan, model response, paragraph rewrite, sentence combining | every writing task, home set and warm-up |

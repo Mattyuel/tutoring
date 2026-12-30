@@ -30,7 +30,11 @@ work pitched *at or above* year level, never below.
   9 × 90-min sessions (3 weeks × 3, January 2027) preparing a Year 6 student for WA's **ASET** (Reading
   Comprehension, Communicating Ideas in Writing, Quantitative Reasoning, Abstract Reasoning), expected
   Term 1 2027. Sessions run in order, independent of the week numbers; skill lessons → timed mixed
-  practice → full mock (Session 9). Longer home sets (~45 min, cap 6 pp). Original material only (never
+  practice → full mock (Session 9), then a February pack of weekly timed sets (Session 10) and Mock B
+  (Session 11) before the test. Session 1 opens with a Diagnostic (`-DX`) and hands out the program-long
+  Error Log (`-EL`). Time is weighted to QR and AR (reading is the student's strength); word lists are Tier 2
+  + question words + the student's own misspellings; the program overrides the house *Connections* and
+  *Compare the texts* rules (see its Principles and `programs/gate-review.md`). Longer home sets (~45 min, cap 6 pp). Original material only (never
   imitate real ASET or commercial items). Abstract-reasoning SVGs are drawn with `tools/gate_ar.py`
   from each session's `diagrams/make.py`, which asserts each answer is unique. Next to write: see the program's status column.
 

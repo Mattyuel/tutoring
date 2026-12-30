@@ -59,8 +59,8 @@ list are where efficiency can be won.
 
 ## 4. Recommendations, ranked by expected gain per minute
 
-1. **Start with a diagnostic and let it decide the time split.** Open S01 with a 20-min cut-down mock:
-   12 reading, 12 QR and 14 AR items, timed. Measure per-test accuracy and speed, then weight each later
+1. **Start with a diagnostic and let it decide the time split.** Open S01 with a ~26-min cut-down mock
+   at ASET pace: 10 reading items (9 min), 10 QR (10 min), 12 AR (7 min). Measure per-test accuracy and speed, then weight each later
    session towards the weakest *ASET* test. That is probably QR and AR, not reading.
 2. **Move time from reading to QR and AR.** Reading goes from 20 to about 12 min (timed questions only, no
    strategy teaching after S02). QR gets about 18 min, AR about 15 min.
@@ -88,6 +88,14 @@ list are where efficiency can be won.
 9. **Cut or shrink low-yield blocks** in the GATE track: drop *Compare the texts* (keep one question
    comparing texts inside the reading set), shrink *Connections* to one mixed QR item, and retarget the
    Extension sheets' long writing tasks to QR and AR banks.
+
+## Status
+
+**All recommendations applied (Dec 2026).**
+- **Program spec:** the revised Principles and Session template are in `programs/gate-holiday.md`.
+- **New documents:** `GATE-S01-DX` (Diagnostic) and `GATE-S01-EL` (Error Log).
+- **Revised sessions:** Sessions 1–9 were reworked to the new template.
+- **New sessions:** Session 10 (February pack) and Session 11 (Mock B) were added.
 
 ## 5. What not to change
 

@@ -26,9 +26,10 @@ Y08-MA-W01-WS  rev 2d50fd
 ```
 
 **GATE holiday program** (`worksheets/gate/session-NN/`) uses `GATE-S01-WS` (`-WL`, `-EX`, `-HW`,
-`-AK`), with masthead chips *Year 5–6 · GATE · ASET prep · Session N of 9 · Week W*, the `GT`
-colour in `brand.json`, Year 4 print sizes (`body.year-06.gate`), and caps HW 6 · AK 14
-(`PAGE_CAP_GATE`): longer home sets and distractor-by-distractor answer keys. Output:
+`-AK`; Session 1 also builds `diagnostic.md` → `-DX` and `error-log.md` → `-EL`), with masthead chips
+*Year 5–6 · GATE · ASET prep · Session N of 9 · Week W* (Session 10 = *February · Maintenance sets*,
+Session 11 = *Mock B*, set in `GATE_CHIPS`), the `GT` colour in `brand.json`, Year 4 print sizes
+(`body.year-06.gate`), and caps HW 6 · AK 14 · DX 8 · EL 3 (`PAGE_CAP_GATE`): longer home sets and distractor-by-distractor answer keys. Output:
 `dist/gate/session-NN/`.
 
 So a printed sheet can always be matched to the exact source version (`git log -S` or compare the rev to a rebuild).
@@ -59,7 +60,7 @@ Branding (name, footer text, colours) lives in `brand.json`; layout in `workshee
 If `worksheet.md` contains `## ⚡ Fast-finisher bank` or `## ⚡ Keep going`, everything from that
 heading onwards is built as a separate **Extension Sheet** (`…-EX.pdf`) with its own masthead and ID;
 the core worksheet stops before it. The build prints each PDF's page count and warns (⚠) when a cap
-is exceeded: WS 16 · EX 8 · HW 4 · AK 10 (set in `PAGE_CAP` in `build.mjs`; the GATE program uses HW 6 · AK 14, `PAGE_CAP_GATE`).
+is exceeded: WS 16 · EX 8 · HW 4 · AK 10 (set in `PAGE_CAP` in `build.mjs`; the GATE program uses HW 6 · AK 14 · DX 8 · EL 3, `PAGE_CAP_GATE`).
 
 ## Word List sheets
 A `## 📝 Word List` section (after the self-check) is split out of `worksheet.md` into its own
