@@ -3,37 +3,31 @@
 
 **Name:** ______________________ **Due:** ____________
 
-*Do the parts in order. Parts 2 and 3 are timed: stop when the time is up, then finish untimed in a different pen so you can see both scores.*
+*Do the parts in order. Parts 4, 5 and 6 are timed: stop when the time is up, then finish untimed in a different pen so you can see both scores. Log every wrong answer on your Error Log with its trap code.*
 
-## 1 · Spelling & vocabulary ⏱ ~12 min
+## 1 · Rewrite one paragraph ⏱ 8 min
+Your tutor has marked **one paragraph** of your machine explanation and written **one thing to fix** (for example: say what each part *causes*, name a part precisely, add a cause-and-effect connective, cut "and then"). Read the matching paragraph of the **model explanation** in the answer key, then rewrite your paragraph. Don't copy the model: use its moves.
+*The one thing to fix:* ________________________________________________
 
-**1. Look · Say · Cover · Write · Check** the eight trickiest words from the list. Say the syllables aloud as you write: *ap·pre·hen·sive*.
+<!-- lines:9 -->
 
-| Word | Write it | ✓ | Write it again | ✓ | Once more, without looking | ✓ |
-|---|---|---|---|---|---|---|
-| apprehensive | | | | | | |
-| meteorologist | | | | | | |
-| debris | | | | | | |
-| hemisphere | | | | | | |
-| emergency | | | | | | |
-| condensation | | | | | | |
-| vapour | | | | | | |
-| reassure | | | | | | |
+## 2 · Spelling from memory ⏱ 6 min
+Someone at home reads each word, then the two sentences (in the answer key). Write from memory. Then **check** against the Word List letter by letter and **fix**: write any wrong word correctly once and underline the tricky part.
 
-**2. Dictation.** Ask someone at home to read these two sentences aloud, slowly, twice. Write them without looking, then check against the answer sheet.
+| 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| | | | | |
+| **6** | **7** | **8** | **9** | **10** |
+| | | | | |
+| **11** | **12** | **My word 1** | **My word 2** | **My word 3** |
+| | | | | |
+
+**Dictation sentences**
 
 <!-- lines:4 -->
 
-**3. Word families.** Each group shares a root. Write what the root means, then add one more word of your own.
-
-| Root | Words | Root means… | One more word |
-|---|---|---|---|
-| *cycl* (Greek) | cyclone, bicycle, recycle, cyclical | | |
-| *vac* (Latin) | evacuate, vacant, vacuum, vacation | | |
-| *merg / mers* (Latin) | emergency, emerge, submerge, immerse | | |
-| *press* (Latin) | pressure, compress, depression (a low-pressure weather system) | | |
-
-**4. Tone words.** Choose the **most precise** word from the box for each sentence. Use each word once.
+## 3 · Tone and mood words ⏱ 4 min
+Choose the **most precise** word from the box for each sentence. Use each word once.
 *ominous · reassuring · wry · apprehensive · sombre · matter-of-fact*
 a) The doctor's calm, kind voice was ______________; I stopped worrying at once.
 b) Before her first swimming race she felt ______________ and couldn't eat breakfast.
@@ -42,8 +36,8 @@ d) The weather report listed the wind speeds in a ______________ way, with no dr
 e) "Lovely day for a picnic," Dad said with a ______________ smile, as hail bounced off the car.
 f) The mood at the memorial service was quiet and ______________.
 
-## 2 · Quantitative Reasoning ⏱ 10 min (timed)
-*Circle the letter. No calculator. Use the margin for working.*
+## 4 · Quantitative Reasoning ⏱ 10 min (timed)
+*Circle the letter. No calculator. Use the margin for working. Items 6–8 revise Sessions 1–2.*
 
 **1.** (30 s) What comes next? 80, 40, 20, 10, …
 **A** 0 · **B** 5 · **C** 2 · **D** 8 · **E** 1
@@ -72,43 +66,32 @@ f) The mood at the memorial service was quiet and ______________.
 **9.** (1 min 30 s) In a tile pattern, pattern 1 is **1** white tile surrounded by a border of **8** dark tiles. Pattern 2 is a 2 × 2 square of white tiles with **12** dark tiles around it. Pattern 3 is 3 × 3 white with **16** dark around it. How many **dark** tiles are in pattern 10?
 **A** 40 · **B** 44 · **C** 48 · **D** 100 · **E** 144
 
-<!-- work:4 -->
+<!-- work:3 -->
 
 Score in 10 min: ______ / 9  After finishing untimed: ______ / 9
 
-## 3 · Abstract Reasoning ⏱ 5 min (timed)
-*About 35 seconds each: real test pace. For odd one out, find the rule four share; for analogies, say the change in words first.*
+## 5 · AR Sprint: 11 puzzles in 6 minutes (timed)
+*Cover the options → name the rule → sketch → match. Odd one out (1, 2, 5, 6), analogies (3, 7, 8, 10), and revision from Sessions 1–2: series (4, 11) and a matrix (9).*
 
-**1.** **Odd one out.**
-![Home odd one out 1: five groups of small shapes, some dark](diagrams/ar-h1.svg)
+![Home sprint 1 (odd one out: groups of small shapes, some dark) and 2 (odd one out: five dark L-shapes)](diagrams/ar-h1.svg)
 
-**2.** **Analogy.**
-![Home analogy 2: a dark circle with a small white square becomes a white circle with a small dark square, as a dark triangle with a small white circle becomes a question mark](diagrams/ar-h2.svg)
+![Home sprint 3 (analogy: a dark circle with a small white square becomes a white circle with a small dark square) and 4 (series: a square with a dot in one corner)](diagrams/ar-h2.svg)
 
-**3.** **Odd one out.**
-![Home odd one out 3: five dark L-shapes at different angles](diagrams/ar-h3.svg)
+![Home sprint 5 (odd one out: five figures made of straight lines) and 6 (odd one out: five shapes, each with a dot)](diagrams/ar-h3.svg)
 
-**4.** **Analogy.**
-![Home analogy 4: a light hexagon becomes a light pentagon, as a dark square becomes a question mark](diagrams/ar-h4.svg)
+![Home sprint 7 (analogy: a light hexagon becomes a light pentagon) and 8 (analogy: a hatched arrow turns)](diagrams/ar-h4.svg)
 
-**5.** **Odd one out.**
-![Home odd one out 5: five figures made of straight lines](diagrams/ar-h5.svg)
+![Home sprint 9 (3 by 3 matrix of circles, squares and triangles with three shadings, one cell missing; options on the right)](diagrams/ar-h5.svg)
 
-**6.** **Analogy.**
-![Home analogy 6: a hatched arrow pointing up becomes a hatched arrow pointing down-right, as a hatched arrow pointing right becomes a question mark](diagrams/ar-h6.svg)
+![Home sprint 10 (analogy: two shapes swap places) and 11 (series: shapes with a growing number of dots)](diagrams/ar-h6.svg)
 
-**7.** *(Session 1)* **What comes next?**
-![Home series 7: a square with a black dot in one corner, in four boxes, then a question mark](diagrams/ar-h7.svg)
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | | |
 
-**8.** *(Session 2)* **Which shape completes the grid?**
-![Home matrix 8: a 3 by 3 grid of circles, squares and triangles with different shading, one cell missing](diagrams/ar-h8.svg)
+Score in 6 min: ______ / 11  After finishing untimed: ______ / 11
 
-**9.** **Analogy.**
-![Home analogy 9: a white triangle and a dark circle swap places, as a light square and a white star become a question mark](diagrams/ar-h9.svg)
-
-Score in 5 min: ______ / 9  After finishing untimed: ______ / 9
-
-## 4 · Reading ⏱ ~10 min
+## 6 · Reading ⏱ 8 min (timed)
 🌏 *A history and civics text that connects to Jai's words in the story: "Dad says the roofs are tied down extra tight."*
 
 > ### Built for the Wind
@@ -135,19 +118,10 @@ Score in 5 min: ______ / 9  After finishing untimed: ______ / 9
 **5.** (1 min) The last two sentences of ¶4 are best described as
 **A** furious · **B** fearful · **C** mocking · **D** balanced: they admit a complaint but come down on the side of safety · **E** detached and uninterested
 
-**6.** ⭐⭐⭐ Jai tells Toby, "Dad says the roofs are tied down extra tight" (Text 1, ¶5). Using *Built for the Wind*, explain **why** this would reassure Toby, and whether Jai was probably right.
+**6.** (1 min) *(with Text 1)* Jai tells Toby, "Dad says the roofs are tied down extra tight." Using *Built for the Wind*, why should this reassure Toby?
+**A** Roofs tied right through to the foundations are much less likely to lift off, which was one of Toby's fears. · **B** Tied-down roofs keep the rain out. · **C** Cyclone Tracy never reached the Pilbara. · **D** Builders grumble about the cost. · **E** All the windows have shutters.
 
-<!-- lines:4 -->
+**7.** (1 min) Which sentence best states the **main idea** of the whole text?
+**A** Cyclone Tracy struck Darwin on Christmas Day 1974. · **B** Builders dislike the cost of cyclone rules. · **C** Houses in Karratha look different from houses in Perth. · **D** Steel roofs are the best kind of roof. · **E** Lessons from past cyclones led to building rules that tie houses together so they survive the wind.
 
-**7.** ⭐⭐ Write one sentence that states the **main idea** of the whole text.
-
-<!-- lines:2 -->
-
-## 5 · Writing ⏱ ~10 min
-**Same machine, new reader.** Rewrite your explanation from Part F as a **120-word version for a Year 2 student**.
-- Keep the stages in order, but use short sentences and everyday words.
-- Keep **two** technical words, and explain each one in brackets, e.g. *pulley (a wheel that a rope runs over)*.
-- Use at least **three** cause-and-effect connectives (*when, so, this makes…*).
-- Finish by telling the reader why the sign says "(yet)".
-
-<!-- lines:14 -->
+Score in 8 min: ______ / 7  After finishing untimed: ______ / 7
