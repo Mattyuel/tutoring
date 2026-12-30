@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644 136" width="644" height="136" font-family="Inter, Arial, sans-serif">
+<defs>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><line x1="0" y1="0" x2="0" y2="8" stroke="#1a1a1a" stroke-width="2.2"/></pattern>
+<pattern id="xhatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<rect width="8" height="8" fill="#fff"/><path d="M0 0V8M0 0H8" stroke="#1a1a1a" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse">
+<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="1.7" fill="#1a1a1a"/></pattern>
+</defs>
+<rect width="644" height="136" fill="#ffffff"/>
+<text x="4" y="15" font-size="15" font-weight="800" fill="#1a1a1a">9</text>
+<g transform="translate(38,4)"><rect x="8.0" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="19.2,12.5 28.0,19.5 36.8,12.5 36.8,17.8 28.0,24.8 19.2,17.8" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="28.0" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<rect x="56.0" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="67.3,19.7 78.5,18.5 79.7,7.3 83.5,11.0 82.2,22.2 71.0,23.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="73.4" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="78.6" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<rect x="104.0" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="120.5,24.8 127.5,16.0 120.5,7.2 125.8,7.2 132.8,16.0 125.8,24.8" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="118.8" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="124.0" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="129.2" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<rect x="152.0" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="175.7,24.7 174.5,13.5 163.3,12.3 167.0,8.5 178.2,9.8 179.5,21.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="164.2" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="169.4" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="174.6" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="179.8" cy="33.6" r="1.8" fill="#262626" stroke="none"/>
+<rect x="200.0" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<text x="220.0" y="25.6" text-anchor="middle" font-size="18" font-weight="800" fill="#1a1a1a">?</text>
+<line x1="0" y1="50" x2="248" y2="50" stroke="#c4c4c4" stroke-width="1.1"/>
+<rect x="0.0" y="60" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="28.7,72.3 17.5,73.5 16.3,84.7 12.5,81.0 13.8,69.8 25.0,68.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="9.6" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="14.8" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="20.0" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="25.2" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="30.4" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<text x="20.0" y="114.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">A</text>
+<rect x="52.0" y="60" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="80.8,79.5 72.0,72.5 63.2,79.5 63.2,74.2 72.0,67.2 80.8,74.2" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="61.6" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="66.8" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="72.0" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="77.2" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="82.4" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<text x="72.0" y="114.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">B</text>
+<rect x="104.0" y="60" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="132.8,79.5 124.0,72.5 115.2,79.5 115.2,74.2 124.0,67.2 132.8,74.2" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="116.2" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="121.4" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="126.6" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="131.8" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<text x="124.0" y="114.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">C</text>
+<rect x="156.0" y="60" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="172.5,84.8 179.5,76.0 172.5,67.2 177.8,67.2 184.8,76.0 177.8,84.8" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="165.6" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="170.8" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="176.0" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="181.2" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="186.4" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<text x="176.0" y="114.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">D</text>
+<rect x="208.0" y="60" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="219.2,72.5 228.0,79.5 236.8,72.5 236.8,77.8 228.0,84.8 219.2,77.8" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<circle cx="217.6" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="222.8" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="228.0" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="233.2" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<circle cx="238.4" cy="93.6" r="1.8" fill="#262626" stroke="none"/>
+<text x="228.0" y="114.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">E</text></g>
+<text x="326" y="15" font-size="15" font-weight="800" fill="#1a1a1a">10</text>
+<g transform="translate(360,4)"><rect x="0" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="20.0,14.8 23.6,19.0 21.3,19.0 21.3,25.2 18.7,25.2 18.7,19.0 16.4,19.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="40" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="65.2,20.0 61.0,23.6 61.0,21.3 54.8,21.3 54.8,18.7 61.0,18.7 61.0,16.4" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="80" y="0" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="100.0,25.2 96.4,21.0 98.7,21.0 98.7,14.8 101.3,14.8 101.3,21.0 103.6,21.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="0" y="40" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="14.8,54.8 18.4,59.0 16.1,59.0 16.1,65.2 13.5,65.2 13.5,59.0 11.2,59.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="25.2,54.8 28.8,59.0 26.5,59.0 26.5,65.2 23.9,65.2 23.9,59.0 21.6,59.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="40" y="40" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="60.0,60.0 55.8,63.6 55.8,61.3 49.6,61.3 49.6,58.7 55.8,58.7 55.8,56.4" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="70.4,60.0 66.2,63.6 66.2,61.3 60.0,61.3 60.0,58.7 66.2,58.7 66.2,56.4" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="80" y="40" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="94.8,65.2 91.2,61.0 93.5,61.0 93.5,54.8 96.1,54.8 96.1,61.0 98.4,61.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="105.2,65.2 101.6,61.0 103.9,61.0 103.9,54.8 106.5,54.8 106.5,61.0 108.8,61.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="0" y="80" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="9.6,94.8 13.2,99.0 10.9,99.0 10.9,105.2 8.3,105.2 8.3,99.0 6.0,99.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="20.0,94.8 23.6,99.0 21.3,99.0 21.3,105.2 18.7,105.2 18.7,99.0 16.4,99.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="30.4,94.8 34.0,99.0 31.7,99.0 31.7,105.2 29.1,105.2 29.1,99.0 26.8,99.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="40" y="80" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="54.8,100.0 50.6,103.6 50.6,101.3 44.4,101.3 44.4,98.7 50.6,98.7 50.6,96.4" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="65.2,100.0 61.0,103.6 61.0,101.3 54.8,101.3 54.8,98.7 61.0,98.7 61.0,96.4" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="75.6,100.0 71.4,103.6 71.4,101.3 65.2,101.3 65.2,98.7 71.4,98.7 71.4,96.4" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<rect x="80" y="80" width="40" height="40" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<text x="100.0" y="105.6" text-anchor="middle" font-size="18" font-weight="800" fill="#1a1a1a">?</text>
+<rect x="140" y="0" width="38" height="38" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="154.1,23.9 150.6,20.0 152.8,20.0 152.8,14.1 155.3,14.1 155.3,20.0 157.5,20.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="163.9,23.9 160.5,20.0 162.7,20.0 162.7,14.1 165.2,14.1 165.2,20.0 167.4,20.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="159.0" y="52.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">A</text>
+<rect x="190" y="0" width="38" height="38" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="204.1,19.0 200.1,22.5 200.1,20.2 194.2,20.2 194.2,17.8 200.1,17.8 200.1,15.5" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="213.9,19.0 210.0,22.5 210.0,20.2 204.1,20.2 204.1,17.8 210.0,17.8 210.0,15.5" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="223.8,19.0 219.9,22.5 219.9,20.2 213.9,20.2 213.9,17.8 219.9,17.8 219.9,15.5" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="209.0" y="52.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">B</text>
+<rect x="240" y="0" width="38" height="38" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="249.1,14.1 252.6,18.0 250.4,18.0 250.4,23.9 247.9,23.9 247.9,18.0 245.7,18.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="259.0,14.1 262.5,18.0 260.2,18.0 260.2,23.9 257.8,23.9 257.8,18.0 255.5,18.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="268.9,14.1 272.3,18.0 270.1,18.0 270.1,23.9 267.6,23.9 267.6,18.0 265.4,18.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="259.0" y="52.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">C</text>
+<rect x="165.0" y="60" width="38" height="38" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="174.1,83.9 170.7,80.0 172.9,80.0 172.9,74.1 175.4,74.1 175.4,80.0 177.6,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="184.0,83.9 180.5,80.0 182.8,80.0 182.8,74.1 185.2,74.1 185.2,80.0 187.5,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="193.9,83.9 190.4,80.0 192.6,80.0 192.6,74.1 195.1,74.1 195.1,80.0 197.3,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="184.0" y="112.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">D</text>
+<rect x="215.0" y="60" width="38" height="38" fill="#fff" stroke="#1a1a1a" stroke-width="1.6" rx="3"/>
+<polygon points="219.2,83.9 215.7,80.0 217.9,80.0 217.9,74.1 220.4,74.1 220.4,80.0 222.6,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="229.1,83.9 225.6,80.0 227.8,80.0 227.8,74.1 230.3,74.1 230.3,80.0 232.5,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="238.9,83.9 235.5,80.0 237.7,80.0 237.7,74.1 240.2,74.1 240.2,80.0 242.4,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<polygon points="248.8,83.9 245.4,80.0 247.6,80.0 247.6,74.1 250.1,74.1 250.1,80.0 252.3,80.0" fill="#262626" stroke="#1a1a1a" stroke-width="2.2" stroke-linejoin="round"/>
+<text x="234.0" y="112.0" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a">E</text></g>
+</svg>
