@@ -3,7 +3,7 @@
 **For:** one capable Year 6 student (starting Year 6 in 2027) preparing for the WA **Academic
 Selective Entrance Test (ASET)**, expected in **Term 1, 2027** (check the date and the application
 closing date: see `curriculum/gate-aset.md`).
-**Shape:** summer holidays (January 2027), **3 weeks × 3 sessions**, about **90 min** each,
+**Shape:** summer holidays (January 2027), **3 weeks × 3 sessions**, about **100 min** each (Session 1 includes the 26-min Diagnostic),
 plus a **longer home set** (~45 min) after every session.
 **Folder:** `worksheets/gate/session-NN/` → IDs `GATE-S01-WS`, `-WL`, `-EX`, `-HW`, `-AK`
 (Session 1 also has `-DX` Diagnostic and `-EL` Error Log; Session 10 = February pack, Session 11 = Mock B)
@@ -95,41 +95,51 @@ and *Teacher notes* (sources, misconceptions, pace targets, what to record in th
 ### Week 1: Skills and strategies (untimed → lightly timed)
 | S | Main text (type) | Reading focus | QR focus | AR focus | Writing (25 min) | Retrieval | Status |
 |---|---|---|---|---|---|---|---|
-| 01 | *The Rocks That Breathe*: Shark Bay stromatolites and the oxygen revolution (🔬) + poem (✍️) + World Heritage visitor notice (📣) | Questions first; literal vs inference; **prove it** with a line; distractor types | Number sense: order of operations, mental strategies, place value, **working backwards** from the options | **Series**: one rule at a time (rotation, shading cycle, count); SNAP-R checklist | Visual stimulus (a footy stuck high in a gum tree, a ladder far too short) → **narrative** | — (diagnostic) | ✅ written |
-| 02 | *Water Uphill*: C. Y. O'Connor and the Goldfields Water Supply Scheme (🌏) + diary entry (✍️) + newspaper opinion 1903-style (📣) | **Vocabulary in context** (substitution test); author's purpose and tone | Fractions, decimals, **percentages**: of a quantity, discounts, increase and decrease, comparing | **3 × 3 matrices**: one rule per row and column; position and shading | Visual stimulus (a packed skate park beside an empty, fenced-off one) → **persuasive** | 01 | ✅ written |
-| 03 | *Night of the Cyclone*: story extract set in a Pilbara town (✍️) + Bureau-style cyclone explainer (🔬) + council preparedness flyer (📣) | Character inference, figurative language, **theme**; mood and tone words | **Patterns and algebraic thinking**: sequence rules, unknowns, balance problems, "think of a number" | **Odd one out & analogies**: identify the shared rule, then test each figure | Visual stimulus (a strange machine) → **informative/explanatory** | 01–02 | ✅ written |
+| 01 | *The Rocks That Breathe*: Shark Bay stromatolites and the oxygen revolution (🔬) + poem (✍️) + World Heritage visitor notice (📣) | Questions first; literal vs inference; **prove it** with a line; distractor types | Number sense: order of operations, mental strategies, place value, **working backwards** from the options | **Series**: one rule at a time (rotation, shading cycle, count); SNAP-R checklist | Visual stimulus (a footy stuck high in a gum tree, a ladder far too short) → **narrative** | — (diagnostic) | ✅ revised |
+| 02 | *Water Uphill*: C. Y. O'Connor and the Goldfields Water Supply Scheme (🌏) + diary entry (✍️) + newspaper opinion 1903-style (📣) | **Vocabulary in context** (substitution test); author's purpose and tone | Fractions, decimals, **percentages**: of a quantity, discounts, increase and decrease, comparing | **3 × 3 matrices**: one rule per row and column; position and shading | Visual stimulus (a packed skate park beside an empty, fenced-off one) → **persuasive** | 01 | ✅ revised |
+| 03 | *Night of the Cyclone*: story extract set in a Pilbara town (✍️) + Bureau-style cyclone explainer (🔬) + council preparedness flyer (📣) | Character inference, figurative language, **theme**; mood and tone words | **Patterns and algebraic thinking**: sequence rules, unknowns, balance problems, "think of a number" | **Odd one out & analogies**: identify the shared rule, then test each figure | Visual stimulus (a strange machine) → **informative/explanatory** | 01–02 | ✅ revised |
 
 ### Week 2: Deepen and speed up (timed sections)
 | S | Main text (type) | Reading focus | QR focus | AR focus | Writing (25 min) | Retrieval | Status |
 |---|---|---|---|---|---|---|---|
-| 04 | *Turn Back the Clocks?* An opinion column on daylight saving in WA (📣) + explainer on time zones and the Earth's tilt (🔬) + short story about the 2009 referendum night (✍️) | **Fact vs opinion**, evaluating evidence and argument, persuasive devices, bias | **Measurement & geometry**: area, perimeter, volume, angles, time zones and durations | **Rotations & reflections**: mirror images, rotating by 90° and 180°, tracking a corner marker | Visual stimulus (an overflowing school lost-property box with one very strange object) → **descriptive/narrative with a twist** | 01–03 | ✅ written |
-| 05 | *The Tortoise That Nearly Vanished*: western swamp tortoise recovery, with a data table (🔬) + Noongar seasons information (🌏) + poem in the tortoise's voice (✍️) | Reading **tables and graphs inside texts**; synthesising across texts; precise vocabulary | **Data, chance & logic**: tables, graphs, mean, probability, Venn and grid logic, truth-teller puzzles | **Two-rule matrices**; adding and subtracting overlays; counting elements | **Quote prompt** ("The smallest step is still a step") → **reflective** | 02–04 | ✅ written |
-| 06 | *From Pilbara to Port*: the iron ore journey, economics and geography (🌏) + letter to the editor (📣) + a train driver's monologue (✍️) | Text **structure**, paragraph purpose, comparing viewpoints; first **half-length timed reading set** (18 items, 18 min) | **Rates, speed, ratio, money**: distance–time, unit rates, best buys, sharing in a ratio | **Spatial**: nets, paper folding and holes, cube views | Visual stimulus (a country roadhouse sign with half its letters missing) → **persuasive speech** | 03–05 | ✅ written |
+| 04 | *Turn Back the Clocks?* An opinion column on daylight saving in WA (📣) + explainer on time zones and the Earth's tilt (🔬) + short story about the 2009 referendum night (✍️) | **Fact vs opinion**, evaluating evidence and argument, persuasive devices, bias | **Measurement & geometry**: area, perimeter, volume, angles, time zones and durations | **Rotations & reflections**: mirror images, rotating by 90° and 180°, tracking a corner marker | Visual stimulus (an overflowing school lost-property box with one very strange object) → **descriptive/narrative with a twist** | 01–03 | ✅ revised |
+| 05 | *The Tortoise That Nearly Vanished*: western swamp tortoise recovery, with a data table (🔬) + Noongar seasons information (🌏) + poem in the tortoise's voice (✍️) | Reading **tables and graphs inside texts**; synthesising across texts; precise vocabulary | **Data, chance & logic**: tables, graphs, mean, probability, Venn and grid logic, truth-teller puzzles | **Two-rule matrices**; adding and subtracting overlays; counting elements | **Quote prompt** ("The smallest step is still a step") → **reflective** | 02–04 | ✅ revised |
+| 06 | *From Pilbara to Port*: the iron ore journey, economics and geography (🌏) + letter to the editor (📣) + a train driver's monologue (✍️) | Text **structure**, paragraph purpose, comparing viewpoints; first **half-length timed reading set** (18 items, 18 min) | **Rates, speed, ratio, money**: distance–time, unit rates, best buys, sharing in a ratio | **Spatial**: nets, paper folding and holes, cube views | Visual stimulus (a country roadhouse sign with half its letters missing) → **persuasive speech** | 03–05 | ✅ revised |
 
 ### Week 3: Timed mixed practice and the mock
 | S | Main text (type) | Focus | Format | Writing (25 min) | Retrieval | Status |
 |---|---|---|---|---|---|---|
-| 07 | *Fireball over the Nullarbor*: story extract set at a remote roadhouse the night a fireball streaks overhead (✍️) + the Nullarbor's geography and history (🌏) + meteors, meteorites and how camera networks track them (🔬) | **Pacing**: 1 min per item, flag and return; choosing which items to skip | Mixed practice A: reading 20 items/20 min · QR 20/20 · AR 20/12 · writing; short strategy reviews between sets | Visual stimulus (a prize-winning giant pumpkin in a wheelbarrow, its ribbon lying on the ground) → free choice of form | 01–06 | ✅ written |
-| 08 | *Should Kids Have a Vote?* A debate pair: two opinion pieces (📣) + civics explainer on how WA elections work (🌏) + satirical short story (✍️) | **Error analysis**: own trap types from Sessions 1–7; checking strategies; last-minute accuracy | Mixed practice B: reading 20/20 · QR 20/20 · AR 20/12 · writing, then a traps clinic | Visual stimulus (a school hall where every chair faces the back wall) → **persuasive or narrative** | 01–07 | ✅ written |
-| 09 | **Full mock ASET** (original): 5 short texts of mixed types (main 🌏 + 🔬 ✍️ 📣 + a table-based text) | Test conditions, then a review | Sitting 1: Reading 35 items/35 min, Writing 25 min · break · Sitting 2: QR 35/35, AR 35/20 · score sheet, review by trap type, **plan for the weeks to the test** | Visual stimulus (a lunchbox left on a train seat with a note taped to the lid) | 01–08 | ✅ written |
+| 07 | *Fireball over the Nullarbor*: story extract set at a remote roadhouse the night a fireball streaks overhead (✍️) + the Nullarbor's geography and history (🌏) + meteors, meteorites and how camera networks track them (🔬) | **Pacing**: 1 min per item, flag and return; choosing which items to skip | Mixed practice A: reading 20 items/20 min · QR 20/20 · AR 20/12 · writing; short strategy reviews between sets | Visual stimulus (a prize-winning giant pumpkin in a wheelbarrow, its ribbon lying on the ground) → free choice of form | 01–06 | ✅ revised |
+| 08 | *Should Kids Have a Vote?* A debate pair: two opinion pieces (📣) + civics explainer on how WA elections work (🌏) + satirical short story (✍️) | **Error analysis**: own trap types from Sessions 1–7; checking strategies; last-minute accuracy | Mixed practice B: reading 20/20 · QR 20/20 · AR 20/12 · writing, then a traps clinic | Visual stimulus (a school hall where every chair faces the back wall) → **persuasive or narrative** | 01–07 | ✅ revised |
+| 09 | **Full mock ASET** (original): 5 short texts of mixed types (main 🌏 + 🔬 ✍️ 📣 + a table-based text) | Test conditions, then a review | Sitting 1: Reading 35 items/35 min, Writing 25 min · break · Sitting 2: QR 35/35, AR 35/20 · score sheet, Error Log review by trap code, pointer to the February pack and Mock B with a score → double-up table | Visual stimulus (a lunchbox left on a train seat with a note taped to the lid) | 01–08 | ✅ revised |
 
-*The mock is a whole session (~2 h with a break). Session 9's Extension Sheet is a post-mock
-"fix-it" bank keyed to each section; the home set is a reflection, a second writing prompt
-and a short timed set in each area.*
+*Session 1: the Diagnostic (`-DX`) replaces Part A, Part E is dropped and Part G moves to the
+Extension Sheet. The mock is a whole session (~2 h with a break). Session 9's Extension Sheet is a post-mock
+"fix-it" bank keyed to trap codes; its home set is a paragraph rewrite of the mock writing,
+spelling from memory and a trap-targeted timed set.*
 
 ### February: keep it warm (spaced practice until the test)
 | S | Contents | Status |
 |---|---|---|
-| 10 | **February pack**: four weekly timed mixed sets (Set A–D, ~35 min each: reading 10/10 min, QR 12/12 min, AR sprint 14/8 min, Error Log review), two writing prompts with model responses in the home set | ☐ to write |
-| 11 | **Mock B**: a second full original mock (same format as Session 9), about 10 days before the test; the home set is the final-10-days plan and test-day checklist | ☐ to write |
+| 10 | **February pack**: four weekly timed mixed sets (Set A–D, ~35 min each: reading 10/10 min, QR 12/12 min, AR sprint 14/8 min, Error Log review). Texts: honey possum (🔬), the Ord River scheme and Lake Argyle (🌏), "Side B" (✍️), "Plant the Shade First" (📣); Set A's re-test box is seeded from S09. **Double-up bank** (Extension Sheet: 10 reading, 12 QR, 14 AR) for the weakest test. Home set: two writing weeks (paper planes on a clothesline; a verandah of gumboots) with model responses | ✅ written |
+| 11 | **Mock B**: a second full original mock (same format as Session 9), about 10 days before the test; the home set is the final-10-days plan and test-day checklist. Texts: Hartog and Vlamingh plates (🌏), Coolgardie safe (🔬), "Second Violin" (✍️), a "Play Street" speech (📣), a canteen waste-audit table; stimulus: a potted lemon tree in a shopping trolley at a bus shelter | ✅ written |
 
-## Word list themes (topic of the texts; revised lists are Tier 2 + question words + "My words")
-S01 geology and biology (*photosynthesis, microbial, atmosphere…*) · S02 engineering and history
-(*aqueduct, gravitational, controversy…*) · S03 weather and feelings (*ominous, relentless,
-cyclonic…*) · S04 argument (*legislation, referendum, persuasive…*) · S05 conservation
-(*endangered, habitat, translocation…*) · S06 economics (*commodity, infrastructure, export…*) ·
-S07 sky and desert (*luminous, trajectory, incandescent…*) · S08 civics (*democracy,
-representative, eligible…*) · S09 review list (the 15 most-missed words from S01–S08).
+## Word lists (revised: 8 Tier 2 + 4 question words + 3 "My words")
+Some words recur across sessions on purpose (spaced retrieval), e.g. *consequence, reluctant, opponent, perspective, concede, valid*.
+
+| S | Tier 2 | Question words |
+|---|---|---|
+| 01 | ordinary, evidence, accumulate, estimate, therefore, fragile, ancestor, patient | infer, literal, relevant, paraphrase |
+| 02 | ambitious, unprecedented, controversy, criticism, vindicated, commemorate, extravagant, formidable | context, purpose, tone, sarcastic |
+| 03 | apprehensive, composure, relentless, ominous, reluctant, consequence, sustain, recognise | theme, mood, figurative, convey |
+| 04 | advocate, stubborn, majority, inevitable, suspect, opponent, legislation, rejuvenated | bias, objective, generalisation, concession |
+| 05 | presumed, astonished, specimen, estimate, decline, reserve, tolerate, evolve | synthesise, interpret, represent, approximately |
+| 06 | extraordinary, immense, remote, resource, significant, volatile, fluctuate, consequence | perspective, attitude, chronological, primarily |
+| 07 | desolate, luminous, startled, expanse, arid, fragment, preserve, trajectory | effect, suggest, support, cautious |
+| 08 | opponent, burden, sway, responsibility, compulsory, valid, abolish, abstain | claim, concede, rebuttal, satire |
+| 09 | astonishing, competition, necessarily, disappointed, responsibility, restoration, practical, feat | except, suggest, objection, rhetorical |
+| 10 | vulnerable, dependent, scarce, ambitious, meticulous, reluctant, temporary, priority | implication, perspective, concede, justify |
+| 11 | weathered, deliberately, expedition, perishable, ingenious, reluctant, essential, objection | ironic, theme, anticipate, valid |
 
 ## Coverage check
 | Area | Skill | Sessions (strategy focus **bold**, practice plain) |

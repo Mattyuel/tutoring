@@ -23,13 +23,19 @@ is one you are unlikely to make in the real test. Keep this sheet in the front o
 | **MQ** | misread the question (*NOT, least, best*) | **TIME** | ran out of time or guessed |
 | **VOC** | did not know a word | **GRID** | right answer, wrong line on the answer sheet |
 
+*Close cousins, logged under the nearest code:*
+- took figurative language literally → **VOC**
+- used a word's everyday meaning instead of its meaning here → **VOC**
+- off by one when counting → **PC**
+- percentage of the wrong amount (used the new price as the starting price) → **ORD**
+- AR: turned the wrong way → **MIR**
+- AR: found a rule, but the wrong one, or added a change that isn't there → **1R**
+- nets: mixed up opposite faces → **1R**
+
 ### Log
 
 | Session · item | Test (R/QR/AR/W) | My answer → right | Code | The one thing I missed | Re-test ✓ ✓ |
 |---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
-| | | | | | |
 | | | | | | |
 | | | | | | |
 | | | | | | |
