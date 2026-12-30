@@ -459,99 +459,114 @@ Form: ______________ Point of view: ______________ Angle most people won't choos
 
 **Writing marks:** Ideas & originality ____ / 5 · Structure & cohesion ____ / 5 · Language & style ____ / 5 · Audience & purpose ____ / 3 · Spelling, punctuation & grammar ____ / 4
 
-**Review by trap type.** For every wrong answer, look up its trap code in the answer key (OPP, EXT, TBI…) and write the question number in that row. The row with the most numbers is your first job for the weeks ahead.
+**Log every wrong answer on your Error Log (GATE-S01-EL)**: item (e.g. *S09 R20*), your answer → the right one, the **trap code** the answer key gives for your letter, and the one thing you missed. Clock-forced guesses and items not reached are **TIME**; a right answer on the wrong row is **GRID**. Misspelt words from your writing go under *My words*.
 
-| Trap | Wrong answers (e.g. R14, Q22) | Trap | Wrong answers |
-|---|---|---|---|
-| **OPP** opposite | | **ORD** wrong order | |
-| **EXT** too extreme | | **UNIT** unit / place value | |
-| **TBI** true, irrelevant | | **1R** one rule only | |
-| **NIT** not in the text | | **MIR** mirror vs turn | |
-| **WP** wrong part | | **TIME** ran out / rushed | |
-| **PC** partial calculation | | **other** | |
-
-**My three biggest fixes** (e.g. "circle NOT and EXCEPT in the stem"; "check the last step of % questions"):
-1. ________________________________________________________________
-2. ________________________________________________________________
-3. ________________________________________________________________
+**Then fill in the Wk 3 column of the Error Log's *Tally by trap*.** **My top two codes:** ________ and ________ → they choose your February double-ups (below) and the ⚡ fix-it items you do first.
 
 ---
 
-## Plan for the weeks to the test
-*The ASET is expected in late February or March 2027: check the exact date and the application closing date on the Department of Education's Gifted and Talented website now.*
+## After the mock: February and Mock B
+*The ASET is expected in Term 1, 2027: check the exact test date and the application closing date on the Department of Education's Gifted and Talented website now.*
 
-| When | What to do | How long |
+- **Now:** this session's home set, then the ⚡ fix-it items tagged with your top two codes.
+- **February pack (Session 10):** four weekly timed mixed sets, **Set A–D** (~35 min each: reading 10 in 10 min · QR 12 in 12 min · AR sprint 14 in 8 min · Error Log review), plus two writing prompts with model responses. One set a week, same day each week.
+- **Mock B (Session 11):** a second full mock in this format, about **10 days before the test**, with the final-10-days plan and test-day checklist.
+
+### How to use your mock score
+*Find every row that fits you. **Double up** = do that part of each February set a second time that week, on another day, with fresh items of the same length (the pack's extras, or re-tests your tutor writes from your Error Log).*
+
+| If your mock shows… | Double up on… | And in every set… |
 |---|---|---|
-| **Every week until the test** | **3 short sessions** a week, at the same times each week (e.g. Mon, Wed, Sat) | 30–40 min each |
-| Session 1 | Reading: a text set of 8–10 questions at 1 min each, then prove every answer · 10 list words (LSCWC) | 30 min |
-| Session 2 | Quantitative: 10 questions in 10 min from your **weakest topic** · Abstract: 12 puzzles in 7 min | 30 min |
-| Session 3 | Writing: one 25-minute response to a picture or a quote, marked /22; correct every misspelling | 30 min |
-| **Once, ~2 weeks before** | The **Department's official practice papers**, in one sitting, timed, in the real order. Mark them and add the mistakes to your trap table | ~2 hours |
-| **The last week** | Light practice (15 min a day of mixed questions), early nights; check the venue, start time and what to bring | 15 min a day |
-| **The night before** | No new work. Pack your bag, sleep well, eat breakfast | — |
+| Reading below 25 / 35, or 3+ of OPP, EXT, TBI, NIT, WP | **Reading** 10 in 10 min | prove each answer with a line before you check it |
+| QR below 23 / 35, or 3+ of PC, ORD, UNIT | **QR** 12 in 12 min | write one line of working for every item; reread the last step |
+| AR below 22 / 35, or 3+ of 1R, MIR | **AR sprint** 14 in 8 min | cover the options and say the rule before you look |
+| Writing below 14 / 22 | **Writing**: both prompts, each followed by a one-paragraph rewrite using the model | plan for 3 min before every piece |
+| Spelling below 3 / 4, or 2+ VOC | **Error Log review**: *My words* and this Word List from memory, twice a week | — |
+| 2+ MQ, 4+ TIME or any GRID in one test | that test's part, at 90 % of the time | circle *NOT, except, least, best*; flag at twice the pace; check the row every 5 items |
+| Everything 25+, 23+, 22+ and 14+ | the part with your lowest score | aim for ⚑ and right, not just right |
 
 ---
 
 ### Self-check
-- [ ] I kept to time, flagged and returned, left no blanks, and planned my writing before I started.
-- [ ] I filled in my trap table and chose my three biggest fixes. Hardest test today: ________________
+- [ ] I kept to time, flagged and returned, left no blanks, planned my writing, and logged every wrong answer on my Error Log with its trap code.
+- [ ] **Pace record** (minutes over + or under −): R ____ · W ____ · QR ____ · AR ____ Hardest test today: ____________
 
 ---
 
 ## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
-*Review list: the 15 trickiest words from Sessions 1–8 (geology and biology, engineering and history, weather and feelings, argument, conservation, economics, sky and desert, civics). Letter strings to watch: **ph** for /f/ (photosynthesis, phenomenon), **double letters** (millennia, accumulate, aqueduct has none), **qu** (aqueduct), **-ous** (ominous), **-less** (relentless), **-tion** (legislation, translocation), **-ible** (eligible), **-ent** (incandescent).*
+*Review list: 12 words that appear in the mock: 8 **Tier 2** words from its texts (useful in any text and in your own writing) and 4 **question words** from its stems, plus 3 of **My words** from your Error Log. Letter strings to watch: **double letters** (*necessarily, disappointed, suggest*), **-tion** (*competition, restoration, objection*), **-ible + -ity** (*responsibility*), **-ical** (*practical, rhetorical*), a silent **h** (*rhetorical*) and two homophones (*feat / feet*, *except / accept*).*
+
+**Words from the mock's texts (Tier 2)**
 
 | # | Word | Root/origin | Meaning | Use it in a sentence |
 |---|---|---|---|---|
-| 1 | **photosynthesis** | Greek *phōs*, light + *synthesis*, putting together | how plants and some microbes use sunlight to make food from water and carbon dioxide | **Photosynthesis** by ancient microbes filled Earth's air with oxygen. |
-| 2 | **millennia** | Latin *mille*, thousand + *annus*, year | thousands of years (singular: *millennium*) | Aboriginal people have cared for this Country for tens of **millennia**. |
-| 3 | **phenomenon** | Greek *phainomenon*, a thing that appears (plural: *phenomena*) | an event or fact that can be observed, especially an unusual one | A fireball streaking across the sky is a rare **phenomenon**. |
-| 4 | **accumulate** | Latin *ad-*, to + *cumulus*, a heap | to gather or build up gradually | Red dust began to **accumulate** on the windowsills. |
-| 5 | **aqueduct** | Latin *aqua*, water + *ducere*, to lead | a channel or bridge built to carry water a long way | The Romans built stone **aqueducts** to carry water into their cities. |
-| 6 | **controversy** | Latin *contra*, against + *vertere*, to turn | a long public argument about something many people disagree on | The pipeline plan caused fierce **controversy** in Parliament. |
-| 7 | **ominous** | Latin *omen*, a sign of the future | suggesting that something bad is about to happen | **Ominous** clouds piled up over the town before the cyclone. |
-| 8 | **relentless** | Old French *ralentir*, to slow (Latin *lentus*, slow) + English *-less* | never stopping or easing | The **relentless** wind battered the coast all night. |
-| 9 | **legislation** | Latin *lex, legis*, law + *latio*, a proposing | laws, or the process of making laws | New **legislation** must pass both houses of Parliament. |
-| 10 | **referendum** | Latin *referre*, to carry back (to the people) | a vote in which all electors answer one question directly | In 2009, Western Australians voted on daylight saving in a **referendum**. |
-| 11 | **translocation** | Latin *trans*, across + *locus*, place | moving animals or plants to a new, safer place to live | **Translocation** gave the tortoises a second wetland home. |
-| 12 | **infrastructure** | Latin *infra*, below + *structura*, a building | the basic systems a community needs, such as roads, railways, pipes and power | Ports and railways are vital **infrastructure** for the iron ore trade. |
-| 13 | **trajectory** | Latin *trans*, across + *iacere*, to throw | the curved path of an object moving through the air or space | Cameras recorded the meteor's **trajectory** across the sky. |
-| 14 | **incandescent** | Latin *in-* + *candescere*, to begin to glow white | glowing brightly because it is extremely hot | The meteor became **incandescent** as it tore through the atmosphere. |
-| 15 | **eligible** | Latin *eligere*, to choose out | allowed to do or have something because you meet the rules | Australian citizens aged 18 or over are **eligible** to vote. |
+| 1 | **astonishing** | Latin *ex-*, out + *tonare*, to thunder ("thunderstruck") | so surprising that it is hard to believe | The rabbits spread across the continent at **astonishing** speed. |
+| 2 | **competition** | Latin *com-*, together + *petere*, to seek | a struggle between people, plants or animals for something there is not enough of | Seedlings on burnt ground face less **competition** for light and water. |
+| 3 | **necessarily** | Latin *necesse*, unavoidable | in every case; as a result that cannot be avoided (*not necessarily* = not always) | A higher bird count does not **necessarily** mean there are more birds. |
+| 4 | **disappointed** | *dis-*, undoing + *appoint* (Old French *apointier*, to arrange) | sad because something was not as good as you hoped | Nan sounded pleased, not **disappointed**, when the narrator found only seven. |
+| 5 | **responsibility** | Latin *respondere*, to answer + *-ible* + *-ity* | a duty to look after someone or something; being the one others can count on | Holding the bucket all the way home, the narrator took on a new **responsibility**. |
+| 6 | **restoration** | Latin *restaurare*, to rebuild | bringing something back to its earlier, healthy condition | **Restoration** teams sow treated seeds on old mine sites. |
+| 7 | **practical** | Greek *praktikos*, fit for doing | useful in real life, not just as an idea | The discovery of karrikins had a **practical** use. |
+| 8 | **feat** | Latin *factum*, a thing done (as in *fact*) | an achievement that needs great skill, strength or courage (not *feet*) | Building 1 800 km of fence through dry country was a **feat** of hard labour. |
+
+**Question words from the mock's stems**
+
+| # | Word | Root/origin | Meaning in a test question | Use it in a sentence |
+|---|---|---|---|---|
+| 9 | **except** | Latin *ex-*, out + *capere*, to take | not including (*all of these except* = find the one that does **not** fit); not *accept* | The text gives every reason **except** one: find the one it never mentions. |
+| 10 | **suggest** | Latin *sub-*, under + *gerere*, to carry | to hint at something without saying it directly | Nan's hand on the bonnet seems to **suggest** that she needs to steady herself. |
+| 11 | **objection** | Latin *ob-*, against + *iacere*, to throw (as in *trajectory*) | a reason someone gives against an idea | The letter states an **objection** ("nobody would come") and then answers it. |
+| 12 | **rhetorical** | Greek *rhētōr*, a public speaker | a **rhetorical** question is asked for effect, not to get an answer | "Surely every family deserves that?" is a **rhetorical** question. |
+
+**My words** *(copy from your Error Log: spelling mistakes from your mock writing)*
+
+| # | Word | The tricky part | Meaning or a sentence of your own |
+|---|---|---|---|
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
 
 ### Cloze passage
-Fill each gap with a word from the list. Use each word only once. **Challenge:** cover the word bank and try without it first.
+Fill each gap with a word from the list (1–12). Use each word only once. **Challenge:** cover the word bank and try without it first.
 
-> **Word bank:** eligible · aqueduct · incandescent · millennia · referendum · ominous · accumulate · controversy · infrastructure · trajectory · relentless · phenomenon
+> **Word bank:** practical · suggest · feat · necessarily · objection · rhetorical · competition · restoration · astonishing · except · disappointed · responsibility
 >
-> Our class spent a day at the museum, and every gallery seemed to link to something we had studied. In the first room, a map showed how people had lived on this land for (1) __________ before any city was built. Next came a model of a Roman (2) __________, carrying water across a valley on tall stone arches. A sign explained that big projects like this often cause (3) __________: people argue about the cost long before anyone agrees they were worth it. Our guide called roads, railways and water pipes the "hidden (4) __________" that keeps a modern city alive.
+> At the school council meeting, Jaz proposed turning the bare strip behind the oval back into bushland. She called it a (1) __________ project, and her plan was (2) __________: local seedlings, a watering roster and one working bee a term. Kai raised an (3) __________ straight away. "Planting trees doesn't (4) __________ bring the birds back," he said. "And the seedlings will face fierce (5) __________ from the weeds."
 >
-> In the space gallery, we watched a film of a meteor, (5) __________ with heat, tracing a curved (6) __________ across the night sky. "A rare (7) __________," the narrator said, "but small grains of space dust (8) __________ on Earth every single day." The weather room was darker: a screen showed (9) __________ storm clouds and the (10) __________ wind of a cyclone. Last came a gallery about voting. We learned that in a (11) __________ every voter answers the same question, and that you must be 18 to be (12) __________ to vote. We still argued about that all the way home.
+> Jaz didn't look (6) __________. "If we never try, how will we ever find out?" she asked. It was a (7) __________ question, and nobody answered it. Then she showed photos of an old gravel pit that had been replanted, before and after. The change was (8) __________. Every hand went up (9) __________ Kai's, and even he offered to take (10) __________ for the watering roster. Mr Ellis said that pulling the weeds out by hand would be quite a (11) __________. "May I (12) __________ we start small," he added, "with one corner?"
 
-### Look · Say · Cover · Write · Check
+### Say it → Cover → Write from memory → Check → Fix
+*Say the word in parts. Fold the paper so the word is hidden. Write it from memory, then unfold and check letter by letter. If it is wrong, write it correctly in **Fix**, then try again later in the session (attempt 2) without looking.*
 
-| Word | Write it | ✓ | Write it again | ✓ |
+| Word | Attempt 1 (from memory) | ✓ / Fix | Attempt 2 (later) | ✓ |
 |---|---|---|---|---|
-| photosynthesis | | | | |
-| millennia | | | | |
-| phenomenon | | | | |
-| accumulate | | | | |
-| aqueduct | | | | |
-| controversy | | | | |
-| ominous | | | | |
-| relentless | | | | |
-| legislation | | | | |
-| referendum | | | | |
-| translocation | | | | |
-| infrastructure | | | | |
-| trajectory | | | | |
-| incandescent | | | | |
-| eligible | | | | |
+| astonishing | | | | |
+| competition | | | | |
+| necessarily | | | | |
+| disappointed | | | | |
+| responsibility | | | | |
+| restoration | | | | |
+| practical | | | | |
+| feat | | | | |
+| except | | | | |
+| suggest | | | | |
+| objection | | | | |
+| rhetorical | | | | |
+| *My word 13:* | | | | |
+| *My word 14:* | | | | |
+| *My word 15:* | | | | |
 
 ---
 
 ## ⚡ Fast-finisher bank ⏱ ~40 min
-*The post-mock **fix-it bank**. Mark the mock first, then start with the section where you lost the most marks. Items are graded ⭐⭐ → ⭐⭐⭐⭐; each one practises a trap from the trap table.*
+*The post-mock **fix-it bank**. Mark the mock and fill in your Error Log first. Then start with the section where you lost the most marks and, inside it, the items tagged with **your top two trap codes**. Items are graded ⭐⭐ → ⭐⭐⭐⭐. Log any you get wrong, with the code.*
+
+| Section | Codes practised |
+|---|---|
+| Reading fix-it X1–X8 | OPP · EXT · TBI · NIT · WP · MQ · VOC |
+| Quantitative fix-it X9–X18 | PC · ORD · UNIT · MQ |
+| Abstract fix-it X19–X26 | 1R · MIR · spatial (nets) |
+| Writing fix-it X27–X34 | the /22 rubric (Ideas · Structure · Language · Audience · Spelling) + *My words* |
 
 ### Reading fix-it
 > ### Text 6 · The Lizard That Drinks Through Its Skin
@@ -564,32 +579,32 @@ Fill each gap with a word from the list. Use each word only once. **Challenge:**
 **X1.** ⭐⭐ *(WP)* The grooves between the scales are compared to
 **A** pipes · **B** needles · **C** drinking straws · **D** spines · **E** roots
 
-**X2.** ⭐⭐ *(OPP)* In paragraph 2, *scarce* is closest in meaning to
+**X2.** ⭐⭐ *(VOC · OPP)* In paragraph 2, *scarce* is closest in meaning to
 **A** in short supply · **B** salty · **C** dangerous · **D** plentiful · **E** hidden
 
 **X3.** ⭐⭐ *(TBI)* How do the spines help the thorny devil?
 **A** They collect water. · **B** They make it hard for birds to eat. · **C** They keep it cool. · **D** They help it dig. · **E** They catch ants.
 
-**X4.** ⭐⭐⭐ *(NIT)* Which of these is **not** stated in the text?
+**X4.** ⭐⭐⭐ *(NIT · MQ)* Which of these is **not** stated in the text?
 **A** It eats ants. · **B** It lives in deserts. · **C** It can change colour. · **D** It has a false head. · **E** It drinks through grooves in its skin.
 
-**X5.** ⭐⭐⭐ In "Its diet is just as specialised", *just as* links back to
+**X5.** ⭐⭐⭐ *(WP)* In "Its diet is just as specialised", *just as* links back to
 **A** its spines · **B** its size · **C** the ants · **D** the birds · **E** its unusual way of collecting water
 
 **X6.** ⭐⭐⭐ *(EXT)* Which statement goes **further** than the text allows?
 **A** It mostly eats ants. · **B** Its grooves carry water towards its mouth. · **C** A predator may be fooled by its false head. · **D** Every predator is fooled by its false head. · **E** It lives in dry places.
 
-**X7.** ⭐⭐⭐ The main purpose of the text is to
+**X7.** ⭐⭐⭐ *(TBI)* The main purpose of the text is to
 **A** explain how the thorny devil is suited to its environment · **B** persuade people to keep thorny devils as pets · **C** tell a story about a lizard · **D** compare lizards with birds · **E** warn travellers about desert animals
 
-**X8.** ⭐⭐⭐⭐ Which heading best fits the last paragraph?
+**X8.** ⭐⭐⭐⭐ *(WP)* Which heading best fits the last paragraph?
 **A** Finding Water · **B** Eating and Escaping · **C** Where It Lives · **D** How Big It Grows · **E** Spines and Birds
 
 ### Quantitative fix-it
 **X9.** ⭐⭐ *(PC)* ⅖ of ¾ of 120 =
 **A** 18 · **B** 36 · **C** 45 · **D** 72 · **E** 90
 
-**X10.** ⭐⭐ 30 is what percentage of 120?
+**X10.** ⭐⭐ *(ORD)* 30 is what percentage of 120?
 **A** 4% · **B** 40% · **C** 90% · **D** 36% · **E** 25%
 
 **X11.** ⭐⭐ *(ORD)* If *a* = 4 and *b* = 3, then 2*a*² − 3*b* =
@@ -598,22 +613,22 @@ Fill each gap with a word from the list. Use each word only once. **Challenge:**
 **X12.** ⭐⭐ *(PC)* What is the area of a triangle with a base of 14 cm and a height of 9 cm?
 **A** 126 cm² · **B** 23 cm² · **C** 46 cm² · **D** 63 cm² · **E** 31.5 cm²
 
-**X13.** ⭐⭐⭐ A printer prints 45 pages in 3 minutes. How long does it take to print 360 pages?
+**X13.** ⭐⭐⭐ *(PC)* A printer prints 45 pages in 3 minutes. How long does it take to print 360 pages?
 **A** 8 min · **B** 12 min · **C** 24 min · **D** 120 min · **E** 36 min
 
-**X14.** ⭐⭐⭐ What is the median of 7, 3, 9, 4, 12 and 6?
+**X14.** ⭐⭐⭐ *(MQ)* What is the median of 7, 3, 9, 4, 12 and 6?
 **A** 6.5 · **B** 6 · **C** 7 · **D** about 6.8 · **E** 9
 
-**X15.** ⭐⭐⭐ A whole number from 1 to 20 is chosen at random. What is the probability that it is a multiple of 3 **or** a multiple of 5?
+**X15.** ⭐⭐⭐ *(MQ)* A whole number from 1 to 20 is chosen at random. What is the probability that it is a multiple of 3 **or** a multiple of 5?
 **A** ½ · **B** 7⁄20 · **C** ⅖ · **D** 3⁄10 · **E** 9⁄20
 
 **X16.** ⭐⭐⭐ *(UNIT)* A train travels 360 km in 2 hours 15 minutes. What is its average speed?
 **A** 180 km/h · **B** 160 km/h · **C** 150 km/h · **D** about 167 km/h · **E** 144 km/h
 
-**X17.** ⭐⭐⭐⭐ What is the smallest number that can be divided exactly by 2, 3, 4, 5, 6 and 8?
+**X17.** ⭐⭐⭐⭐ *(MQ)* What is the smallest number that can be divided exactly by 2, 3, 4, 5, 6 and 8?
 **A** 240 · **B** 60 · **C** 720 · **D** 120 · **E** 5 760
 
-**X18.** ⭐⭐⭐⭐ How many rectangles of any size (squares count) are there in a grid of 2 rows × 3 columns of squares?
+**X18.** ⭐⭐⭐⭐ *(PC)* How many rectangles of any size (squares count) are there in a grid of 2 rows × 3 columns of squares?
 **A** 6 · **B** 12 · **C** 18 · **D** 20 · **E** 24
 
 <!-- work:4 -->
@@ -621,49 +636,49 @@ Fill each gap with a word from the list. Use each word only once. **Challenge:**
 ### Abstract fix-it
 *Write the rule(s) you used under each puzzle: SNAP-R, one feature at a time.*
 
-**X19** What comes next? *(two cycles of different lengths)* · **X20** Which option completes the grid?
+**X19** *(1R)* What comes next? *(two cycles of different lengths)* · **X20** *(1R)* Which option completes the grid?
 ![Fix-it puzzles X19 and X20: a series and a grid of dotted squares](diagrams/ar-x1-x2.svg)
 
-**X21** Which is the odd one out? · **X22** Complete the analogy. *(mirror or turn?)*
+**X21** *(1R)* Which is the odd one out? · **X22** *(MIR)* Complete the analogy. *(mirror or turn?)*
 ![Fix-it puzzles X21 and X22: circles and squares with a dot, and an analogy](diagrams/ar-x3-x4.svg)
 
-**X23** Which option shows the figure turned 180°? · **X24** What comes next?
+**X23** *(MIR)* Which option shows the figure turned 180°? · **X24** *(1R)* What comes next?
 ![Fix-it puzzles X23 and X24: a rotation and a series of shapes](diagrams/ar-x5-x6.svg)
 
-**X25** The paper is folded and two holes are punched. Which shows it unfolded? · **X26** Which symbol is opposite the dark star?
+**X25** *(MIR)* The paper is folded and two holes are punched. Which shows it unfolded? · **X26** *(spatial)* Which symbol is opposite the dark star?
 ![Fix-it puzzles X25 and X26: a paper-folding puzzle and a cube net](diagrams/ar-x7-x8.svg)
 
 
 
 ### Writing fix-it
-**X27.** ⭐⭐ *Tired opening → sharp opening.* Rewrite: "One day a man got on a train and he saw a lunchbox." Start with a sound, an action or a single striking detail.
+**X27.** ⭐⭐ *(Ideas)* *Tired opening → sharp opening.* Rewrite: "One day a man got on a train and he saw a lunchbox." Start with a sound, an action or a single striking detail.
 
 <!-- lines:2 -->
 
-**X28.** ⭐⭐ *Show, don't tell.* Rewrite "She was nervous." as two sentences that **show** it through actions and senses.
+**X28.** ⭐⭐ *(Language)* *Show, don't tell.* Rewrite "She was nervous." as two sentences that **show** it through actions and senses.
 
 <!-- lines:2 -->
 
-**X29.** ⭐⭐ *Punctuate the dialogue.* is this yours asked the guard no said Priya but I know whose it is
+**X29.** ⭐⭐ *(Spelling, punctuation & grammar)* *Punctuate the dialogue.* is this yours asked the guard no said Priya but I know whose it is
 
 <!-- lines:2 -->
 
-**X30.** ⭐⭐⭐ *Spelling check.* Circle and correct the five misspelt words: *The ominus note was taped to the lid. It was definately not a mistake. Someone had left it on perpose, and the controvercy started immediatly.*
+**X30.** ⭐⭐⭐ *(Spelling + My words)* *Spelling check.* Circle and correct the five misspelt words: *The ominus note was taped to the lid. It was definately not a mistake. Someone had left it on perpose, and the controvercy started immediatly.* Add any you miss to *My words*.
 
 <!-- lines:2 -->
 
-**X31.** ⭐⭐⭐ *Combine.* Join into one sentence using *which* or *although*: "The carriage was almost empty. The lunchbox sat in the middle seat. Nobody touched it."
+**X31.** ⭐⭐⭐ *(Language)* *Combine.* Join into one sentence using *which* or *although*: "The carriage was almost empty. The lunchbox sat in the middle seat. Nobody touched it."
 
 <!-- lines:2 -->
 
-**X32.** ⭐⭐⭐ *Vary the starts.* Rewrite so that no two sentences begin the same way: "I sat down. I looked at the box. I read the note. I couldn't believe it."
+**X32.** ⭐⭐⭐ *(Language)* *Vary the starts.* Rewrite so that no two sentences begin the same way: "I sat down. I looked at the box. I read the note. I couldn't believe it."
 
 <!-- lines:3 -->
 
-**X33.** ⭐⭐⭐⭐ *Endings.* Write a last line for your mock story that **echoes** your first line but changes its meaning.
+**X33.** ⭐⭐⭐⭐ *(Structure)* *Endings.* Write a last line for your mock story that **echoes** your first line but changes its meaning.
 
 <!-- lines:2 -->
 
-**X34.** ⭐⭐⭐⭐ *A second angle (8 min).* Plan the lunchbox picture again in a **completely different form** from the one you chose in the mock (e.g. the note itself, a lost-property report, the lunchbox's point of view, a news brief). Write the opening paragraph only.
+**X34.** ⭐⭐⭐⭐ *(Ideas · Audience)* *A second angle (8 min).* Plan the lunchbox picture again in a **completely different form** from the one you chose in the mock (e.g. the note itself, a lost-property report, the lunchbox's point of view, a news brief). Write the opening paragraph only.
 
 <!-- lines:9 -->
