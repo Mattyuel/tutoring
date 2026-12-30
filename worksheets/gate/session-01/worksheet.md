@@ -1,59 +1,54 @@
 # GATE Holiday Program — Session 1
 ## Topic: The Rocks That Breathe — finding your starting line in all four tests
-## Reading: prove it · Quantitative: working backwards · Abstract: series · Writing: narrative
+## Diagnostic · Reading: prove it · Quantitative: working backwards · Abstract: series · Writing: narrative
 
 **Name:** ______________________ **Date:** ____________
 
 **Learning intentions — by the end of this session I can:**
 - read the questions first, then **prove** every reading answer with words from the text
-- name the five **distractor traps** and cross out options that fall into them
+- name the **trap codes** (OPP, EXT, TBI, NIT, WP, MQ) and cross out options that fall into them
 - use the **order of operations**, estimate, and **work backwards** from an answer or from the options
-- solve **series** puzzles by checking one feature at a time with **SNAP-R**
+- solve **series** puzzles with the routine *Cover → Name the rule (SNAP-R) → Sketch → Match*
 - plan and write a **narrative** from a picture in 25 minutes
-- *(Challenge)* juggle two or three rules at once
+- start my **Error Log** (`GATE-S01-EL`): log every wrong answer with its trap code, so I can beat it next time
 
 > **How this program works.** The Academic Selective Entrance Test (ASET) has four parts: **Reading** (35 questions, 35 min), **Writing** (25 min), **Quantitative Reasoning** (35 questions, 35 min) and **Abstract Reasoning** (35 questions in only **20 min**). Every session practises all four. Each question shows a **time target** (⏱): a pace to aim for, not a rule. If you are stuck after twice the target, **circle the number, guess, and move on**. No calculators.
+>
+> **Today's plan (≈ 100 min):** A · Diagnostic Check 26 → B · Reading 12 + Word power 3 → C · Quantitative 18 → D · Abstract 15 → F · Writing 25 → Error Log 3. There is no Part E today: the diagnostic does its job. The Word List is your home spelling sheet; the Extension Sheet (with the Challenge) is for spare minutes.
 
 ---
 
-## Part A · Warm-up ⏱ ~5 min
-*Session 1 is a starting check: do what you can, quickly. Nothing here counts against you.*
-
-| | |
-|---|---|
-| a) 6 + 4 × 5 = ________ | b) 1 000 − 37 = ________ |
-| c) Half of 3.6 = ________ | d) What comes next? 2, 5, 11, 23, ________ |
-| e) Spell the word your tutor reads (1): ________________ | f) Spell the word your tutor reads (2): ________________ |
-| g) A word meaning *very old*: ________________ | h) The opposite of *fragile*: ________________ |
+## Part A · Diagnostic Check ⏱ 26 min
+Do the separate **Diagnostic Check** (`GATE-S01-DX`) first: Reading 9 min, Quantitative 10 min, Abstract 7 min, each strictly timed. Your tutor marks it while you work on Part B and uses it to decide how much time each test gets from Session 2 on.
 
 ---
 
-## Part B · Reading ⏱ ~20 min
+## Part B · Reading ⏱ 12 min
 
 ### Strategy: questions first, then prove it
-1. **Skim the questions first** (about 1 minute for a set). Underline the key word in each: *¶4*, *NOT*, *mainly*, *closest in meaning*.
-2. **Read the text once, steadily.** Don't reread everything for each question: go back to the paragraph the question points to.
-3. **Predict, then prove.** Say your own answer *before* you look at the options. Then find the option that matches, and point to the words in the text that prove it.
-4. **Cross out traps.** Most wrong options fall into one of five traps:
+1. **Skim the questions first** (about 1 minute). Underline the key word in each: *¶4*, *NOT*, *mainly*, *closest in meaning*.
+2. **Read the texts once, steadily.** Then go back only to the paragraph a question points to.
+3. **Predict, then prove.** Say your own answer *before* you look at the options. Then find the matching option and point to the words that prove it.
+4. **Cross out traps.** Most wrong options fall into one of these traps. The codes are the ones on your Error Log.
 
-| Trap | What it looks like |
-|---|---|
-| **Opposite** | says the reverse of the text |
-| **Too extreme** | *always, never, all, the only, the oldest*: stronger than the text |
-| **True but irrelevant** | a true fact from the text, but it doesn't answer *this* question |
-| **Not in the text** | sounds sensible, but the text never says it |
-| **Wrong part** | a detail from a different paragraph or a different text |
+| Code | Trap | What it looks like |
+|---|---|---|
+| **OPP** | Opposite | says the reverse of the text |
+| **EXT** | Too extreme | *always, never, all, the only, proves*: stronger than the text |
+| **TBI** | True but irrelevant | a true fact from the text that doesn't answer *this* question |
+| **NIT** | Not in the text | sounds sensible, but the text never says it |
+| **WP** | Wrong part | a detail from a different paragraph or a different text |
+| **MQ** | Misread the question | missed *NOT*, *least*, *best* or *mainly* in the question |
 
-> **Worked example (think aloud).** *Which word in ¶3 shows that the seagrass bank does **not** completely block the ocean?*
-> I predict a word like "slows" or "reduces". In ¶3 I find: "A wide bank of seagrass and sand across the mouth of the bay **slows** the flow of ocean water." *Slows* means the water still gets in, just less of it. If an option said "the bank **stops** the ocean entering", that would be **too extreme**. Answer: **slows**.
+> **Think-aloud.** *Which word in ¶3 shows that the seagrass bank does **not** completely block the ocean?*
+> I predict a word like "slows" or "reduces". In ¶3 I find: "A wide bank of seagrass and sand across the mouth of the bay **slows** the flow of ocean water." *Slows* means the water still gets in, just less of it. An option saying "the bank **stops** the ocean entering" would be **EXT**. Answer: **slows**.
 
-### Text types this session
-🔬 **Text 1** is a science information text (main text) · ✍️ **Text 2** is a poem · 📣 **Text 3** is a persuasive visitor notice. All three are about the same remarkable place.
+🔬 **Text 1** is a science information text (the main text) · ✍️ **Text 2** is a poem about the same place.
 
 > ### Text 1 · The Rocks That Breathe
-> **¶1** On the shores of Hamelin Pool, in the Shark Bay World Heritage Area roughly 700 kilometres north of Perth by road, lie hundreds of knobbly grey domes. At low tide they look like a crowd of old, worn-out stones. They are not ordinary rocks. Each dome is being built, very slowly, by living things far too small to see: communities of microbes called **cyanobacteria**. Scientists call the structures **stromatolites**, from Greek words meaning "layered stone".
+> **¶1** On the shores of Hamelin Pool, in the Shark Bay World Heritage Area roughly 700 kilometres north of Perth by road, lie hundreds of knobbly grey domes. They are not ordinary rocks. Each dome is being built, very slowly, by living things far too small to see: communities of microbes called **cyanobacteria**. Scientists call the structures **stromatolites**, from Greek words meaning "layered stone".
 >
-> **¶2** Cyanobacteria are among the simplest living things on Earth. Like plants, they use sunlight, water and carbon dioxide to make their food, a process called **photosynthesis**, and they release oxygen as a waste product. In Hamelin Pool, a sticky film of these microbes coats the top of each dome. As the tide washes over, tiny grains of sand and **sediment** become trapped in the film. The microbes then grow upwards towards the light, through the trapped grains, and a new thin layer forms. Minerals in the water help to cement the layers together. Layer by layer, a stromatolite rises, but only by about a third of a millimetre a year (roughly 0.3 mm). Some of the domes in Hamelin Pool are thought to be a few thousand years old.
+> **¶2** Cyanobacteria are among the simplest living things on Earth. Like plants, they use sunlight, water and carbon dioxide to make their food, a process called **photosynthesis**, and they release oxygen as a waste product. In Hamelin Pool, a sticky film of these microbes coats the top of each dome. As the tide washes over, tiny grains of sand and **sediment** become trapped in the film. The microbes then grow upwards towards the light, through the trapped grains, and a new thin layer forms. Minerals in the water help to cement the layers together. Layer by layer, a stromatolite rises, but only by roughly 0.3 mm (about a third of a millimetre) a year. Some of the domes are thought to be a few thousand years old.
 >
 > **¶3** Why here? Stromatolites were once common in shallow seas around the world, but today living marine stromatolites are rare. Part of the reason is that snails and other grazing animals eat the microbial film before it can build up. Hamelin Pool is different. A wide bank of seagrass and sand across the mouth of the bay slows the flow of ocean water into the pool, and the hot, dry climate evaporates water quickly. As a result, the water in the pool is about twice as salty as normal seawater. Few grazing animals can survive in water this salty, so the microbes are left largely in peace.
 >
@@ -63,7 +58,7 @@
 >
 > **¶6** Yet these survivors are fragile. A single footprint can crush structures that took centuries to grow, which is why visitors view them from a boardwalk. Scientists are also watching how rising sea levels and stronger storms might affect the pool. The stromatolites have outlasted almost everything Earth has thrown at them for billions of years; whether they outlast the next century may depend partly on us.
 >
-> *Glossary:* **cyanobacteria** (sigh-AN-oh-bak-TEER-ee-a) tiny single-celled microbes that photosynthesise · **sediment** fine sand, mud and shell grains carried by water · **deep time** the immense span of Earth's history, measured in millions and billions of years
+> *Glossary:* **cyanobacteria** (sigh-AN-oh-bak-TEER-ee-a) tiny single-celled microbes that photosynthesise · **sediment** fine sand, mud and shell grains carried by water · **deep time** the immense span of Earth's history
 
 > ### Text 2 · Slow
 > *a stromatolite speaks*
@@ -89,19 +84,8 @@
 > I have time.
 > Do you?
 
-> ### Text 3 · Please Stay on the Boardwalk
-> **You are looking at one of the rarest sights on the planet.** The grey domes in front of you are *alive*, and some began growing thousands of years ago.
-> - They grow less than **half a millimetre a year**. One careless step can undo centuries of growth in a second.
-> - They cannot be repaired, replanted or replaced.
-> - They are protected as part of a **World Heritage Area**, valued by the whole world.
->
-> **Stay on the boardwalk. Take photos, not souvenirs. Leave nothing behind but footprints on the timber.**
-> *Help these living rocks keep breathing for the next thousand years.*
->
-> *(A notice written for this worksheet.)*
-
-### Questions ⭐ → ⭐⭐⭐
-*Circle the letter. Write the paragraph or line that proves it in the box where asked.*
+### Questions ⭐ → ⭐⭐⭐ (10 timed)
+*Circle the letter. For Q4, write the proof.*
 
 **1.** ⭐ ⏱ 30 s According to ¶1, the word *stromatolite* comes from Greek words meaning
 **A** breathing stone · **B** layered stone · **C** living rock · **D** sea dome · **E** ancient builder
@@ -116,112 +100,105 @@
 **A** to reach the light they need for photosynthesis · **B** to escape the salty water · **C** because minerals push them up · **D** to stay away from snails · **E** because sand piles up around the sides
 Proof (quote 3–6 words): ________________________________________
 
-**5.** ⭐⭐ ⏱ 1 min If a stromatolite grew at the rate in ¶2 for 3 000 years, it would be about how tall?
-**A** 9 mm · **B** 90 mm · **C** 0.9 m · **D** 9 m · **E** 90 m
-
-<!-- work:2 -->
-
-**6.** ⭐⭐ ⏱ 45 s The writer includes the sentence "A single footprint can crush structures that took centuries to grow" (¶6) mainly to
+**5.** ⭐⭐ ⏱ 45 s The writer includes the sentence "A single footprint can crush structures that took centuries to grow" (¶6) mainly to
 **A** describe how visitors walk · **B** prove that stromatolites are rocks · **C** suggest stromatolites will soon die out · **D** compare footprints with fossils · **E** explain why there is a boardwalk
 
-**7.** ⭐⭐ ⏱ 1 min Which sentence best states the main idea of ¶4?
-**A** The Pilbara fossils are the oldest fossils in the world.
-**B** Microbes like those that build stromatolites helped create the oxygen-rich air that animals need.
-**C** Oxygen first appeared in the oceans 2.4 billion years ago.
-**D** Humans evolved from cyanobacteria.
-**E** Early Earth was too hot for living things.
+**6.** ⭐⭐ ⏱ 1 min Which sentence best states the main idea of ¶4?
+**A** The Pilbara fossils are the oldest fossils in the world. · **B** Microbes like those that build stromatolites helped create the oxygen-rich air that animals need. · **C** Oxygen first appeared in the oceans 2.4 billion years ago. · **D** Humans evolved from cyanobacteria. · **E** Early Earth was too hot for living things.
 
-**8.** ⭐⭐⭐ ⏱ 1 min The tone of the last sentence of Text 1 is best described as
+**7.** ⭐⭐⭐ ⏱ 1 min The tone of the last sentence of Text 1 is best described as
 **A** hopeless · **B** cheerful and excited · **C** angry and blaming · **D** concerned, placing some responsibility on people · **E** neutral and detached
 
-**9.** ⭐⭐ ⏱ 45 s In Text 2, the line "a hair's width each year, no more" refers to
+**8.** ⭐⭐ ⏱ 45 s In Text 2, the line "a hair's width each year, no more" refers to
 **A** how fast the stromatolite grows · **B** the size of the microbes · **C** how thin the tide is · **D** the age of the shore · **E** the amount of salt in the water
 
-**10.** ⭐⭐⭐ ⏱ 1 min In Text 2, the "gift / no one had asked for" is
+**9.** ⭐⭐⭐ ⏱ 1 min In Text 2, the "gift / no one had asked for" is
 **A** sunlight · **B** salt · **C** oxygen · **D** sand · **E** the tide
 
-**11.** ⭐⭐⭐ ⏱ 1 min Which technique does Text 3 rely on **most** to persuade?
-**A** statistics from a survey · **B** a quotation from an expert · **C** a personal story · **D** humour · **E** direct commands and an appeal to the reader's sense of wonder
+**10.** ⭐⭐⭐ ⏱ 1 min *(both texts)* Which line of Text 2 matches the reason Text 1 gives in ¶6 for the boardwalk?
+**A** "I am the patient one." · **B** "Snails cannot climb my salt-bitter shore." · **C** "Look, but do not step." · **D** "my ancestors breathed out a gift" · **E** "I have time."
 
-**12.** ⭐⭐⭐ The poem ends: "I have time. / Do you?" Give **two** different meanings of *Do you?* Support one of them with a detail from Text 1.
+Time taken: ______ min Score: ______ / 10
 
-<!-- lines:5 -->
-
-### Word power: Greek building blocks ⏱ ~3 min
+### Word power: Greek building blocks ⏱ 3 min
 Scientists build words from Greek parts. **micro** = small · **bio** = life · **photo** = light · **syn/sym** = together · **lith** = stone · **hyper** = over, beyond · **graph** = write, draw · **logy** = study of
-**13.** Use the parts to give the meaning of each word.
+
+**W1.** Use the parts to give the meaning of each word.
 a) *microbe* ________________________ b) *monolith* (*mono* = one) ________________________
 c) *biography* ________________________ d) *hypersaline* (*sal* = salt) ________________________
-**14.** Build a word from the parts that means: a) the study of life ____________ b) writing done with light (a picture) ____________
 
-### Compare the texts ⏱ ~3 min
-**15.** ⭐⭐⭐ Complete the table.
-
-| | Text 1 · information | Text 2 · poem | Text 3 · notice |
-|---|---|---|---|
-| Main purpose | | | |
-| One language feature it uses, with an example | | | |
-| How it shows the domes are **ancient** | | | |
+**W2.** Build a word from the parts that means: a) the study of life ____________ b) writing done with light (a picture) ____________
 
 ---
 
-## Part C · Quantitative Reasoning ⏱ ~14 min
+## Part C · Quantitative Reasoning ⏱ 18 min
 
-### Strategy: order, estimate, work backwards
+### New skill: order, estimate, work backwards
 - **Order of operations:** brackets → powers → × and ÷ (left to right) → + and − (left to right).
-- **Estimate first.** A quick rough answer rules out options before you calculate.
-- **Last-digit check.** 23 × 48 must end in 4, because 3 × 8 = 24.
-- **Work backwards.** If you know the end result, undo each step in reverse order with the inverse operation. Or **test the options** in the question: often faster than algebra.
+- **Estimate first.** A rough answer rules out options before you calculate. **Last-digit check:** 23 × 48 must end in 4, because 3 × 8 = 24.
+- **Work backwards.** If you know the end result, undo each step in reverse order with the inverse operation. Or **test the options**: start with the middle-sized one, then go up or down.
 
 > **Worked example 1.** 48 − 6 × (5 − 2)² ÷ 3 → brackets: 3 → power: 9 → 6 × 9 = 54, 54 ÷ 3 = 18 → 48 − 18 = **30**.
 >
 > **Worked example 2.** *Ava thinks of a number, doubles it, subtracts 7, then divides by 3. The answer is 9.* Undo in reverse: 9 × 3 = 27 → 27 + 7 = 34 → 34 ÷ 2 = **17**. Check forwards: 17 → 34 → 27 → 9 ✓
->
-> **Worked example 3.** *Which is closest to 398 × 51?* **A** 19 000 **B** 20 300 **C** 21 000 **D** 203 000 **E** 2 030. Estimate 400 × 50 = 20 000, so D and E are out. 398 × 51 = 398 × 50 + 398 = 19 900 + 398 = 20 298 → **B**.
 
-### Practice ⭐ → ⭐⭐⭐
+### Practice ⭐ → ⭐⭐⭐ (≈ 7 min)
 
-**1.** ⭐ ⏱ 30 s 7 + 3 × 8 − 4 ÷ 2 =
+**C1.** ⭐ ⏱ 30 s 7 + 3 × 8 − 4 ÷ 2 =
 **A** 38 · **B** 29 · **C** 76 · **D** 27 · **E** 13
 
-**2.** ⭐ ⏱ 30 s Which number is 1 000 less than 3 400 250?
-**A** 3 300 250 · **B** 3 401 250 · **C** 3 400 150 · **D** 3 399 250 · **E** 2 400 250
-
-**3.** ⭐⭐ ⏱ 45 s Mia spent half her money on a book, then \$6 on lunch. She had \$14 left. How much did she start with?
+**C2.** ⭐⭐ ⏱ 45 s Mia spent half her money on a book, then \$6 on lunch. She had \$14 left. How much did she start with?
 **A** \$20 · **B** \$34 · **C** \$40 · **D** \$28 · **E** \$46
 
-**4.** ⭐⭐ ⏱ 45 s A school orders 23 boxes of pencils with 48 pencils in each box. Exactly how many pencils is that? *(Use an estimate and the last digit; you shouldn't need to multiply fully.)*
+**C3.** ⭐⭐ ⏱ 45 s A school orders 23 boxes of pencils with 48 pencils in each box. Exactly how many pencils is that? *(Use an estimate and the last digit.)*
 **A** 1 004 · **B** 984 · **C** 1 140 · **D** 11 040 · **E** 1 104
 
-**5.** ⭐⭐ ⏱ 1 min Which has the greatest value?
-**A** 15% of 420 · **B** ¾ of 80 · **C** 0.6 × 95 · **D** 125 ÷ 2 · **E** 8² − 3
+**C4.** ⭐⭐⭐ ⏱ 1 min A number is multiplied by 4, then 12 is added, and the result is divided by 8. The answer is 7.5. What was the number?
+**A** 12 · **B** 18 · **C** 48 · **D** 60 · **E** 15
 
-<!-- work:2 -->
-
-**6.** ⭐⭐ ⏱ 1 min Three consecutive whole numbers add up to 168. What is the largest of them?
-**A** 55 · **B** 56 · **C** 57 · **D** 58 · **E** 84
-
-**7.** ⭐⭐⭐ ⏱ 1 min A number is multiplied by 4, then 12 is added, and the result is divided by 8. The answer is 7.5. What was the number?
-**A** 15 · **B** 18 · **C** 48 · **D** 60 · **E** 12
-
-<!-- work:2 -->
-
-**8.** ⭐⭐⭐ ⏱ 1 min 15 s In the three-digit number 6□4, the box stands for one missing digit. How many different digits could go in the box so that the number is divisible by **12**?
-**A** 0 · **B** 1 · **C** 2 · **D** 3 · **E** 5
-
-<!-- work:3 -->
-
-**9.** ⭐⭐⭐ ⏱ 1 min 30 s A gecko is climbing the outside of a 20 m Wheatbelt grain silo. Each day it climbs 5 m; each night it slides back 3 m. It starts at the bottom on the morning of Day 1. On which day does it reach the top?
+**C5.** ⭐⭐⭐ ⏱ 1 min 30 s A gecko is climbing the outside of a 20 m Wheatbelt grain silo. Each day it climbs 5 m; each night it slides back 3 m. It starts at the bottom on the morning of Day 1. On which day does it reach the top?
 **A** Day 4 · **B** Day 7 · **C** Day 8 · **D** Day 9 · **E** Day 10
 
-<!-- work:3 -->
+**C6.** ⭐⭐⭐ ⏱ 1 min 15 s In the three-digit number 6□4, the box stands for one missing digit. How many different digits could go in the box so that the number is divisible by **12**?
+**A** 0 · **B** 1 · **C** 2 · **D** 3 · **E** 5
+
+<!-- work:4 -->
+
+### Mixed revision: Year 5–6 number, measurement and fractions (≈ 7 min)
+
+**M1.** ⭐⭐ ⏱ 1 min Which fraction is the **largest**?
+**A** 2⁄3 · **B** 5⁄8 · **C** 3⁄5 · **D** 7⁄12 · **E** 11⁄20
+
+**M2.** ⭐⭐ ⏱ 45 s A garden bed is 3.2 m long and 150 cm wide. What is its area?
+**A** 480 m² · **B** 9.4 m² · **C** 4.7 m² · **D** 48 m² · **E** 4.8 m²
+
+**M3.** ⭐⭐ ⏱ 1 min A train leaves Perth at 8:47 am and arrives at 12:15 pm (made-up times). How long is the trip?
+**A** 3 h 68 min · **B** 3 h 28 min · **C** 4 h 28 min · **D** 3 h 32 min · **E** 4 h 32 min
+
+**M4.** ⭐⭐ ⏱ 30 s 0.4 × 0.3 =
+**A** 1.2 · **B** 0.7 · **C** 12 · **D** 0.12 · **E** 0.012
+
+**M5.** ⭐⭐⭐ ⏱ 1 min A \$60 jacket is reduced by 15%. What is the sale price?
+**A** \$51 · **B** \$45 · **C** \$9 · **D** \$54 · **E** \$69
+
+**M6.** ⭐⭐⭐ ⏱ 1 min 15 s A water tank is ⅔ full. After 12 L is used, it is ½ full. How many litres does the tank hold when full?
+**A** 36 · **B** 24 · **C** 72 · **D** 48 · **E** 144
+
+<!-- work:4 -->
+
+### 🔗 Connections (≈ 2 min)
+**K1.** ⭐⭐ ⏱ 1 min A stromatolite dome in Hamelin Pool is 1.2 m tall. If it grew at the rate in ¶2 of Text 1 the whole time, roughly how many years has it been growing?
+**A** 360 · **B** 4 000 · **C** 400 · **D** 40 000 · **E** 4
+
+<!-- work:2 -->
+
+Score: C ______ / 6 M ______ / 6 K ______ / 1 Time taken: ______ min
 
 ---
 
-## Part D · Abstract Reasoning ⏱ ~10 min
+## Part D · Abstract Reasoning ⏱ 15 min
 
-### Strategy: one feature at a time with SNAP-R
-A **series** changes step by step. Don't stare at the whole picture: check **one feature at a time**.
+### SNAP-R: the five things to check
 
 | | Ask yourself… |
 |---|---|
@@ -231,128 +208,82 @@ A **series** changes step by step. Don't stare at the whole picture: check **one
 | **P**attern (shading) | Does the shading cycle (white → light → dark…)? Every step, or every second step? |
 | **R**otation / reflection | Does it turn? Which way, and by how much: 45°, 90°, 180°? Is it a mirror image? |
 
-**Predict the answer before you look at the options**, then eliminate any option that breaks a rule.
+### The routine: use it on every puzzle
+1. **Cover** the options with your hand or a card.
+2. **Name the rule** with **SNAP-R**, one feature at a time. Write it in the margin in a few words: *"turns 90° cw; shading W-L-D"*.
+3. **Sketch** the answer: a quick doodle, or a few words.
+4. **Match.** Uncover the options, find your sketch, and cross out any option that breaks a rule.
 
 > **Worked example.**
 >
-> ![Worked example: an L-shape in three boxes, then a question mark, with options A to E](diagrams/ar-worked.svg)
+> ![Worked example: an L-shape in three boxes, then a question mark, options A to E](diagrams/ar-worked.svg)
 >
-> **S:** always an L. **N:** one shape. **A:** stays in the centre. **P:** dark, light, dark → next is **light**. **R:** the L turns 90° clockwise each step (upright, lying on its back, upside down) → next is lying with its foot at the bottom. Light rules out A. B is a **mirror image**, not a rotation: check where the short foot points. D and E are the wrong turn. Answer **C**.
+> **Cover** the options. **Name:** S always an L · N one shape · A stays in the centre · P dark, light, dark → next is **light** · R turns 90° clockwise each step (upright, lying on its back, upside down) → next lies with its foot at the bottom. *Margin note: "90° cw; dark/light".* **Sketch:** a light L, foot pointing down. **Match:** A is dark (out). B is a **mirror image**, not a turn: check where the short foot points (out). D and E are the wrong turn. Answer **C**.
 
-### Practice: what comes next? ⭐ → ⭐⭐⭐
-*Circle the letter. Write the rules you used on the line (e.g. "turns 90° clockwise; shading cycles every 3").*
+### Practice: what comes next? ⭐ → ⭐⭐⭐ (≈ 6 min)
+*Cover, name, sketch, match. Write your rule note on the line.*
 
 **D1.** ⭐ ⏱ 20 s
 ![Series D1: an arrow in four boxes, then a question mark, options A to E](diagrams/ar-d1.svg)
 Rule: ______________________________________
 
-**D2.** ⭐ ⏱ 20 s
-![Series D2: three lightly shaded shapes, then a question mark, options A to E](diagrams/ar-d2.svg)
-Rule: ______________________________________
+**D2.** ⭐⭐ ⏱ 30 s
+![Series D2: triangles that change shading and direction, then a question mark, options A to E](diagrams/ar-d2.svg)
+Rules: ______________________________________
 
 **D3.** ⭐⭐ ⏱ 30 s
-![Series D3: triangles that change shading and direction, then a question mark, options A to E](diagrams/ar-d3.svg)
+![Series D3: a black dot near a corner and a shape in the centre, then a question mark, options A to E](diagrams/ar-d3.svg)
 Rules: ______________________________________
 
-**D4.** ⭐⭐ ⏱ 30 s
-![Series D4: a black dot near a corner and a shape in the centre, then a question mark, options A to E](diagrams/ar-d4.svg)
+**D4.** ⭐⭐⭐ ⏱ 40 s
+![Series D4: a star in five boxes, changing position and shading, then a question mark, options A to E](diagrams/ar-d4.svg)
 Rules: ______________________________________
 
-**D5.** ⭐⭐ ⏱ 40 s
-![Series D5: a line at different angles above a row of dots, then a question mark, options A to E](diagrams/ar-d5.svg)
+**D5.** ⭐⭐⭐ ⏱ 50 s *(three rules at once)*
+![Series D5: a flag with dots underneath in four boxes, then a question mark, options A to E](diagrams/ar-d5.svg)
 Rules: ______________________________________
 
-**D6.** ⭐⭐⭐ ⏱ 40 s
-![Series D6: a star in five boxes, changing position and shading, then a question mark, options A to E](diagrams/ar-d6.svg)
-Rules: ______________________________________
+### ⏱ AR Sprint: 12 puzzles in 7 minutes
+*Real test pace is about 35 seconds a puzzle. Use the routine, but fast: the rule note can be one word. Over 60 seconds? Guess, flag ⚑ and move on.*
+**▶ START** Time: ______
 
-**D7.** ⭐⭐⭐ ⏱ 40 s
-![Series D7: groups of black dots in five boxes, then a question mark, options A to E](diagrams/ar-d7.svg)
-Rule: ______________________________________
+**S1.**
+![Sprint S1: a circle in four boxes, then a question mark, options A to E](diagrams/ar-s01.svg)
 
-**D8.** ⭐⭐⭐ ⏱ 50 s *(three rules at once)*
-![Series D8: a flag with dots underneath in four boxes, then a question mark, options A to E](diagrams/ar-d8.svg)
-Rules: ______________________________________
+**S2.**
+![Sprint S2: a hatched arrow in four boxes, then a question mark, options A to E](diagrams/ar-s02.svg)
 
-### 🔗 Connections ⏱ ~5 min
-*The session's ideas inside each other.*
+**S3.**
+![Sprint S3: four circles in a square, some dark, then a question mark, options A to E](diagrams/ar-s03.svg)
 
-**K1.** ⭐⭐ (Reading → Quantitative) At about 0.3 mm a year, roughly how many years would a stromatolite take to grow **1 metre** tall? Round sensibly. ________________ years
+**S4.**
+![Sprint S4: a square with a black dot on its border, then a question mark, options A to E](diagrams/ar-s04.svg)
 
-<!-- work:2 -->
+**S5.**
+![Sprint S5: groups of black dots in five boxes, then a question mark, options A to E](diagrams/ar-s05.svg)
 
-**K2.** ⭐⭐⭐ (Reading → Quantitative) Imagine Earth's 4.5-billion-year history squeezed into **one day**, from 00:00 (Earth forms) to midnight (today). On this clock, **1 hour ≈ 187.5 million years**.
+**S6.**
+![Sprint S6: three lightly shaded shapes, then a question mark, options A to E](diagrams/ar-s06.svg)
 
-![A 24-hour timeline from Earth forming at 00:00 to today at midnight](diagrams/earth-day.svg)
+**S7.**
+![Sprint S7: a line at different angles above a row of dots, then a question mark, options A to E](diagrams/ar-s07.svg)
 
-a) The Pilbara fossil stromatolites (¶4) are about 3.5 billion years old. That is 1 billion years after Earth formed. At what time on the clock did they form? Mark **P** on the timeline. ________
+**S8.**
+![Sprint S8: a square in four boxes changing size and shading, then a question mark, options A to E](diagrams/ar-s08.svg)
 
-b) Oxygen began to build up in the air about 2.4 billion years ago. Mark **O** and write the time. ________
+**S9.**
+![Sprint S9: groups of small triangles, then a question mark, options A to E](diagrams/ar-s09.svg)
 
-c) Modern humans have existed for roughly 300 000 years. About how many **seconds** before midnight do we appear? *(Hint: 1 day = 86 400 s.)* ________
+**S10.**
+![Sprint S10: a patterned triangle turning, then a question mark, options A to E](diagrams/ar-s10.svg)
 
-<!-- work:4 -->
+**S11.**
+![Sprint S11: a small chevron that changes direction and height, then a question mark, options A to E](diagrams/ar-s11.svg)
 
-**K3.** ⭐⭐ (Abstract → Quantitative) The dots in D7 follow the rule "add the two before". Continue the pattern: 1, 1, 2, 3, 5, 8, ____, ____, ____, ____. What is the 10th number? ________
+**S12.**
+![Sprint S12: a black dot and a white ring moving around the corners, then a question mark, options A to E](diagrams/ar-s12.svg)
 
----
-
-## Part E · Timed mini-test ⏱ 12 min
-*Set a timer for **12 minutes**. One minute per question on average. Flag ⚑ any you skip, and come back if you have time. Fill in the grid as you go.*
-
-> ### Text 4 · The Tree That Came Back
-> In 1994, a park officer exploring a remote, steep-sided gorge in the Wollemi National Park, north-west of Sydney, noticed trees with strange, bubbly bark that he could not identify. Botanists soon confirmed his hunch: the Wollemi pine was a species unknown to science, closely related to trees known only from fossils tens of millions of years old. Newspapers called it a "living fossil". Fewer than one hundred mature trees grow in the wild, so their exact location is kept secret to protect them from visitors' boots and from disease carried on shoes. Instead, botanists propagated thousands of seedlings and sold them to gardeners, so that the public could see the tree without ever having to find the gorge.
-
-**E1.** ⏱ 45 s In this text, *propagated* most nearly means
-**A** destroyed · **B** advertised · **C** grew new plants from · **D** studied closely · **E** hid
-
-**E2.** ⏱ 1 min The location of the wild trees is kept secret mainly because
-**A** visitors could damage the trees or spread disease · **B** botanists want to sell more seedlings · **C** the gorge is dangerous for walkers · **D** the trees are worth a lot of money · **E** scientists have not finished studying them
-
-**E3.** ⏱ 1 min What is the main purpose of the final sentence?
-**A** to criticise gardeners · **B** to show the tree is no longer rare · **C** to describe how seedlings are grown · **D** to explain how people can see the tree without harming the wild ones · **E** to argue that the gorge should be opened
-
-**E4.** ⏱ 1 min Which statement would the writer of Text 4 **and** the writer of Text 3 both agree with?
-**A** Rare living things should be studied by everyone. · **B** Fossils are more interesting than living plants. · **C** Seedlings should be sold to raise money. · **D** Boardwalks should be built in every national park. · **E** Visitors' feet can harm precious living things.
-
-**E5.** ⏱ 45 s 2 006 × 5 =
-**A** 10 003 · **B** 10 030 · **C** 10 300 · **D** 1 030 · **E** 100 030
-
-**E6.** ⏱ 1 min Kai is 4 years older than Lena. In 3 years' time their ages will add up to 30. How old is Lena now?
-**A** 10 · **B** 13 · **C** 14 · **D** 11.5 · **E** 7
-
-**E7.** ⏱ 1 min Which number is exactly halfway between 2.6 and 4.1?
-**A** 3.5 · **B** 3.3 · **C** 3.35 · **D** 3.45 · **E** 1.5
-
-**E8.** ⏱ 1 min 15 s Rottnest ferry tickets (made-up prices) cost \$7 for a child and \$12 for an adult. A group of 8 paid \$81 altogether. How many adults were in the group?
-**A** 3 · **B** 4 · **C** 5 · **D** 6 · **E** 8
-
-<!-- work:3 -->
-
-**E9.** ⏱ 30 s
-![Mini-test series E9: a circle in four boxes, then a question mark, options A to E](diagrams/ar-t1.svg)
-
-**E10.** ⏱ 30 s
-![Mini-test series E10: a hatched arrow in four boxes, then a question mark, options A to E](diagrams/ar-t2.svg)
-
-**E11.** ⏱ 30 s
-![Mini-test series E11: four circles in a square, some dark, then a question mark, options A to E](diagrams/ar-t3.svg)
-
-**E12.** ⏱ 40 s
-![Mini-test series E12: a square with a black dot on its border, then a question mark, options A to E](diagrams/ar-t4.svg)
-
-**Answer grid** *(circle one letter each; ⚑ = flagged)*
-
-| Q | | | | | | ⚑ | Q | | | | | | ⚑ |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| E1 | A | B | C | D | E | | E7 | A | B | C | D | E | |
-| E2 | A | B | C | D | E | | E8 | A | B | C | D | E | |
-| E3 | A | B | C | D | E | | E9 | A | B | C | D | E | |
-| E4 | A | B | C | D | E | | E10 | A | B | C | D | E | |
-| E5 | A | B | C | D | E | | E11 | A | B | C | D | E | |
-| E6 | A | B | C | D | E | | E12 | A | B | C | D | E | |
-
-Time taken: ______ min Score: ______ / 12 Questions flagged: ______
+**■ STOP** Time: ______ Score: ______ / 12 Puzzles over 60 s: ______
 
 ---
 
@@ -360,30 +291,23 @@ Time taken: ______ min Score: ______ / 12 Questions flagged: ______
 
 ![Picture prompt: a football is wedged high in the branches of a tall gum tree in a suburban park; a ladder leans against the trunk but stops far short of it; a bike and a school bag lie on the grass](diagrams/stimulus-footy-tree-large.svg)
 
-**Task.** Use the picture as the starting point for a **story**. Your story might be about the picture, or the picture might be only one moment in it. You have **25 minutes** in total, including planning and checking.
+**Task.** Use the picture as the starting point for a **story**. Your story might be about the picture, or the picture might be only one moment in it. You have **25 minutes** in total, including planning and checking. *This is also your writing sample for the diagnostic.*
 
-**Plan (4 min).** *Most people will write about getting the ball down. Push past the first idea: whose ball is it, who brought the ladder, and why did they stop?*
+**Plan ⏱ 3 min.** *Most people will write about getting the ball down. Push past the first idea: whose ball is it, who brought the ladder, and why did they stop?*
 
-| See (what is actually there?) | Think (what could it mean?) | Wonder (what if…?) |
-|---|---|---|
-| | | |
-
-My angle (the idea most people *won't* choose): ________________________________________
-Whose point of view? ______________ Message or feeling I want the reader left with: ______________________
-
-| Hook (first line) | Problem | Turning point | Resolution | Last line (echo the start?) |
+| My angle (what most people *won't* choose) | Whose point of view? | Hook (first line) | Problem → turning point | Last line (echo the start?) |
 |---|---|---|---|---|
-| | | | | |
+| <br><br><br> | | | | |
 
-**Write (17 min).** Aim for **250–350 words**. Paragraph each time the time, place, speaker or focus changes.
+**Write ⏱ 18 min.** Aim for **250–350 words**. Start a new paragraph each time the time, place, speaker or focus changes.
 
-<!-- lines:34 -->
+<!-- lines:32 -->
 
-**Check (4 min).** Tick each one.
+**Check ⏱ 4 min.** Tick each one.
 - [ ] My opening drops the reader into the action or a striking image.
 - [ ] Something changes: a problem, a choice, a discovery.
 - [ ] I *show* feelings through actions, senses and dialogue instead of naming them.
-- [ ] I used at least three precise or unusual words (and checked their spelling).
+- [ ] I used at least three precise or unusual words, and **circled three words I am unsure how to spell**.
 - [ ] My sentences vary: short for impact, longer for description; at least one begins with a verb or an adverb.
 - [ ] My ending is deliberate, not "and then I woke up".
 
@@ -391,148 +315,171 @@ Whose point of view? ______________ Message or feeling I want the reader left wi
 
 ---
 
-## Part G · Challenge ⏱ ~10 min
+## Error Log & self-check ⏱ 3 min
+**Log every wrong answer on your Error Log (`GATE-S01-EL`) with its trap code.** Start with the diagnostic, then Parts B, C and D. For each one, write *the one thing you missed*. Copy any misspelt words from your story into *My words to learn*. Your tutor will turn your logged items into new versions for the next warm-up.
 
-**G1.** ⭐⭐⭐⭐ Use each of the digits 1, 2, 3, 4, 5 and 6 **exactly once** to make two three-digit numbers. What is the **smallest possible positive difference** between them? Show your best pair.
+**My pace today**
 
-<!-- work:4 -->
+| | Reached in time | Score | Fastest / slowest item |
+|---|---|---|---|
+| Diagnostic: Reading (9 min) | ____ / 10 | ____ / 10 | |
+| Diagnostic: Quantitative (10 min) | ____ / 10 | ____ / 10 | |
+| Diagnostic: Abstract (7 min) | ____ / 12 | ____ / 12 | |
+| Part B reading (12 min) | ____ / 10 | ____ / 10 | |
+| AR Sprint (7 min) | ____ / 12 | ____ / 12 | |
+| Writing (25 min) | words: ______ | | |
 
-**G2.** ⭐⭐⭐⭐ ⏱ 1 min 30 s How many whole numbers from 1 to 200 are divisible by 3 or by 5, **but not by both**?
-**A** 66 · **B** 80 · **C** 93 · **D** 106 · **E** 119
-
-<!-- work:3 -->
-
-**G3.** ⭐⭐⭐⭐ ⏱ 50 s *(two rules that repeat at different speeds)*
-![Challenge series G3: five shapes changing type and shading, then a question mark, options A to E](diagrams/ar-g1.svg)
-
-**G4.** ⭐⭐⭐⭐ ⏱ 50 s *(the rule itself changes)*
-![Challenge series G4: a chevron turning by different amounts, then a question mark, options A to E](diagrams/ar-g2.svg)
-
----
-
-### Self-check
 - [ ] I proved my reading answers with words from the text.
-- [ ] I can name the five distractor traps.
+- [ ] I can name the trap codes and cross out trap options.
 - [ ] I can work backwards and test options in quantitative problems.
-- [ ] I can use SNAP-R to find more than one rule in a series.
+- [ ] I used *Cover → Name → Sketch → Match* on every abstract puzzle.
 - [ ] I finished a story in 25 minutes.
+- [ ] I logged every wrong answer with a trap code.
 
-**My pace today:** mini-test ______ questions in ______ minutes. The area that felt hardest: ________________
+**My top trap today:** ______________ **The test that felt hardest:** ______________
 
 ---
 
 ## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
-*This session's 15 words: science and heritage words from the texts. Tricky letter strings to watch: **ph** for /f/ (photosynthesis, atmosphere, phenomenon), **y** for /i/ (cyanobacteria, photosynthesis), **double l, double n** (millennia), **-ible / -ile** (fragile), **-ment** (sediment), **-tion** (evaporation, conservation, transformation).*
+*This session's 15 words: **8 useful words** from Texts 1 and 2 (you will meet them in any subject), **4 question words** that appear in test questions, and **3 of your own words** from your Error Log. Tricky parts to watch: double **c** (accumulate), **-ence** (evidence), **-ary** (ordinary), **-ile** (fragile), **-tient** (patient), **ph** for /f/ (paraphrase), **-ant** (relevant).*
 
 | # | Word | Root/origin | Meaning | Use it in a sentence |
 |---|---|---|---|---|
-| 1 | **stromatolite** | Greek *strōma*, layer or bed + *lithos*, stone | a layered rock-like structure built by microbes trapping sediment | The **stromatolite** grows by only a fraction of a millimetre each year. |
-| 2 | **microbial** | Greek *mikros*, small + *bios*, life | made of or caused by microbes (living things too small to see) | A **microbial** film coats the top of every dome in Hamelin Pool. |
-| 3 | **photosynthesis** | Greek *phōs*, light + *synthesis*, putting together | how plants and some microbes use sunlight to make food from water and carbon dioxide | **Photosynthesis** by ancient microbes released the oxygen we breathe today. |
-| 4 | **atmosphere** | Greek *atmos*, vapour + *sphaira*, ball | the layer of gases surrounding a planet | Oxygen began to build up in Earth's **atmosphere** about 2.4 billion years ago. |
-| 5 | **hypersaline** | Greek *hyper*, over + Latin *sal*, salt | far saltier than normal seawater | Few snails can survive in the **hypersaline** water of Hamelin Pool. |
-| 6 | **sediment** | Latin *sedere*, to sit or settle | fine grains of sand, mud or shell that settle out of water | Each tide leaves a dusting of **sediment** on the sticky microbial mat. |
-| 7 | **evaporation** | Latin *e-*, out + *vapor*, steam | the change of a liquid into a gas, often caused by heat | Rapid **evaporation** in the hot sun makes the pool saltier. |
-| 8 | **accumulate** | Latin *ad-*, to + *cumulus*, a heap | to gather or build up gradually | Over millions of years, oxygen began to **accumulate** in the air. |
-| 9 | **millennia** | Latin *mille*, thousand + *annus*, year | thousands of years (singular: *millennium*) | Some of the domes have been growing for **millennia**. |
-| 10 | **fragile** | Latin *frangere*, to break | easily broken or damaged | The domes are so **fragile** that one footprint can crush them. |
-| 11 | **conservation** | Latin *con-*, together + *servare*, to keep safe | the protection of nature, places or objects from harm | **Conservation** rules keep visitors on the boardwalk. |
-| 12 | **phenomenon** | Greek *phainomenon*, a thing that appears (plural: *phenomena*) | a fact or event that can be observed, especially an unusual one | Living stromatolites are a rare natural **phenomenon**. |
-| 13 | **resilient** | Latin *resilire*, to leap back | able to recover from or survive difficult conditions | Stromatolites have proved remarkably **resilient** over billions of years. |
-| 14 | **heritage** | Old French *heritage*, from Latin *hereditas*, inheritance | valuable things passed down from the past to future generations | Shark Bay is part of the world's natural **heritage**. |
-| 15 | **transformation** | Latin *trans*, across + *forma*, shape | a complete change in form or character | The rise of oxygen caused a **transformation** of life on Earth. |
+| 1 | **ordinary** | Latin *ordo*, order, rank | normal; not special in any way | From the boardwalk the domes look like **ordinary** rocks. |
+| 2 | **evidence** | Latin *e-*, out + *videre*, to see | facts or signs that show something is true | The detective found no **evidence** that the window had been forced. |
+| 3 | **accumulate** | Latin *ad-*, to + *cumulus*, a heap | to gather or build up gradually | Dust and dead leaves **accumulate** in the gutters every autumn. |
+| 4 | **estimate** | Latin *aestimare*, to value | to work out a rough amount or size; a rough calculation | **Estimate** the answer first, so you can rule out silly options. |
+| 5 | **therefore** | Old English *there* + *fore*, for that | for that reason; so | The road was flooded; **therefore**, the bus took the long way round. |
+| 6 | **fragile** | Latin *frangere*, to break | easily broken or damaged | Wrap the **fragile** glasses in newspaper before you pack them. |
+| 7 | **ancestor** | Latin *ante*, before + *cedere*, to go | a person or living thing from long ago that a later one is descended from | My great-great-grandmother is the **ancestor** who sailed to Fremantle. |
+| 8 | **patient** | Latin *pati*, to bear, endure | able to wait calmly without getting annoyed | A **patient** reader checks the paragraph again before choosing. |
+| 9 | **infer** | Latin *in*, in + *ferre*, to carry | to work something out from clues, when it is not stated | From her shaking hands we can **infer** that Mina is nervous. |
+| 10 | **literal** | Latin *littera*, a letter | exactly what the words say, not a hidden meaning | A **literal** question can be answered straight from the text. |
+| 11 | **relevant** | Latin *relevare*, to raise up | connected to what is being asked or discussed | That fact is true, but it is not **relevant** to this question. |
+| 12 | **paraphrase** | Greek *para*, beside + *phrazein*, to tell | to say the same meaning in different words | **Paraphrase** the line in your own words before you look at the options. |
+| 13 | *My word:* | | | |
+| 14 | *My word:* | | | |
+| 15 | *My word:* | | | |
+
+*Rows 13–15: copy three words you misspelt (from your Error Log's "My words" list). Fill in the meaning and your own sentence.*
 
 ### Cloze passage
-Fill each gap with a word from the list. Use each word only once. **Challenge:** cover the word bank and try without it first.
+Fill each gap with a word from the list (rows 1–12). Use each word once; you may need to add *-s* or *-ed*. **Challenge:** cover the word bank and try without it first.
 
-> **Word bank:** millennia · hypersaline · conservation · microbial · evaporation · fragile · atmosphere · sediment · phenomenon · accumulate · photosynthesis · resilient
+> **Word bank:** patient · literal · ordinary · infer · therefore · ancestors · estimate · relevant · evidence · fragile · paraphrase · accumulated
 >
-> Visitors to Hamelin Pool often expect to see something spectacular. Instead they find low grey lumps at the water's edge. Only when a ranger explains what they are looking at do people realise they are witnessing a rare natural (1) __________. Each lump is covered by a thin (2) __________ mat. Through (3) __________, the microbes in the mat use sunlight to make food. Grains of (4) __________ stick to the mat, and slowly the layers (5) __________. Because the sun is so fierce, (6) __________ removes water from the shallow bay faster than the ocean can replace it, so the water is (7) __________. That is bad news for snails but good news for the microbes.
+> At the WA Museum, a slice of fossil stromatolite sits in a glass case. To most visitors it looks like an (1) __________ striped rock, but geologists treat it as (2) __________ of some of Earth's earliest life. Its thin layers (3) __________ so slowly that scientists can only (4) __________ how long each one took. The slice is old and (5) __________, and (6) __________ nobody is allowed to touch it. A (7) __________ guide reads out the poem *Slow*, in which a living dome remembers its (8) __________, the microbes that slowly filled the empty sky with oxygen.
 >
-> Billions of years ago, microbes like these changed the gases in Earth's (8) __________, making animal life possible. They are tough: they have been (9) __________ through ice ages and sea-level changes. Yet each dome is also (10) __________, and a careless step can destroy what took (11) __________ to grow. That is why (12) __________ officers ask every visitor to stay on the boardwalk.
+> Reading tests work in a similar way. A (9) __________ question asks for something the text states directly. Other questions ask you to (10) __________ what the writer only hints at. When you (11) __________ a line in your own words, check that it is (12) __________ to the question, not just true.
 
-### Look · Say · Cover · Write · Check
-| Word | Write it | ✓ | Write it again | ✓ |
+### Say it → Cover → Write from memory → Check → Fix
+*Say the word in syllables (ac·cu·mu·late). Cover it. Write it from memory. Check letter by letter. If it is wrong, fix it: underline the tricky part, then try again later.*
+
+| Word | Attempt 1 (from memory) | ✓ or fix | Attempt 2 (later) | ✓ |
 |---|---|---|---|---|
-| stromatolite | | | | |
-| microbial | | | | |
-| photosynthesis | | | | |
-| atmosphere | | | | |
-| hypersaline | | | | |
-| sediment | | | | |
-| evaporation | | | | |
+| ordinary | | | | |
+| evidence | | | | |
 | accumulate | | | | |
-| millennia | | | | |
+| estimate | | | | |
+| therefore | | | | |
 | fragile | | | | |
-| conservation | | | | |
-| phenomenon | | | | |
-| resilient | | | | |
-| heritage | | | | |
-| transformation | | | | |
+| ancestor | | | | |
+| patient | | | | |
+| infer *(inferred, inferring)* | | | | |
+| literal | | | | |
+| relevant | | | | |
+| paraphrase | | | | |
+| *My word:* | | | | |
+| *My word:* | | | | |
+| *My word:* | | | | |
 
 ---
 
 ## ⚡ Fast-finisher bank ⏱ ~35 min
-*Graded ⭐⭐ → ⭐⭐⭐⭐. Do them in any order. Time targets in brackets.*
+*Graded ⭐⭐ → ⭐⭐⭐⭐. Start with the Challenge, then pick from the banks. Time targets in brackets. Log any you get wrong on your Error Log.*
 
-### Quantitative Reasoning
-**X1.** ⭐⭐ (30 s) 3.6 × 25 = ________ *(Hint: × 100 ÷ 4.)*
+### Challenge: beyond the test
+**G1.** ⭐⭐⭐⭐ Use each of the digits 1, 2, 3, 4, 5 and 6 **exactly once** to make two three-digit numbers. What is the **smallest possible positive difference** between them? Show your best pair.
 
-**X2.** ⭐⭐ (45 s) Find the missing number: 7 × □ − 15 = 4 × 12  □ = ________
+<!-- work:3 -->
 
-**X3.** ⭐⭐ (45 s) A coach leaves Denham at 7:45 am and arrives in Perth 10 hours 35 minutes later. What time does it arrive? ________
+**G2.** ⭐⭐⭐⭐ (1 min 30 s) How many whole numbers from 1 to 200 are divisible by 3 or by 5, **but not by both**?
+**A** 66 · **B** 93 · **C** 80 · **D** 106 · **E** 119
 
-**X4.** ⭐⭐⭐ (1 min) Sam has twice as many marbles as Tia. Sam gives Tia 12 marbles, and now they have the same number. How many marbles do they have **altogether**?
+<!-- work:2 -->
+
+**G3.** ⭐⭐⭐⭐ (50 s) *(two rules that repeat at different speeds)*
+![Challenge series G3: five shapes changing type and shading, then a question mark, options A to E](diagrams/ar-g1.svg)
+
+**G4.** ⭐⭐⭐⭐ (50 s) *(the rule itself changes)*
+![Challenge series G4: a chevron turning by different amounts, then a question mark, options A to E](diagrams/ar-g2.svg)
+
+### Quantitative Reasoning bank
+**Q1.** ⭐⭐ (30 s) Which number is 1 000 less than 3 400 250?
+**A** 3 300 250 · **B** 3 401 250 · **C** 3 400 150 · **D** 3 399 250 · **E** 2 400 250
+
+**Q2.** ⭐⭐ (1 min) Which has the greatest value?
+**A** 15% of 420 · **B** ¾ of 80 · **C** 0.6 × 95 · **D** 125 ÷ 2 · **E** 8² − 3
+
+**Q3.** ⭐⭐ (45 s) Three consecutive whole numbers add up to 168. What is the largest of them?
+**A** 55 · **B** 56 · **C** 84 · **D** 58 · **E** 57
+
+**Q4.** ⭐⭐ (30 s) 2 006 × 5 =
+**A** 10 003 · **B** 10 030 · **C** 10 300 · **D** 1 030 · **E** 100 030
+
+**Q5.** ⭐⭐⭐ (1 min) Kai is 4 years older than Lena. In 3 years' time their ages will add up to 30. How old is Lena now?
+**A** 10 · **B** 13 · **C** 14 · **D** 11.5 · **E** 7
+
+**Q6.** ⭐⭐⭐ (1 min) Which number is exactly halfway between 2.6 and 4.1?
+**A** 3.5 · **B** 3.3 · **C** 3.35 · **D** 3.45 · **E** 1.5
+
+**Q7.** ⭐⭐⭐ (1 min 15 s) Rottnest ferry tickets (made-up prices) cost \$7 for a child and \$12 for an adult. A group of 8 paid \$81 altogether. How many adults were in the group?
+**A** 3 · **B** 4 · **C** 6 · **D** 8 · **E** 5
+
+**Q8.** ⭐⭐⭐ (1 min) Sam has twice as many marbles as Tia. Sam gives Tia 12 marbles, and now they have the same number. How many marbles do they have **altogether**?
 **A** 24 · **B** 36 · **C** 48 · **D** 72 · **E** 96
 
-<!-- work:3 -->
-
-**X5.** ⭐⭐⭐ (1 min 15 s) What is the smallest whole number greater than 1 that leaves a remainder of 1 when divided by 2, by 3, by 4, by 5 **and** by 6?
+**Q9.** ⭐⭐⭐ (1 min 15 s) What is the smallest whole number greater than 1 that leaves a remainder of 1 when divided by 2, by 3, by 4, by 5 **and** by 6?
 **A** 31 · **B** 61 · **C** 121 · **D** 721 · **E** 25
-
-<!-- work:3 -->
-
-**X6.** ⭐⭐⭐⭐ (2 min) How many times is the digit **7** written when you write every whole number from 1 to 300?
 
 <!-- work:4 -->
 
-**X7.** ⭐⭐⭐⭐ Investigation: *the 1089 trick.* Choose a three-digit number whose first and last digits differ by at least 2 (e.g. 742). Reverse it (247). Subtract the smaller from the larger (495). Reverse the answer (594) and add (495 + 594). Try three different starting numbers. What do you notice? Can you explain **why** it always happens? *(Hint: what must the middle digit of the subtraction always be?)*
+**Q10.** ⭐⭐⭐⭐ (2 min) How many times is the digit **7** written when you write every whole number from 1 to 300? ________
 
-<!-- work:8 -->
+<!-- work:2 -->
 
-### Abstract Reasoning
-**X8.** ⭐⭐⭐ (40 s) What comes next? *(two rules)*
-![Extension series X8: a small chevron that changes direction and height, then a question mark, options A to E](diagrams/ar-x1.svg)
+**Q11.** ⭐⭐⭐⭐ (3 min) Imagine Earth's 4.5-billion-year history squeezed into **one day**, from 00:00 (Earth forms) to midnight (today). On this clock, **1 hour ≈ 187.5 million years**.
 
-**X9.** ⭐⭐⭐ (40 s) **Odd one out.** Four of these figures follow the same rule. Which one does not? Rule: ______________________
-![Odd one out X9: five shapes A to E, each containing some dots](diagrams/ar-x2.svg)
+![A 24-hour timeline from Earth forming at 00:00 to today at midnight](diagrams/earth-day.svg)
 
-**X10.** ⭐⭐⭐⭐ (50 s) What comes next? *(two things moving in opposite directions)*
-![Extension series X10: a black dot and a white ring moving around the corners, then a question mark, options A to E](diagrams/ar-x3.svg)
+a) The Pilbara fossil stromatolites (Text 1, ¶4) are about 3.5 billion years old. At what time on the clock did they form? Mark **P** on the timeline. ________
+b) Oxygen began to build up in the air about 2.4 billion years ago. Mark **O** and write the time. ________
+c) Modern humans have existed for roughly 300 000 years. About how many **seconds** before midnight do we appear? *(1 day = 86 400 s.)* ________
 
-### Reading and writing
-> ### Text 5 · Field notebook, Hamelin Pool
-> *(An imagined entry by a young geologist.)*
-> **Day 3.** Low tide at 6 am. The wind has dropped at last and the pool is glass. I measured dome 14 again: no visible change, of course. My supervisor laughed when I sighed about it. "You're timing a stromatolite with a human clock," she said. "Try thinking in centuries." I've been staring at fossils of these things for two years, sliced and polished in the lab, layers like the pages of a closed book. Here the book is still being written, one grain at a time. I stood very still on the boardwalk and, for the first time, I felt impatient on their behalf and patient on my own.
+<!-- work:3 -->
 
-**X11.** ⭐⭐⭐ What does the supervisor mean by "You're timing a stromatolite with a human clock"?
+### Abstract Reasoning bank
+**X1.** ⭐⭐⭐ (40 s) **Odd one out.** Four of these figures follow the same rule. Which one does not? Rule: ______________________
+![Odd one out X1: five shapes A to E, each containing some dots](diagrams/ar-x1.svg)
 
-<!-- lines:3 -->
+**X2.** ⭐⭐⭐⭐ (50 s) What comes next? *(two things moving at different speeds, in opposite directions)*
+![Extension series X2: a black dot and a white ring moving around the edge of the box, then a question mark, options A to E](diagrams/ar-x2.svg)
 
-**X12.** ⭐⭐⭐ Explain the simile "layers like the pages of a closed book" and how the writer extends it in the next sentence.
+**X3.** ⭐⭐⭐⭐ (50 s) What comes next? *(look at how the change itself changes)*
+![Extension series X3: groups of black dots in five boxes, then a question mark, options A to E](diagrams/ar-x3.svg)
 
-<!-- lines:4 -->
+### Timed reading set ⏱ 4 min
+> ### Text 3 · The Tree That Came Back
+> In 1994, a park officer exploring a remote, steep-sided gorge in the Wollemi National Park, north-west of Sydney, noticed trees with strange, bubbly bark that he could not identify. Botanists soon confirmed his hunch: the Wollemi pine was a species unknown to science, closely related to trees known only from fossils tens of millions of years old. Newspapers called it a "living fossil". Fewer than one hundred mature trees grow in the wild, so their exact location is kept secret to protect them from visitors' boots and from disease carried on shoes. Instead, botanists propagated thousands of seedlings and sold them to gardeners, so that the public could see the tree without ever having to find the gorge.
 
-**X13.** ⭐⭐⭐⭐ Explain the last sentence. Why might the writer feel "impatient on their behalf and patient on my own"?
+**R1.** (45 s) In this text, *propagated* most nearly means
+**A** destroyed · **B** advertised · **C** grew new plants from · **D** studied closely · **E** hid
 
-<!-- lines:4 -->
+**R2.** (1 min) The location of the wild trees is kept secret mainly because
+**A** visitors could damage the trees or spread disease · **B** botanists want to sell more seedlings · **C** the gorge is dangerous for walkers · **D** the trees are worth a lot of money · **E** scientists have not finished studying them
 
-**X14.** ⭐⭐⭐⭐ *(compare the texts)* Text 2 never uses the word *oxygen*, and Text 3 never mentions the history of life on Earth. Explain how reading Text 1 **changes** the meaning of the poem's third stanza for a reader. Refer to both texts.
+**R3.** (1 min) What is the main purpose of the final sentence?
+**A** to criticise gardeners · **B** to show the tree is no longer rare · **C** to describe how seedlings are grown · **D** to explain how people can see the tree without harming the wild ones · **E** to argue that the gorge should be opened
 
-<!-- lines:6 -->
-
-**X15.** ⭐⭐⭐⭐ Extended task (~12 min). Write a 150-word **explanation for a Year 3 reader** of how a stromatolite grows, with a simple labelled diagram. Use at least four words from this session's word list and explain each one in kid-friendly words.
-
-<!-- draw:6 -->
-
-<!-- lines:14 -->
+**R4.** (1 min) Which idea do Text 3 and Text 1 (¶6) share?
+**A** Rare living things should be studied by everyone. · **B** Fossils are more interesting than living things. · **C** Seedlings should be sold to raise money. · **D** Boardwalks should be built in every national park. · **E** Visitors' feet can harm rare living things.
