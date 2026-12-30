@@ -3,56 +3,45 @@
 
 **Name:** ______________________ **Due:** ____________
 
-*Do the parts in order. Parts 2 and 3 are timed: stop when the timer rings, draw a line, then finish untimed in a different pen so you can see both scores. About a third of the questions revisit Sessions 1–4.*
+*Do the parts in order. Parts 3–5 are timed: when the timer rings, draw a line, then finish in a different pen so you can see both scores. About a third of the questions revisit Sessions 1–4. Log every wrong answer on your Error Log (GATE-S01-EL) with its trap code.*
 
-## 1 · Spelling & vocabulary ⏱ ~12 min
+## 1 · Rewrite one paragraph ⏱ 8 min
+Your tutor has marked your reflective piece from Part F and chosen **one paragraph** to improve. First read the **model response** your tutor shows you (from the answer key) and notice how it moves from *then* to *now*. Then rewrite your paragraph so that it:
+- starts from a **specific** moment or detail (not a general statement)
+- shows what you thought **then** and what you understand **now** (*At the time… · Looking back… · What I did not realise was…*)
+- fixes the one thing your tutor wrote in the margin: ______________________________
 
-**1. Look · Say · Cover · Write · Check** the eight trickiest words from the list. Say the syllables aloud as you write: *e·phem·er·al*, *car·niv·or·ous*.
+<!-- lines:14 -->
 
-| Word | Write it | ✓ | Write it again | ✓ | Once more, without looking | ✓ |
-|---|---|---|---|---|---|---|
-| ephemeral | | | | | | |
-| aestivate | | | | | | |
-| carnivorous | | | | | | |
-| translocation | | | | | | |
-| juvenile | | | | | | |
-| specimen | | | | | | |
-| endangered | | | | | | |
-| ecosystem | | | | | | |
+## 2 · Spelling from memory ⏱ 7 min
+*Someone at home reads each word from the Word List once, with its usage sentence. Write it from memory. Then check every word against the Word List, tick ✓ or write the correct spelling in the **Fix** column. Fixed words go into next session's warm-up.*
 
-**2. Dictation.** Ask someone at home to read these two sentences aloud, slowly, twice. Write them without looking, then check against the answer sheet.
+| # | Write it | Fix | # | Write it | Fix |
+|---|---|---|---|---|---|
+| 1 | | | 9 | | |
+| 2 | | | 10 | | |
+| 3 | | | 11 | | |
+| 4 | | | 12 | | |
+| 5 | | | 13 *(my word)* | | |
+| 6 | | | 14 *(my word)* | | |
+| 7 | | | 15 *(my word)* | | |
+| 8 | | | *Session 4 word* | | |
+
+**Dictation sentences.** The reader reads each sentence twice. Write it, then check it.
 
 <!-- lines:3 -->
 
-**3. Word families.** Each group shares a root. Write what the root means, then add one more word of your own.
-
-| Root | Words | Root means… | One more word |
-|---|---|---|---|
-| *spec / spect* | specimen, inspect, spectator | | |
-| *capt / cept* | captive, capture, intercept | | |
-| *voc / vor* (careful: two different roots!) | carnivore, herbivore, voracious | | |
-| *loc* | translocation, local, location | | |
-
-**4. Precise words.** Choose the best word for each gap: *aestivate · hibernate · ephemeral · permanent · juvenile · specimen*
-a) A lake that holds water all year is ______________; a swamp that dries every summer is ______________.
-b) Bears in cold countries ______________ through winter, but the swamp tortoise must ______________ through summer.
-c) The museum stored the ______________ in a jar, labelled with the date it was collected.
-
-**5. Spaced vocabulary (Sessions 2–4).** Match each word to its meaning by writing the letter.
-______ *aqueduct* ______ *ominous* ______ *referendum* ______ *relentless*
-**A** a vote by all citizens on one question · **B** never stopping or easing · **C** a channel or bridge that carries water · **D** suggesting that something bad is coming
-
-## 2 · Quantitative Reasoning ⏱ 12 min (timed)
+## 3 · Quantitative Reasoning: mixed ⏱ 12 min (timed)
 *Circle the letter. No calculator. Use the margin for working.*
 
-**1.** (45 s) Seven quiz scores were 7, 9, 6, 9, 10, 8 and 9. What is the **range**?
-**A** 4 · **B** 9 · **C** 10 · **D** 3 · **E** 6
+**1.** (45 s) *(Session 1)* I think of a number, divide it by 3, then add 7. The answer is 15. What was my number?
+**A** 24 · **B** 66 · **C** 8 · **D** 38 · **E** 22
 
 **2.** (45 s) One letter is picked at random from the word T O R T O I S E. What is the probability that it is a **T**?
 **A** 2% · **B** 12.5% · **C** 20% · **D** 25% · **E** 2⁄7
 
-**3.** (1 min) Visitors to a wetland (made-up): Monday 12, Tuesday 18, Wednesday 9, Thursday 18, Friday 28. What is the **mean** number of visitors per day?
-**A** 18 · **B** 17 · **C** 85 · **D** 19 · **E** 16
+**3.** (1 min) *(Session 4)* In a triangle, one angle is 38° and another is twice as big. What is the third angle?
+**A** 104° · **B** 66° · **C** 76° · **D** 142° · **E** 246°
 
 **4.** (1 min) In a class of 30, 17 students like reading, 20 like maths and 3 like neither. How many like **both**?
 **A** 7 · **B** 3 · **C** 37 · **D** 13 · **E** 10
@@ -75,44 +64,33 @@ ______ *aqueduct* ______ *ominous* ______ *referendum* ______ *relentless*
 **10.** (1 min 30 s) The mean of four test scores is 72. What score is needed on a fifth test to raise the mean to 75?
 **A** 75 · **B** 78 · **C** 87 · **D** 90 · **E** 3
 
-<!-- work:2 -->
-
 Score in 12 min: ______ / 10  After finishing untimed: ______ / 10
 
-## 3 · Abstract Reasoning ⏱ 6 min (timed)
-*Circle the letter. About 40 seconds each. Questions 7–9 revisit earlier sessions.*
+## 4 · AR Sprint: 12 puzzles in 7 minutes ⏱ 7 min (timed)
+*Cover → Name → Sketch → Match on every puzzle. Circle the letter under each one. H7–H10 revisit Sessions 1, 3 and 4.*
 
-**1.** Which option completes the matrix?
-![Home matrix 1: shapes that turn, bottom-right missing, options A to E](diagrams/ar-h1.svg)
+**H1** Which option completes the matrix? **H2** Which option completes the matrix?
+![Home sprint H1 and H2: a matrix of turning shapes, and a matrix of line figures](diagrams/ar-hw-1.svg)
 
-**2.** Which option completes the matrix?
-![Home matrix 2: line figures combined in the third column, bottom-right missing, options A to E](diagrams/ar-h2.svg)
+**H3** Which option completes the matrix? **H4** Which option completes the matrix?
+![Home sprint H3 and H4: a matrix of line figures, and a matrix of groups of stars](diagrams/ar-hw-2.svg)
 
-**3.** Which option completes the matrix?
-![Home matrix 3: line figures where shared lines cancel, bottom-right missing, options A to E](diagrams/ar-h3.svg)
+**H5** Which option completes the matrix? **H6** Which option completes the matrix?
+![Home sprint H5 and H6: a matrix of shaded shapes, and a dot-grid matrix](diagrams/ar-hw-3.svg)
 
-**4.** Which option completes the matrix?
-![Home matrix 4: groups of stars, bottom-right missing, options A to E](diagrams/ar-h4.svg)
+**H7** What comes next? **H8** The first box changes into the second. Make the same change to the third.
+![Home sprint H7 and H8: a turning flag series, and a mirror-image analogy](diagrams/ar-hw-4.svg)
 
-**5.** Which option completes the matrix?
-![Home matrix 5: pentagons, circles and crosses with different shading, bottom-right missing, options A to E](diagrams/ar-h5.svg)
+**H9** Odd one out. **H10** Make the same change to the third box.
+![Home sprint H9 and H10: five nested shapes, and a turning analogy with an arrow and a square](diagrams/ar-hw-5.svg)
 
-**6.** Which option completes the matrix?
-![Home matrix 6: grids of nine places with black dots, bottom-right missing, options A to E](diagrams/ar-h6.svg)
+**H11** Which option completes the matrix? **H12** What comes next?
+![Home sprint H11 and H12: a matrix of line figures, and a series with a turning line and a moving dot](diagrams/ar-hw-6.svg)
 
-**7.** *(Session 1 · series)* What comes next?
-![Home series 7: a flag that turns and changes shading, then a question mark, options A to E](diagrams/ar-h7.svg)
+Score in 7 min: ______ / 12  After finishing untimed: ______ / 12
 
-**8.** *(Session 4 · reflection)* The first box changes into the second. Make the same change to the third.
-![Home analogy 8: an L-shape and its mirror image; a flag with a dot, then a question mark, options A to E](diagrams/ar-h8.svg)
-
-**9.** *(Session 3 · odd one out)* Which figure is the odd one out?
-![Home odd one out 9: five shapes A to E, each with a small dark shape inside](diagrams/ar-h9.svg)
-
-Score in 6 min: ______ / 9  After finishing untimed: ______ / 9
-
-## 4 · Reading ⏱ ~10 min
-📣 *A persuasive letter with a data table: a different text type from the worksheet's main text. Read the table as carefully as the words.*
+## 5 · Reading ⏱ 10 min (timed)
+📣 *A persuasive letter with a data table. Read the table as carefully as the words.*
 
 > ### Letter to the Editor: Don't Drain Banksia Swamp
 > *(An imagined letter about an imagined swamp, written for this home set. The numbers are made up.)*
@@ -146,18 +124,13 @@ Score in 6 min: ______ / 9  After finishing untimed: ______ / 9
 **4.** (1 min) The question in ¶3 ("Are we really willing…?") is mainly used to
 **A** ask the council for information · **B** admit that the writer is unsure · **C** make readers feel the plan is out of proportion · **D** explain how the car park works · **E** introduce a new topic
 
-**5.** (1 min) Which sentence is a statement of **opinion** rather than fact?
+**5.** (1 min) Which is a statement of **opinion** rather than fact?
 **A** "I urge every reader to oppose this short-sighted plan." · **B** "The council plans to drain Banksia Swamp." · **C** "It does flood every winter." · **D** The school has counted birds each August. · **E** The table shows 31 birds in 2025.
 
-**6.** ⭐⭐⭐ The writer uses the table as evidence. Give **one** way the table supports the argument and **one** limitation of the table as evidence.
+**6.** (45 s) In ¶1, *short-sighted* most nearly means
+**A** unable to see things far away · **B** not thinking about the long-term consequences · **C** cruel · **D** against the law · **E** made in a hurry
 
-<!-- lines:3 -->
+**7.** (1 min 15 s) Which new fact, if true, would most **weaken** the writer's argument?
+**A** More ducks were seen in 2025 than in 2023. · **B** White-faced herons live in many parts of Australia. · **C** The council vote is next month. · **D** The centre's car park is full every weekend of the year. · **E** Grebes dive underwater to catch food.
 
-## 5 · Writing ⏱ ~10 min
-**a) A second quote.** Plan (do not write) a reflective response to: *"Nothing is truly lost until you stop looking."* Fill in the three levels and a one-line angle.
-Literal: ________________________________________
-Metaphorical: ________________________________________
-Personal moment: ________________________________________
-My angle (the idea most people won't choose): ________________________________________
-
-**b) Redraft.** Choose the **weakest paragraph** of your reflective piece from Part F. Rewrite it so that it moves clearly from *then* (what happened, what you thought) to *now* (what you understand). Use at least one of: *At the time… · Looking back… · What I did not realise was…* Write it on the back of your Part F page or in your book.
+Score in 10 min: ______ / 7  After finishing untimed: ______ / 7
