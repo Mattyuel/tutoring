@@ -3,46 +3,51 @@
 
 **Name:** ______________________ **Due:** ____________
 
-*Do the parts in order. The timed parts (2 and 3) are meant to be done with a timer: stop when the time is up, then finish untimed in a different pen so you can see both scores.*
+*Do the parts in order. Parts 4–6 are timed: stop when the time is up, then finish untimed in a different pen so you can see both scores. Mark everything with the answer sheet and **log every wrong answer on your Error Log** with its trap code.*
 
-## 1 · Spelling & vocabulary ⏱ ~12 min
+## 1 · Rewrite one paragraph ⏱ 8 min
+Your tutor has marked your Part F writing and put a ✱ next to **one paragraph** to improve. Read the **model response** your tutor shows you (*Heavier at the Bottom*) and look at what its notes point out: a planted clue, a precise verb, a short reveal, a sensory detail.
 
-**1. Look · Say · Cover · Write · Check** the eight trickiest words from the list. Say the syllables aloud as you write: *re·but·tal*, *gen·er·al·is·a·tion*.
+**a)** Rewrite your ✱ paragraph. Make **two** changes that the model or the feedback suggests (for example: plant a clue, swap a general word for a precise one, cut a sentence that explains too much, vary sentence length).
 
-| Word | Write it | ✓ | Write it again | ✓ | Once more, without looking | ✓ |
-|---|---|---|---|---|---|---|
-| rebuttal | | | | | | |
-| generalisation | | | | | | |
-| rhetorical | | | | | | |
-| concession | | | | | | |
-| credible | | | | | | |
-| legislation | | | | | | |
-| anecdotal | | | | | | |
-| hemisphere | | | | | | |
+<!-- lines:10 -->
 
-**2. Dictation.** Ask someone at home to read these two sentences aloud, slowly, twice. Write them without looking, then check against the answer sheet.
+**b)** The two changes I made, and why:
+
+<!-- lines:2 -->
+
+<div style="break-inside: avoid">
+
+## 2 · Spelling from memory ⏱ 8 min
+*Someone at home reads each word aloud once. Write it **from memory**, then check against the list and **fix** any mistake by covering the word and writing it again. Never copy.*
+
+**a)** The 12 list words (1–12), then your 3 **My words** (13–15), then 3 words your tutor chooses from an **earlier** Word List (16–18).
+
+| | | | | | |
+|---|---|---|---|---|---|
+| 1 | | 7 | | 13 | |
+| 2 | | 8 | | 14 | |
+| 3 | | 9 | | 15 | |
+| 4 | | 10 | | 16 | |
+| 5 | | 11 | | 17 | |
+| 6 | | 12 | | 18 | |
+
+</div>
+
+**b) Dictation.** Two sentences are read aloud (they are on the answer sheet). Write each from memory, then check and fix.
 
 <!-- lines:4 -->
 
-**3. Word families.** Each group shares a Latin root. Write the meaning of the root, then add one more word of your own to each family.
+**c)** Choose the best list word for each gap: *opponent · inevitable · objective · concession · rejuvenated · bias*
+1. After the long winter, the first warm day left everyone feeling ______________.
+2. A good judge must be ______________: she decides on the evidence, not on her feelings.
+3. If you never charge your tablet, a flat battery is ______________.
+4. "I admit your plan is cheaper," said Ava, making a ______________ before she argued back.
+5. A referee who always favours the home team shows ______________.
+6. My tennis ______________ shook my hand after the match.
 
-| Root | Words | Root means… | One more word |
-|---|---|---|---|
-| *leg / lex* | legislation, legal, legitimate | | |
-| *cred* | credible, incredible, credit | | |
-| *dict* | contradict, dictionary, verdict | | |
-| *ced / cess* | concession, recede, procession | | |
-
-**4.** Choose the best word for each gap. Two come from earlier sessions. *rebuttal · majority · ominous · accumulate · bias · credible*
-a) The referee's decision was questioned because of his obvious ______________ towards the home team.
-b) Dark clouds piled up over the Pilbara in an ______________ way.
-c) A ______________ of the class voted for a longer lunch break.
-d) Our team's ______________ answered every point the other side had made.
-e) A newspaper with a long record of accuracy is a ______________ source.
-f) If you never empty your schoolbag, crumpled notes will ______________ at the bottom.
-
-## 2 · Quantitative Reasoning ⏱ 10 min (timed)
-*Circle the letter. No calculator. Use the margin for working.*
+## 3 · Quantitative Reasoning ⏱ 10 min (timed)
+*Mixed: today's measurement skills plus Sessions 1–3. Circle the letter. No calculator. Use the margin for working.*
 
 **1.** (45 s) A square has an area of 64 cm². What is its perimeter?
 **A** 16 cm · **B** 64 cm · **C** 32 cm · **D** 256 cm · **E** 8 cm
@@ -50,9 +55,13 @@ f) If you never empty your schoolbag, crumpled notes will ______________ at the 
 **2.** (45 s) 4.2 kg − 650 g =
 **A** 3 550 g · **B** 3 450 g · **C** 4 135 g · **D** 3 650 g · **E** 35 500 g
 
+<div style="break-inside: avoid">
+
 **3.** (1 min) Three angles on a straight line are *x*, 2*x* and 3*x*. What is *x*?
 ![Three angles on a straight line, marked x, 2x and 3x](diagrams/hw-angles.svg)
 **A** 60° · **B** 45° · **C** 90° · **D** 30° · **E** 36°
+
+</div>
 
 **4.** (1 min) How many 5 cm cubes fit exactly inside a box that is 20 cm long, 15 cm wide and 10 cm high?
 **A** 3 000 · **B** 24 · **C** 9 · **D** 120 · **E** 12
@@ -77,43 +86,83 @@ f) If you never empty your schoolbag, crumpled notes will ______________ at the 
 
 Score in 10 min: ______ / 10  After finishing untimed: ______ / 10
 
-## 3 · Abstract Reasoning ⏱ 6 min (timed)
-*Circle the letter. About 35 seconds each: real test pace. Puzzles 7–10 revise Sessions 1–3.*
+## 4 · AR Sprint ⏱ 6 min (timed)
+*10 puzzles, about 35 s each: real test pace. Every puzzle: **Cover → Name → Sketch → Match**. Puzzles 7–10 revise Sessions 1–3.*
+
+<div style="break-inside: avoid">
 
 **1.** Which option is the mirror image in the dashed line?
 ![Home 1: a dark L-shape with a dot beside a vertical dashed mirror line, options A to E](diagrams/ar-h1.svg)
 
+</div>
+
+<div style="break-inside: avoid">
+
 **2.** Which option shows the figure turned 90° clockwise?
 ![Home 2: a light flag with a dot, to be turned 90 degrees clockwise, options A to E](diagrams/ar-h2.svg)
+
+</div>
+
+<div style="break-inside: avoid">
 
 **3.** Which option is the mirror image in the dashed line?
 ![Home 3: a hatched chevron with a dot above a horizontal dashed mirror line, options A to E](diagrams/ar-h3.svg)
 
+</div>
+
+<div style="break-inside: avoid">
+
 **4.** Which option shows the figure turned 180°?
 ![Home 4: a dark arrow, a small white square and a dot, to be turned 180 degrees, options A to E](diagrams/ar-h4.svg)
+
+</div>
+
+<div style="break-inside: avoid">
 
 **5.** **Odd one out.** Four are the same figure turned. Which one is not?
 ![Home 5: five boxes A to E, each with a flag and a dot](diagrams/ar-h5.svg)
 
+</div>
+
+<div style="break-inside: avoid">
+
 **6.** What comes next?
 ![Home 6: a cross-hatched L-shape with a dot turning in three boxes, then a question mark, options A to E](diagrams/ar-h6.svg)
 
-**7.** What comes next?
+</div>
+
+<div style="break-inside: avoid">
+
+**7.** *(Session 1)* What comes next?
 ![Home 7: a square above a row of dots in four boxes, then a question mark, options A to E](diagrams/ar-h7.svg)
 
-**8.** Which option completes the grid?
+</div>
+
+<div style="break-inside: avoid">
+
+**8.** *(Session 2)* Which option completes the grid?
 ![Home 8: a 3 by 3 grid of triangles, circles and squares, one cell missing, options A to E](diagrams/ar-h8.svg)
 
-**9.** **Odd one out.** Rule: ______________________
+</div>
+
+<div style="break-inside: avoid">
+
+**9.** *(Session 3)* **Odd one out.** Rule: ______________________
 ![Home 9: five shapes A to E, each containing some dots](diagrams/ar-h9.svg)
 
-**10.** The first figure changes into the second. Which option shows the third figure changed in the same way?
+</div>
+
+<div style="break-inside: avoid">
+
+**10.** *(Session 3)* The first figure changes into the second. Which option shows the third figure changed in the same way?
 ![Home 10: a dark arrow changes into a white arrow; a white flag, then a question mark, options A to E](diagrams/ar-h10.svg)
+
+</div>
 
 Score in 6 min: ______ / 10  After finishing untimed: ______ / 10
 
-## 4 · Reading ⏱ ~10 min
-🌏 *A geography text: a different text type from the worksheet's opinion column.*
+## 5 · Reading ⏱ 8 min (timed)
+🌏 *A geography text: a different text type from the worksheet's opinion column. Read it, then answer 1–7.*
 
 > ### Five Clocks, One Country
 > **¶1** Mainland Australia and Tasmania use three standard time zones. Western Australia keeps Australian Western Standard Time (UTC+8). South Australia and the Northern Territory keep Australian Central Standard Time, which is unusual: it is UTC+9½, a half-hour step rather than a whole one. Queensland, New South Wales, Victoria, Tasmania and the ACT keep Australian Eastern Standard Time (UTC+10).
@@ -130,7 +179,7 @@ Score in 6 min: ______ / 10  After finishing untimed: ______ / 10
 **2.** (45 s) In summer, how far ahead of Perth is Adelaide?
 **A** 1½ hours · **B** 2½ hours · **C** 2 hours · **D** 3 hours · **E** 1 hour
 
-**3.** (45 s) Which sentence is the writer's **interpretation** rather than a fact you could check?
+**3.** (45 s) Which sentence is the writer's **interpretation**, not an **objective** fact you could check?
 **A** WA keeps UTC+8. · **B** Broken Hill keeps South Australian time. · **C** Eucla uses UTC+8¾. · **D** "That is exactly why they keep being argued about." · **E** South Australia moves to UTC+10½ in summer.
 
 **4.** (30 s) In ¶3, *compromise* most nearly means
@@ -139,21 +188,10 @@ Score in 6 min: ______ / 10  After finishing untimed: ______ / 10
 **5.** (1 min) The main purpose of ¶3 is to
 **A** argue that Eucla should change its time · **B** explain how daylight saving works · **C** show that time-zone boundaries have exceptions shaped by local needs · **D** describe the Nullarbor's wildlife · **E** compare Broken Hill with Perth
 
-**6.** (1 min 30 s) It is 12 noon in Perth on a January day. Use the text to give the time in: a) Darwin ________ b) Adelaide ________ c) Brisbane ________ d) Hobart ________
+**6.** (1 min) It is 12 noon in Perth on a January day. What time is it in Hobart?
+**A** 2:00 pm · **B** 9:00 am · **C** 3:30 pm · **D** 1:00 pm · **E** 3:00 pm
 
-**7.** ⭐⭐⭐ ¶4 says time zones "are not set by nature." Explain what this means, using **one** detail from this text and **one** from the worksheet's Text 2.
+**7.** (1 min) Which detail **best supports** ¶4's claim that time zones "are not set by nature"?
+**A** WA keeps UTC+8. · **B** Broken Hill keeps Adelaide's time because of rail and trade links. · **C** The mainland and Tasmania use three standard time zones. · **D** Travellers on the Nullarbor change their watches by 45 minutes. · **E** Summer days in Perth are longer than winter days.
 
-<!-- lines:4 -->
-
-## 5 · Writing ⏱ ~10 min
-**a) Sharpen your twist** from Part F. Write **two new clue sentences** you could plant early in your piece: ordinary-looking description that makes sense of the ending when it is reread.
-
-<!-- lines:4 -->
-
-**b) A second prompt.** *"Not everything that is lost wants to be found."* Plan a twist for this prompt in the table, then write the **first paragraph only** (about 100 words), planting your first clue.
-
-| My twist | Clue 1 | Clue 2 | Reveal line |
-|---|---|---|---|
-| | | | |
-
-<!-- lines:8 -->
+Score in 8 min: ______ / 7
