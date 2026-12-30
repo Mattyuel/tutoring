@@ -1,4 +1,5 @@
-"""Session 8 abstract-reasoning diagrams (timed mixed set B, traps clinic, home set, extension).
+"""Session 8 abstract-reasoning diagrams (timed mixed set B, traps clinic, home set, extension;
+revised Dec 2026: AR bank for the Extension Sheet and an 11-puzzle home sprint).
 Run from the repo root:
     python3 worksheets/gate/session-08/diagrams/make.py
 Every multiple-choice puzzle asserts that its intended answer is the only matching option
@@ -365,6 +366,97 @@ seq('ar-x7', [x7(d, s) for d, s in (('TL', 'BR'), ('TR', 'TL'), ('BR', 'BR'), ('
 p8 = [('triangle', 'square'), ('pentagon', 'square'), ('hexagon', 'triangle'), ('square', 'triangle'), ('octagon', 'pentagon')]
 f8 = [[a(dk, 'dark', r=19, x=30), a(wh, 'white', r=19, x=72)] for dk, wh in p8]
 ooo('ar-x8', f8, 'A', lambda k: SIDES[p8[k][0]] > SIDES[p8[k][1]])
+
+# ================================================================ Revised Dec 2026: helpers for the new banks
+def turn(items, rot):
+    """Rotate a composite figure clockwise by rot (multiple of 90) about the cell centre."""
+    out = []
+    for it in items:
+        x, y = it.x, it.y
+        for _ in range(int(rot // 90) % 4):
+            x, y = 100 - y, x
+        out.append(Item(it.kind, x, y, it.r, it.fill, (it.rot + rot) % 360, it.flip, it.stroke, it.label))
+    return out
+
+
+def mirror(items):
+    """Reflect a composite figure in a vertical mirror line through the cell centre."""
+    return [Item(it.kind, 100 - it.x, it.y, it.r, it.fill, -it.rot % 360, not it.flip, it.stroke, it.label) for it in items]
+
+
+def flip_tb(items):
+    """Reflect a composite figure in a horizontal mirror line (top to bottom)."""
+    return [Item(it.kind, it.x, 100 - it.y, it.r, it.fill, (180 - it.rot) % 360, not it.flip, it.stroke, it.label) for it in items]
+
+
+def xor(p, q):
+    """Overlay in which marks that appear in both figures cancel out."""
+    return [i for i in p if not any(same([i], [j]) for j in q)] + [j for j in q if not any(same([j], [i]) for i in p)]
+
+
+# X9 matrix (3 rules): shape by row; number = column (1, 2, 3); shading once per row and column
+K9 = ['triangle', 'square', 'circle']
+F9 = [['white', 'dark', 'hatch'], ['hatch', 'white', 'dark'], ['dark', 'hatch', 'white']]
+g9 = [[a20(K9[r], c + 1, F9[r][c]) for c in range(3)] for r in range(3)]
+ax9 = g9[2][2]
+g9[2][2] = None
+mat('ar-x9', g9, [a20('circle', 2, 'white'), a20('square', 3, 'white'), ax9, a20('circle', 3, 'dark'),
+                  a20('triangle', 3, 'white')], ax9, 'C')
+
+# X10 mirror: reflect a three-part figure in the dashed vertical mirror line
+fx10 = [a('L', 'hatch', 0, r=24, x=42, y=52), Item('dot', 80, 20, 6.5), a('triangle', 'dark', 90, r=9, x=80, y=80)]
+mx10 = mirror(fx10)
+ox10 = [fx10, turn(fx10, 180), flip_tb(fx10), mx10, mirror(fx10[:1]) + fx10[1:]]
+check_unique(mx10, ox10, 'D')
+put('ar-x10', mirror_row(fx10, ox10), 'D')
+
+# X11 series (3 rules): corner triangle moves anticlockwise round the corners; it alternates dark / white;
+# dots in the centre go up by 1
+CN = {'TL': (20, 20), 'TR': (80, 20), 'BR': (80, 80), 'BL': (20, 80)}
+def x11(c, f, n):
+    x, y = CN[c]
+    return [a('triangle', f, r=10, x=x, y=y)] + dots(n, r=4.5, gap=13)
+seq('ar-x11', [x11(c, f, n) for c, f, n in (('TL', 'dark', 1), ('BL', 'white', 2), ('BR', 'dark', 3), ('TR', 'white', 4))],
+    [x11('TL', 'dark', 5), x11('TL', 'white', 5), x11('TR', 'dark', 5), x11('TL', 'dark', 4), x11('BL', 'dark', 5)],
+    x11('TL', 'dark', 5), 'A')
+
+# X12 odd one out: the number of dots equals the number of sides, except E (octagon, 7 dots)
+p12 = [('triangle', 3), ('square', 4), ('pentagon', 5), ('hexagon', 6), ('octagon', 7)]
+f12 = [[a(k, 'white', r=42, y=54 if k == 'triangle' else 50)] + dots(n, r=4, cy=60 if k == 'triangle' else 50, gap=12)
+       for k, n in p12]
+ooo('ar-x12', f12, 'E', lambda k: SIDES[p12[k][0]] == p12[k][1])
+
+# X13 analogy (2 changes): turn 90 deg clockwise AND the corner dot jumps to the opposite corner
+def x13(kind, f, rot, corner):
+    x, y = CORNER[corner]
+    return [a(kind, f, rot, r=22), Item('dot', x + (-10 if x < 50 else 10), y + (-10 if y < 50 else 10), 6.5)]
+ax13 = x13('chevron', 'hatch', 90, 'BL')
+ana('ar-x13', x13('arrow', 'white', 0, 'TL'), x13('arrow', 'white', 90, 'BR'), x13('chevron', 'hatch', 0, 'TR'),
+    [x13('chevron', 'hatch', 90, 'TR'), x13('chevron', 'hatch', 270, 'BL'), ax13, x13('chevron', 'hatch', 0, 'BL'),
+     x13('chevron', 'dark', 90, 'BL')], ax13, 'C')
+
+# H9 mirror (home): reflect a flag-and-square figure in the dashed vertical mirror line
+fh9 = [a('flag', 'light', 0, r=26, x=36, y=50), a('square', 'dark', 0, r=8, x=80, y=78), Item('dot', 78, 22, 6)]
+mh9 = mirror(fh9)
+oh9 = [turn(fh9, 180), mh9, fh9, mirror(fh9[:1]) + fh9[1:], flip_tb(fh9)]
+check_unique(mh9, oh9, 'B')
+put('ar-h9', mirror_row(fh9, oh9), 'B')
+
+# H10 matrix (cancel overlay): column 3 = columns 1 and 2 overlaid; lines in both boxes disappear
+Tl, Bl = Item('line', 50, 18, 30, rot=90), Item('line', 50, 82, 30, rot=90)
+Ll, Rl = Item('line', 18, 50, 30, rot=0), Item('line', 82, 50, 30, rot=0)
+Dg = Item('line', 50, 50, 30, rot=135)
+rh10 = [([Tl, Ll], [Ll, Rl]), ([Dg, Bl], [Bl, Tl]), ([Ll, Rl, Dg], [Rl, Tl, Dg])]
+gh10 = [[p, q, xor(p, q)] for p, q in rh10]
+ah10 = gh10[2][2]
+assert same(ah10, [Ll, Tl])
+gh10[2][2] = None
+mat('ar-h10', gh10, [[Ll, Rl, Dg, Tl], [Rl, Dg], [Ll], [Ll, Tl, Bl], ah10], ah10, 'E')
+
+# H11 analogy (2 changes): one more side AND white -> dark
+ana('ar-h11', [a('square', 'white', r=30)], [a('pentagon', 'dark', r=30)], [a('triangle', 'white', r=30, y=54)],
+    [[a('square', 'white', r=30)], [a('square', 'dark', r=30)], [a('triangle', 'dark', r=30, y=54)],
+     [a('pentagon', 'dark', r=30)], [a('square', 'hatch', r=30)]], [a('square', 'dark', r=30)], 'B')
 
 for k, v in ANSWERS.items():
     print(k, v)

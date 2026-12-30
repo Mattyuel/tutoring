@@ -5,30 +5,45 @@
 **Name:** ______________________ **Date:** ____________
 
 **Learning intentions — by the end of this session I can:**
-- name the eight **trap codes** and spot them in wrong options before I choose
+- name all fourteen **trap codes** on my Error Log and spot them in wrong options before I choose
 - use four **checking strategies**: reverse-check, reread the stem, check the units, re-scan for a second rule
 - keep ASET pace across four timed sets, flagging ⚑ and returning
 - write a **persuasive** or **narrative** piece from a picture in 25 minutes
-- find **my own** most common trap and fix it in a clinic
+- find **my own** most common trap, log it, and fix it in a clinic
 
 > **How today works.** Session 8 is mostly **timed**. Use a timer for every set and stop when it rings. Mark a ⚑ next to any question you skip or guess, and come back if time remains. **Never leave a blank**: in the last minute of every set, fill every empty row of the grid with your best guess. After the sets, the **traps clinic** turns your mistakes into a plan. Today runs ~100 min; if time is short, the clinic's redo items can go home.
 
 ---
 
-## Part A · Warm-up ⏱ ~5 min
-*Retrieval from Sessions 1–7. Quick: about 30 seconds each.*
+## Part A · Warm-up & re-test ⏱ ~6 min
+*New versions of traps from Sessions 1–7, mixed tests. About 30 seconds each; your tutor marks them straight away.*
 
-| | |
-|---|---|
-| a) An \$80 jacket is reduced by 15%. Sale price: \$________ | b) □ × 6 − 8 = 40, so □ = ________ |
-| c) Two angles on a straight line; one is 38°. The other: ________° | d) A bag has 3 dark and 5 light counters. P(dark) = ________ |
-| e) Spell the word your tutor reads (1): ________________ | f) Spell the word your tutor reads (2): ________________ |
-| g) A word meaning *threatening; a sign that something bad may happen*: ________________ | h) A vote by the whole population on one question: ________________ |
+**Re-test**
+**a)** *(QR, S07)* A \$50 price rises by 10%, then the **new** price falls by 10%. Final price: \$________
+**b)** *(QR, S04)* A bus leaves at 11:48 and arrives at 14:15. The trip takes ____ h ____ min.
+**c)** *(AR, S07)* Three rules: an arrow turns 90° clockwise each step, its shading alternates dark/white, and one dot is added each step. Frame 4 is a **white** arrow pointing **left** with **4** dots. Frame 5 is a ________ arrow pointing ________ with ____ dots.
+**d)** *(Reading, S04)* Which is an **opinion**? **A** The Eyre Highway crosses the Nullarbor. · **B** The Nullarbor is the most interesting place in Australia. · **C** The Trans-Australian Railway was completed in 1917. ______
+
+**e) From my Error Log.** *Your tutor writes in a new version of one item you logged.*
+
+<!-- work:3 -->
+
+**Sentence combining.** Join the sentences into **one** strong sentence. Change or drop words if you like, but keep every idea.
+**f)** Edward John Eyre crossed the Nullarbor in 1841. Wylie travelled with him. Wylie was a Noongar man from King George Sound. *(S07)*
+
+<!-- lines:2 -->
+
+**g)** The fireball was dazzlingly bright. It made no sound. Mia found the silence stranger than the light. *(S07)*
+
+<!-- lines:2 -->
+
+**Spelling from memory.** Your tutor reads 3 words from your last Word List or My words. Write them, then check.
+**h)** 1 ________________ 2 ________________ 3 ________________
 
 ---
 
 ## Part B · Know your traps ⏱ ~8 min
-Test writers build wrong options from **predictable mistakes**. If you can name the trap, you can cross the option out. Here are the eight codes we have used since Session 1, each with a new example.
+Test writers build wrong options from **predictable mistakes**. If you can name the trap, you can cross the option out. Here are the fourteen codes on your **Error Log** (GATE-S01-EL), each with a new example.
 
 > **Mini-text.** ¶1 Most of the town's forty street trees are jacarandas, planted in the 1950s. ¶2 Last year the council removed three that had become unsafe and planted six young trees in their place. Some residents complained that the young trees were too small to give shade.
 >
@@ -41,9 +56,15 @@ Test writers build wrong options from **predictable mistakes**. If you can name 
 | **TBI** | true but irrelevant | "They were planted in the 1950s." True (¶1), but it isn't the **reason**. |
 | **NIT** | not in the text | "Their roots were cracking the footpaths." Sounds likely; the text never says it. |
 | **WP** | wrong part | "Residents complained about shade." That complaint was about the **young** trees, after the removal. |
+| **MQ** | misread the question | *How many **more** trees were planted than removed?* Option **6** answers "how many were planted"; the answer is **3**. Circle *more, NOT, least, best* in every stem. |
+| **VOC** | did not know a word | Option "because they had become **hazardous**" is actually right (*hazardous* = unsafe). Crossing out a right answer because of an unknown word is VOC: substitute a word you know, then decide. |
 | **PC** | partial calculation | *\$60 game, 25% off. Price?* Option **\$15** is the discount, not the price (\$45). You stopped a step early. |
 | **ORD** | wrong order | *8 + 12 ÷ 4 × 2 = ?* Left to right gives 10; the right order gives 8 + 6 = **14**. Also: undoing steps in the wrong order. |
+| **UNIT** | wrong unit or place value | *A 3.2 m plank is cut into 40 cm pieces. How many?* Option **0.08** divides 3.2 by 40 with mixed units. Convert first: 320 ÷ 40 = **8**. |
 | **1R** | one rule only | In the series below, option A turns correctly but has the **wrong shading**: it obeys one rule only. |
+| **MIR** | mirror taken for a turn | *Turn a flag (pole on the left, flag at the top pointing right) by 180°.* "Pole on the right, flag at the **top** pointing left" is a **mirror image**; a 180° turn puts the flag at the **bottom**. |
+| **TIME** | ran out of time or guessed | Four minutes on one hard item, then six blind guesses at the end. Fix: ⚑ after 90 s (AR: 60 s) and come back. |
+| **GRID** | right answer, wrong line | You skip Q7 but write Q8's answer on line 7, so every later answer is one row out. Fix: check the grid number every 5 items. |
 
 ![Lesson series: an arrow in four boxes that turns and changes shading, then a question mark, options A to E](diagrams/ar-lesson.svg)
 
@@ -138,10 +159,10 @@ Test writers build wrong options from **predictable mistakes**. If you can name 
 **A** Both say the examples prove the change works. · **B** 1B says the change failed there. · **C** 1A uses them to show the change is workable; 1B replies that most democracies still use 18. · **D** Neither writer mentions them. · **E** 1A says Austria lets sixteen-year-olds vote in every kind of election.
 
 **R11.** ⭐⭐⭐ ⏱ 45 s The tone of 1B's opening sentence is best described as
-**A** sarcastic · **B** respectful, before disagreeing · **C** angry · **D** uncertain · **E** sad and nostalgic
+**A** sarcastic · **B** respectful, conceding a point before disagreeing · **C** angry · **D** uncertain · **E** sad and nostalgic
 
-**R12.** ⭐ ⏱ 30 s According to Text 2, which house has 59 members?
-**A** the Legislative Assembly · **B** the Legislative Council · **C** both houses · **D** the federal parliament · **E** the Electoral Commission
+**R12.** ⭐⭐ ⏱ 45 s *(two texts)* In 1B ¶4, the writer says a lower voting age might *require* sixteen-year-olds to vote. Which fact from **Text 2** explains why?
+**A** Voting is compulsory: people who do not vote without a valid reason can be fined. · **B** The Legislative Assembly has 59 members. · **C** State elections are held every four years, in March. · **D** Voters number every candidate in order of preference. · **E** Sixteen-year-olds who live in WA must already enrol.
 
 **R13.** ⭐⭐ ⏱ 45 s Which of these is **NOT** stated in Text 2?
 **A** WA elections are run by an independent commission. · **B** State elections are held every four years. · **C** The fine for not voting is the same in every state. · **D** Assembly voters number every candidate. · **E** The leader of the government is called the Premier.
@@ -189,11 +210,6 @@ Time taken: ______ min Score: ______ / 20 Flagged: ______ Answered in the last m
 **W1.** Use the parts: a) *democracy* ________________ b) *autocracy* ________________ c) *eligible* (*e* + *lig* + *-ible*, able to) ________________ d) *legislate* (*latus*, brought) ________________
 **W2.** *Prefer* comes from *prae* + *ferre*. Explain how "carry before" leads to the meaning of **preferential** voting. ________________________________
 
-### Compare the texts ⏱ ~2 min *(untimed)*
-**CT.** ⭐⭐⭐ Someone turning 18 next month wants to understand voting. Rank the three texts from most to least useful **for that purpose**, and justify your top choice and your bottom choice in one sentence each.
-
-<!-- lines:3 -->
-
 ---
 
 ## Part D · Timed set 2: Quantitative Reasoning ⏱ 20 questions in 20 min
@@ -212,8 +228,8 @@ Time taken: ______ min Score: ______ / 20 Flagged: ______ Answered in the last m
 **Q4.** ⏱ 1 min A rectangular banner is 2.4 m long and 50 cm wide. Its area in square **metres** is
 **A** 120 · **B** 1.2 · **C** 12 000 · **D** 5.8 · **E** 0.12
 
-**Q5.** ⏱ 1 min The angles of a triangle are in the ratio 2 : 3 : 4. The largest angle is
-**A** 20° · **B** 40° · **C** 60° · **D** 80° · **E** 160°
+**Q5.** ⏱ 1 min 🔗 *(uses Text 2)* The Legislative Assembly has 59 members. To govern on its own, a party needs **more than half** of them. What is the smallest number of seats that is enough?
+**A** 29.5 · **B** 29 · **C** 31 · **D** 30 · **E** 60
 
 **Q6.** ⏱ 45 s Which number is **NOT** a multiple of 6?
 **A** 114 · **B** 134 · **C** 222 · **D** 312 · **E** 96
@@ -281,7 +297,7 @@ Time taken: ______ min Score: ______ / 20 Flagged: ______ Reverse-checked: _____
 
 ## Part E · Timed set 3: Abstract Reasoning ⏱ 20 puzzles in 12 min
 
-> **2-minute refresher.** **SNAP-R**: Shape · Number · Arrangement · Pattern (shading) · Rotation/reflection. Series: what changes each step? Matrix: rows, then columns. Odd one out: find the rule four share. Analogy: list **every** change from the first pair, apply all of them. Mirror: left and right swap, up and down stay. **Predict, then look**; if two options fit, hunt for another rule. Pace: **36 s each**. Over 60 s? Guess, ⚑, move on.
+> **2-minute refresher.** **Every puzzle, the same routine: Cover → Name → Sketch → Match.** **Cover** the options with your hand · **Name** the rule with SNAP-R and jot it in the margin · **Sketch** the answer · then uncover and **Match**. **SNAP-R**: Shape · Number · Arrangement · Pattern (shading) · Rotation/reflection. Series: what changes each step? Matrix: rows, then columns. Odd one out: find the rule four share. Analogy: list **every** change from the first pair, apply all of them. Mirror: left and right swap, up and down stay. If two options fit your sketch, hunt for another rule. Pace: **36 s each**. Over 60 s? Guess, ⚑, move on.
 
 *Series: what comes next? Matrix: what fills the ?. Analogy: the first pair shows a change; apply it to the third box. Odd one out: which figure breaks the rule?*
 
@@ -366,13 +382,13 @@ Time taken: ______ min Score: ______ / 20 Flagged: ______ Seconds per puzzle (72
 
 ## Part F · Timed set 4: Writing ⏱ 25 min
 
-> **2-minute refresher.** Plan 4 · write 17 · check 4. **Persuasive:** a clear position in the first two sentences · 2–3 reasons, each with evidence or an example · answer the other side (rebuttal) · a call to action. **Narrative:** start in the middle of the moment · one problem, one change · show feelings through actions · an ending that echoes the start. Either way: choose an angle most people won't.
+> **2-minute refresher.** Plan 3 · write 18 · check 4. **Persuasive:** a clear position in the first two sentences · 2–3 reasons, each with evidence or an example · answer the other side (rebuttal) · a call to action. **Narrative:** start in the middle of the moment · one problem, one change · show feelings through actions · an ending that echoes the start. Either way: choose an angle most people won't.
 
 ![Picture prompt: a school hall with a stage on the left, where one student stands beside a lectern under a WELCOME banner; every chair in the hall is turned around so that its seat faces the plain back wall, with its backrest towards the stage](diagrams/stimulus-hall-chairs-large.svg)
 
 **Task.** Use the picture as the starting point for **either** a **persuasive** piece (a speech, letter or opinion article) **or** a **story**. You have **25 minutes** in total, including planning and checking.
 
-**Plan (4 min).** *Who turned the chairs, and why? Is it a protest, a prank, a mistake, an experiment, a message? What is on the back wall, or what should be? If you argue, what is the picture* evidence *for?*
+**3-minute plan box.** *Who turned the chairs, and why? Is it a protest, a prank, a mistake, an experiment, a message? What is on the back wall, or what should be? If you argue, what is the picture* evidence *for?*
 
 | See (what is actually there?) | Think (what could it mean?) | Wonder (what if…?) |
 |---|---|---|
@@ -384,7 +400,7 @@ I choose: ☐ persuasive ☐ narrative  My angle (one line): ___________________
 |---|---|
 | | |
 
-**Write (17 min).** Aim for **250–350 words**. New paragraph for each new reason, or each change of time, place or speaker.
+**Write (18 min).** Aim for **250–350 words**. New paragraph for each new reason, or each change of time, place or speaker.
 
 <!-- lines:28 -->
 
@@ -400,20 +416,9 @@ I choose: ☐ persuasive ☐ narrative  My angle (one line): ___________________
 ---
 
 ## Part G · Traps clinic ⏱ ~10 min
-**Step 1 · Classify.** Mark Sets 1–3 with your tutor. For each wrong or flagged answer, write the trap you fell into. *(If you can't name it, ask: did I misread the stem? stop early? check only one rule?)*
+**Step 1 · Log.** Mark Sets 1–3 with your tutor. **Log every wrong or flagged answer on your Error Log (GATE-S01-EL)** with its trap code. *(Stuck? Did I misread the stem (MQ)? stop early (PC)? check one rule only (1R)?)*
 
-| Set · Q | My answer | Correct | Trap code | What I'll do next time |
-|---|---|---|---|---|
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-| | | | | |
-
-**Step 2 · Tally.** OPP ___ EXT ___ TBI ___ NIT ___ WP ___ PC ___ ORD ___ 1R ___ misread stem ___ units ___ ran out of time ___
+**Step 2 · Tally.** OPP ___ EXT ___ TBI ___ NIT ___ WP ___ MQ ___ VOC ___ PC ___ ORD ___ UNIT ___ 1R ___ MIR ___ TIME ___ GRID ___
 My top trap: ______________ The check that would have caught it: ________________________________
 
 **Step 3 · Trap-heavy redo.** Every wrong option below is a trap. Circle the answer, then **label two wrong options** with their trap codes.
@@ -431,16 +436,13 @@ Trap labels: ____ = ______ ____ = ______
 Trap labels: ____ = ______ ____ = ______
 
 **T4.** ⏱ 45 s A hall has 18 rows of 24 chairs. 37 chairs are removed. How many remain?
-**A** 432 · **B** 469 · **C** 405 · **D** 395 · **E** 42
-Trap labels: ____ = ______ ____ = ______
+**A** 432 · **B** 469 · **C** 405 · **D** 395 · **E** 42   *Trap labels:* ____ = ______ ____ = ______
 
 **T5.** ⏱ 45 s A jug holds 2.5 L. How many 150 mL cups can be **completely** filled from it?
-**A** 17 · **B** 16 · **C** 1 · **D** 60 · **E** 16.7
-Trap labels: ____ = ______ ____ = ______
+**A** 17 · **B** 16 · **C** 1 · **D** 60 · **E** 16.7   *Trap labels:* ____ = ______ ____ = ______
 
 **T6.** ⏱ 45 s A number is increased by 50% and the result is 60. The number was
-**A** 40 · **B** 30 · **C** 90 · **D** 10 · **E** 120
-Trap labels: ____ = ______ ____ = ______
+**A** 40 · **B** 30 · **C** 90 · **D** 10 · **E** 120   *Trap labels:* ____ = ______ ____ = ______
 
 **T7.** ⏱ 40 s *(three rules)* What comes next? ______ Each wrong option breaks exactly one rule. Name the rule broken by any two of them: ______________________________\
 ![Clinic series T7: a star with dots above it, changing position and shading, then a question mark, options A to E](diagrams/ar-t7.svg)
@@ -448,9 +450,8 @@ Trap labels: ____ = ______ ____ = ______
 ---
 
 ### Self-check
-- [ ] I can name all eight trap codes with an example.
-- [ ] I reverse-checked at least five QR answers and reread every NOT/EXCEPT stem.
-- [ ] I left no blanks in any answer grid.
+- [ ] I can name all fourteen trap codes with an example, and I logged every wrong answer.
+- [ ] I reverse-checked at least five QR answers, reread every NOT/EXCEPT stem and left no blanks.
 - [ ] I finished a persuasive piece or a story in 25 minutes.
 - [ ] I know my top trap and the check that catches it.
 
@@ -459,59 +460,74 @@ Trap labels: ____ = ______ ____ = ______
 ---
 
 ## 📝 Word List · Spelling & Vocabulary ⏱ ~15 min
-*This session's 15 words: civics words from the texts. Tricky letter strings to watch: **-cracy** (democracy), **-ible** (eligible), **-ory** (compulsory), **-ial** (preferential), silent-looking **i** in parl**i**ament, double **l** (ballot), **-ate** (candidate, electorate), **-ility** (responsibility).*
+*This session's list: **8 Tier 2 words** from today's texts (useful in any subject), **4 question words** that appear in test questions about arguments, and **3 of your own words** from your Error Log. Tricky parts to watch: double **p** (o**pp**onent), **-en** (burd**en**), **-sibility** (respon**sibility**), **-ory** (compuls**ory**), one **b** and one **l** (abolish), **-tain** (abs**tain**), **-cede** (con**cede**, like *precede*), double **t** (rebu**tt**al), **-ire** (sat**ire**).*
+
+**Tier 2 words** *(all from Texts 1–3)*
 
 | # | Word | Root/origin | Meaning | Use it in a sentence |
 |---|---|---|---|---|
-| 1 | **democracy** | Greek *dēmos*, people + *kratos*, rule | a system of government in which the people choose their leaders by voting | In a **democracy**, the government can be voted out at the next election. |
-| 2 | **representative** | Latin *re-*, again + *praesentare*, to present | a person chosen to act or speak for a group | Each Assembly member is the **representative** of one electoral district. |
-| 3 | **eligible** | Latin *eligere*, to choose out (*e-* + *legere*) | allowed, or qualified, to do or have something | Australian citizens become **eligible** to vote at 18. |
-| 4 | **compulsory** | Latin *compellere*, to drive together, to force | required by law or a rule | Voting is **compulsory** in WA state elections. |
-| 5 | **preferential** | Latin *prae*, before + *ferre*, to carry | based on ranking choices in order of preference | **Preferential** voting means numbering every candidate in order. |
-| 6 | **electorate** | Latin *electus*, chosen | all the voters in an area, or the area itself | Since 2025 the whole state forms one **electorate** for the Legislative Council. |
-| 7 | **legislative** | Latin *lex, legis*, law + *latus*, brought | to do with making laws | The **Legislative** Assembly debates and passes new laws. |
-| 8 | **parliament** | Old French *parlement*, from *parler*, to speak | the elected group of people who make a state's or country's laws | WA's **parliament** meets in Perth. |
-| 9 | **citizen** | Anglo-French *citezein*, from Latin *civitas*, city, state | a legal member of a country, with rights and duties | Every adult Australian **citizen** living in WA must enrol. |
-| 10 | **candidate** | Latin *candidatus*, dressed in white (Roman candidates wore whitened togas) | a person who seeks to be elected | The **candidate** with the fewest votes is excluded first. |
-| 11 | **ballot** | Italian *ballotta*, a small ball once used for secret voting | a vote, or the paper on which a vote is marked | She folded her **ballot** and put it in the box. |
-| 12 | **abstain** | Latin *abs-*, away + *tenere*, to hold | to choose not to vote, or not to do something | Two councillors decided to **abstain** from the vote. |
-| 13 | **responsibility** | Latin *respondere*, to answer, promise in return | a duty you are expected to carry out | Voting is both a right and a **responsibility**. |
-| 14 | **maturity** | Latin *maturus*, ripe, timely | the state of being fully grown, or of behaving sensibly | Critics question whether sixteen-year-olds have the **maturity** to vote. |
-| 15 | **satire** | Latin *satura*, a mixed dish, a medley | humour that mocks foolish or wrong behaviour to criticise it | The story is a **satire** of how grown-up councils behave. |
+| 1 | **opponent** | Latin *ob*, against + *ponere*, to place | a person who disagrees with you or competes against you | **Opponents** of the change say sixteen-year-olds are too young to vote. |
+| 2 | **burden** | Old English *byrthen*, a load | a heavy duty or responsibility | Compulsory voting could be a **burden** for busy students. |
+| 3 | **sway** | Old Norse *sveigja*, to bend | to influence someone's opinion or decision | Advertisements try to **sway** voters in the last week of a campaign. |
+| 4 | **responsibility** | Latin *respondere*, to answer, to promise in return | a duty you are expected to carry out | Serving on a jury is a serious **responsibility**. |
+| 5 | **compulsory** | Latin *compellere*, to drive together, to force | required by law or a rule | Voting is **compulsory** in WA state elections. |
+| 6 | **valid** | Latin *validus*, strong | acceptable because it is based on good reasons or follows the rules | People who miss an election need a **valid** reason. |
+| 7 | **abolish** | Latin *abolere*, to destroy | to end a law, system or custom officially | The Junior Council voted to **abolish** Mondays. |
+| 8 | **abstain** | Latin *abs-*, away + *tenere*, to hold | to choose not to vote, or not to do something | Two councillors decided to **abstain** from the vote. |
+
+**Question words** *(you meet these in questions about arguments)*
+
+| # | Word | Root/origin | Meaning | Use it in a sentence |
+|---|---|---|---|---|
+| 9 | **claim** | Latin *clamare*, to shout | a statement that something is true, which may need evidence | Which detail best supports the writer's **claim**? |
+| 10 | **concede** | Latin *con-* + *cedere*, to yield | to admit that a point is true, often before disagreeing | The writer **concedes** that some sixteen-year-olds would vote thoughtfully. |
+| 11 | **rebuttal** | Old French *rebouter*, to push back | an answer that argues against the other side's point | 1B's **rebuttal** points out that most democracies still use 18. |
+| 12 | **satire** | Latin *satura*, a mixed dish, a medley | humour that mocks foolish behaviour in order to criticise it | The story is a **satire** of grown-up councils. |
+
+**My words** *(copy from your Error Log: words you misspelt or did not know)*
+
+| # | Word | Meaning | Use it in a sentence |
+|---|---|---|---|
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
 
 ### Cloze passage
-Fill each gap with a word from the list. Use each word only once. **Challenge:** cover the word bank and try without it first.
+Fill each gap with one of words 1–12. Use each word once. **Challenge:** cover the word bank and try without it first.
 
-> **Word bank:** ballot · candidate · compulsory · eligible · democracy · abstain · representative · preferential · maturity · citizen · responsibility · parliament
+> **Word bank:** concede · valid · abstain · burden · satire · compulsory · claim · sway · opponents · rebuttal · abolish · responsibility
 >
-> Our school held a mock election to learn how (1) __________ works. Every student was (2) __________ to vote, and because our teacher made voting (3) __________, nobody could (4) __________. Each class chose one (5) __________ to stand for election; the winner would become the class's (6) __________ on the student council, speaking for all of us. On the (7) __________ paper we numbered every name, from 1 for our favourite to 6 for our least favourite; this is (8) __________ voting, the same system used for WA's Legislative Assembly. Afterwards, a visiting member of (9) __________ told us that being a good (10) __________ means more than voting: it means staying informed. "Choosing someone to make decisions for thousands of people is a big (11) __________," she said, "and it takes (12) __________ to change your mind when the evidence changes."
+> Our class held a debate on whether school uniforms should be (1) __________. Leo's team wanted to (2) __________ them altogether. Their (3) __________ argued that uniforms save families money. Leo made a bold (4) __________: "Uniforms are a (5) __________ on every family." Mia's (6) __________ was sharp: she showed that a full uniform costs less than a week of new clothes. Leo had to (7) __________ that her figures were correct. Our teacher reminded us that a strong argument uses (8) __________ evidence, not just feelings, and that a good speaker tries to (9) __________ the audience with reasons, not insults. In the final vote, three students chose to (10) __________. Afterwards, someone wrote a (11) __________ about a school where even the teachers wore pyjamas. "Every vote is a (12) __________," our teacher said, "even in a debate about socks."
 
-### Look · Say · Cover · Write · Check
+<div style="break-before: page"></div>
 
-| Word | Write it | ✓ | Write it again | ✓ |
-|---|---|---|---|---|
-| democracy | | | | |
-| representative | | | | |
-| eligible | | | | |
-| compulsory | | | | |
-| preferential | | | | |
-| electorate | | | | |
-| legislative | | | | |
-| parliament | | | | |
-| citizen | | | | |
-| candidate | | | | |
-| ballot | | | | |
-| abstain | | | | |
-| responsibility | | | | |
-| maturity | | | | |
-| satire | | | | |
+### Say it → Cover → Write from memory → Check → Fix
+*Say the word in parts. Cover it. Write it **from memory**. Uncover and check letter by letter. If it is wrong, circle the tricky part, cover it again and make attempt 2. Never copy letter by letter.*
+
+| Word | Say it in parts | Attempt 1 (from memory) | ✓ or fix | Attempt 2 (from memory) | ✓ |
+|---|---|---|---|---|---|
+| opponent | op·po·nent | | | | |
+| burden | bur·den | | | | |
+| sway | sway | | | | |
+| responsibility | re·spon·si·bil·i·ty | | | | |
+| compulsory | com·pul·so·ry | | | | |
+| valid | val·id | | | | |
+| abolish | a·bol·ish | | | | |
+| abstain | ab·stain | | | | |
+| claim | claim | | | | |
+| concede | con·cede | | | | |
+| rebuttal | re·but·tal | | | | |
+| satire | sat·ire | | | | |
+| *(my word 13)* | | | | | |
+| *(my word 14)* | | | | | |
+| *(my word 15)* | | | | | |
 
 ---
 
 ## ⚡ Fast-finisher bank ⏱ ~35 min
-*Graded ⭐⭐ → ⭐⭐⭐⭐. Do them in any order. Time targets in brackets.*
+*Graded ⭐⭐ → ⭐⭐⭐⭐. Do them in any order. Time targets in brackets. Log any wrong answer on your Error Log with its trap code.*
 
-### Quantitative Reasoning
+### Quantitative Reasoning bank
 **X1.** ⭐⭐ (45 s) What is 15% of 15% of 400? ________
 
 **X2.** ⭐⭐⭐ (2 min) A made-up count with four candidates. First preferences: P 380, Q 290, R 210, S 120 (1 000 votes). S is excluded: 70 of S's ballots go next to R and 50 to Q. R is then excluded: 200 of R's ballots go next to Q and 80 to P. Who wins, and with how many votes? Why is this surprising?
@@ -527,40 +543,65 @@ Fill each gap with a word from the list. Use each word only once. **Challenge:**
 
 <!-- work:3 -->
 
-**X5.** ⭐⭐⭐⭐ (3 min) On a preferential ballot you must number **every** box. How many different correctly completed ballots are possible with 3 candidates? With 5? Explain the pattern, then predict the number for 6 candidates.
+**X5.** ⭐⭐⭐ (1 min) 2 400 votes are cast. Candidate A gets 45%, Candidate B gets ⅓ and Candidate C gets the rest. How many votes does C get?
+**A** 520 · **B** 1 080 · **C** 800 · **D** 1 880 · **E** 528
 
-<!-- work:5 -->
+**X6.** ⭐⭐⭐ (1 min) On a map with scale 1 : 25 000, a walking track is 18 cm long. How long is the real track?
+**A** 45 km · **B** 450 m · **C** 0.45 km · **D** 4 500 km · **E** 4.5 km
 
-### Abstract Reasoning
-**X6.** ⭐⭐⭐ (40 s) Analogy *(three changes)*\
-![Extension analogy X6: a large dark triangle becomes a small light triangle turned upside down, as a large dark arrow becomes what? Options A to E](diagrams/ar-x6.svg)
+**X7.** ⭐⭐⭐⭐ (1 min 30 s) The mean age of 4 councillors is 38. A fifth councillor joins and the mean becomes 40. How old is the new councillor?
+**A** 40 · **B** 48 · **C** 42 · **D** 39 · **E** 2
 
-**X7.** ⭐⭐⭐ (45 s) Series *(two things moving at different speeds)*\
-![Extension series X7: a black dot and a hatched square moving round the corners, then a question mark, options A to E](diagrams/ar-x7.svg)
+<!-- work:2 -->
 
-**X8.** ⭐⭐⭐⭐ (45 s) Odd one out. Rule: ______________________\
-![Odd one out X8: five figures, each a dark shape beside a white shape](diagrams/ar-x8.svg)
+**X8.** ⭐⭐⭐⭐ (1 min 30 s) A class has 30 boys and 20 girls. 60% of the boys and 40% of the girls voted for Kai. What percentage of the whole class voted for Kai?
+**A** 50% · **B** 100% · **C** 48% · **D** 52% · **E** 26%
 
-### Reading and writing
+<!-- work:2 -->
+
+**X9.** ⭐⭐⭐⭐ (3 min) On a preferential ballot you must number **every** box. How many different correctly completed ballots are possible with 3 candidates? With 5? Explain the pattern, then predict the number for 6 candidates.
+
+<!-- work:4 -->
+
+### Abstract Reasoning bank
+*Same routine every time: Cover → Name → Sketch → Match. Note the rule in the margin.*
+
+**X10.** ⭐⭐⭐ (40 s) Matrix *(three rules)*\
+![Extension matrix X10: groups of one, two or three shapes with different shading, one cell missing, options A to E](diagrams/ar-x9.svg)
+
+**X11.** ⭐⭐⭐ (40 s) Analogy *(three changes)*\
+![Extension analogy X11: a large dark triangle becomes a small light triangle turned upside down, as a large dark arrow becomes what? Options A to E](diagrams/ar-x6.svg)
+
+**X12.** ⭐⭐⭐ (40 s) Which option is the figure **reflected in the dashed mirror line**?\
+![Extension mirror X12: an L-shape, a dot and a small triangle, a dashed mirror line, options A to E](diagrams/ar-x10.svg)
+
+**X13.** ⭐⭐⭐ (45 s) Odd one out. Rule: ______________________\
+![Odd one out X13: five figures, each a dark shape beside a white shape](diagrams/ar-x8.svg)
+
+**X14.** ⭐⭐⭐ (40 s) Odd one out *(count carefully)*\
+![Odd one out X14: five shapes with dots inside](diagrams/ar-x12.svg)
+
+**X15.** ⭐⭐⭐ (45 s) Series *(two things moving at different speeds)*\
+![Extension series X15: a black dot and a hatched square moving round the corners, then a question mark, options A to E](diagrams/ar-x7.svg)
+
+**X16.** ⭐⭐⭐⭐ (50 s) Series *(three rules)*\
+![Extension series X16: a small triangle moving round the corners with dots in the centre, then a question mark, options A to E](diagrams/ar-x11.svg)
+
+**X17.** ⭐⭐⭐⭐ (50 s) Analogy *(two changes)*\
+![Extension analogy X17: an arrow with a corner dot changes, as a chevron with a corner dot changes to what? Options A to E](diagrams/ar-x13.svg)
+
+### Timed reading set ⏱ 4 min
 > ### Text 5 · Who Gets to Vote? A short history
 > When the colonies that became Australia first held elections in the 1800s, most could vote only if they were men, and in some places only if they owned property. That changed step by step. Western Australia gave women the vote in state elections in 1899, and in 1921 Edith Cowan, elected to WA's Legislative Assembly, became the first woman to win a seat in any Australian parliament. Aboriginal people were long shut out: it was not until 1962 that all Aboriginal people gained the right to vote in federal elections, and WA extended the vote in state elections in the same year. In the early 1970s the voting age across Australia was lowered from 21 to 18. Each change was argued over fiercely at the time. Each now seems, to most people, obvious.
 
-**X9.** ⭐⭐ Find **two** groups who were once unable to vote, and the year each gained the vote in WA state elections.
+**X18.** ⭐⭐ (30 s) In which year did women gain the vote in WA state elections?
+**A** 1921 · **B** 1962 · **C** 1899 · **D** the early 1970s · **E** 1841
 
-<!-- lines:2 -->
+**X19.** ⭐⭐⭐ (45 s) "Each now seems, to most people, obvious" suggests that
+**A** the changes were never argued over · **B** changes that were once fiercely argued over are now widely accepted · **C** everyone has always agreed about who should vote · **D** the voting age should be lowered again · **E** most people dislike change
 
-**X10.** ⭐⭐⭐ What does the writer mean by "Each now seems, to most people, obvious"? What does this suggest the writer might think about the debate in Text 1?
+**X20.** ⭐⭐⭐ (45 s) Which phrase shows the writer's **attitude** most clearly?
+**A** "first held elections" · **B** "in some places" · **C** "across Australia" · **D** "the first woman to win a seat" · **E** "long shut out"
 
-<!-- lines:4 -->
-
-**X11.** ⭐⭐⭐ Writer 1A could use Text 5 as evidence. Writer 1B could reply. Write **one sentence** each writer might say.
-
-<!-- lines:4 -->
-
-**X12.** ⭐⭐⭐⭐ Is Text 5 neutral? Find one word or phrase that shows the writer's attitude and explain its effect.
-
-<!-- lines:3 -->
-
-**X13.** ⭐⭐⭐⭐ Extended task (~12 min). Write a **150–200-word satire** in the style of Text 3, about grown-ups running something children normally run (the school canteen, a sports carnival, a class party). Make the humour point at a real habit. Use at least three words from this session's list.
-
-<!-- lines:18 -->
+**X21.** ⭐⭐⭐⭐ (1 min) *(two texts)* Which writer from Text 1 could use Text 5 as support most easily, and why?
+**A** 1A, because each past widening of the vote was resisted and now seems obvious · **B** 1B, because Text 5 shows that 18 has always been the voting age · **C** 1A, because Text 5 says sixteen-year-olds once voted · **D** 1B, because Text 5 says women gained the vote in 1899 · **E** neither, because Text 5 is only about Aboriginal people

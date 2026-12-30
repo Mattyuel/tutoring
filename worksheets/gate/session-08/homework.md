@@ -1,75 +1,72 @@
 # GATE Holiday Program — Session 8 Home Set
-## Topic: Should Kids Have a Vote? — timed mini-sets and a trap hunt ⏱ ~45 min
+## Topic: Should Kids Have a Vote? — rewrite, spelling from memory, timed mixed sets and a trap hunt ⏱ ~45 min
 
 **Name:** ______________________ **Due:** ____________
 
-*Parts 2, 3 and 4 are **timed**: set a timer and stop when it rings, then finish untimed in a different pen so you can see both scores. Flag ⚑ any guess. Part 5, the trap hunt, is about finding mistakes in someone else's work: the best training for finding your own.*
+*Parts 3, 4 and 5 are **timed**: set a timer and stop when it rings, then finish untimed in a different pen so you can see both scores. Flag ⚑ any guess. Items marked (S01)–(S07) revise earlier sessions. Log every wrong answer on your Error Log (GATE-S01-EL) with its trap code. Part 6, the trap hunt, is about finding mistakes in someone else's work: the best training for finding your own.*
 
-## 1 · Spelling & vocabulary ⏱ ~10 min
+## 1 · Rewrite one paragraph ⏱ 8 min
+Your tutor has marked your Part F writing (the hall of back-to-front chairs). Choose the paragraph your tutor ticked for rewriting (or, if none, your rebuttal or your ending).
+a) Read the **model response** your tutor shows you (from the answer key) and its margin notes. Write **one** thing the model does that your paragraph does not: ______________________________________________
+b) Rewrite your paragraph using that one thing. Fix every spelling your tutor circled. Keep your own ideas.
 
-**1. Look · Say · Cover · Write · Check** the eight trickiest words. Say the parts aloud as you write: *par·lia·ment, re·spon·si·bil·i·ty*.
+<!-- lines:12 -->
 
-| Word | Write it | ✓ | Write it again | ✓ | Once more, without looking | ✓ |
-|---|---|---|---|---|---|---|
-| parliament | | | | | | |
-| eligible | | | | | | |
-| compulsory | | | | | | |
-| preferential | | | | | | |
-| representative | | | | | | |
-| responsibility | | | | | | |
-| democracy | | | | | | |
-| candidate | | | | | | |
+<div style="break-before: page"></div>
 
-**2. Dictation.** Ask someone at home to read the two sentences on the answer sheet aloud, slowly, twice. Write them without looking, then check.
+## 2 · Spelling from memory ⏱ 7 min
+*Someone at home reads each word, then each sentence, from the answer key. Write from memory, never copying. Then check against the Word List: circle the tricky part of any mistake, cover it, and write it again.*
+
+| # | Word (from memory) | ✓ or fix | # | Word (from memory) | ✓ or fix |
+|---|---|---|---|---|---|
+| 1 | | | 7 | | |
+| 2 | | | 8 | | |
+| 3 | | | 9 *(my word)* | | |
+| 4 | | | 10 *(my word)* | | |
+| 5 | | | 11 *(my word)* | | |
+| 6 | | | 12 *(from Session 7)* | | |
+
+**Dictation sentences** (two sentences, read twice each):
 
 <!-- lines:4 -->
 
-**3. Word families.** Write what the root means, then add one more word of your own to each family.
-
-| Root | Words | Root means… | One more word |
-|---|---|---|---|
-| *lex / leg* | legislative, legal, legitimate | | |
-| *voc / vok* | vocal, advocate, invoke | | |
-| *dem* | democracy, epidemic, demography | | |
-| *-cracy / -crat* | democracy, autocracy, bureaucrat | | |
-
-**4.** Choose the word that best fits each gap: *abstain · eligible · satire · maturity*
-a) The cartoon was a sharp ______________ of politicians who never answer questions.
-b) Showing ______________, she apologised even though the argument wasn't her fault.
-c) You are not ______________ for the junior competition once you turn thirteen.
-d) If you can't decide, you may ______________ from the class vote.
-
-## 2 · Quantitative Reasoning ⏱ 10 min (timed)
+## 3 · Quantitative Reasoning ⏱ 10 min (timed, 10 mixed items)
 *Circle the letter. No calculator. Reverse-check each answer before moving on.*
 
-**1.** (45 s) 7 × 8 − 36 ÷ 4 =
+**1.** (45 s) *(S01)* 7 × 8 − 36 ÷ 4 =
 **A** 5 · **B** 47 · **C** 56 · **D** 9 · **E** 65
 
-**2.** (1 min) A school has 250 students. Next year enrolments rise by 30%. How many students then?
+**2.** (1 min) *(S02)* A school has 250 students. Next year enrolments rise by 30%. How many students then?
 **A** 75 · **B** 280 · **C** 175 · **D** 325 · **E** 330
 
-**3.** (45 s) 3n + 7 = 52. What is n?
+**3.** (45 s) *(S03)* 3n + 7 = 52. What is n?
 **A** 15 · **B** 45 · **C** 59 · **D** 135 · **E** 20
 
-**4.** (1 min) A rectangle is 13 cm by 7 cm. A square has the **same perimeter**. What is the square's area?
+**4.** (1 min) *(S04)* A rectangle is 13 cm by 7 cm. A square has the **same perimeter**. What is the square's area?
 **A** 91 cm² · **B** 40 cm² · **C** 20 cm² · **D** 400 cm² · **E** 100 cm²
 
-**5.** (1 min) The mean of 6, 9, 11, 16 and one more number is 12. The missing number is
+**5.** (1 min) *(S05)* The mean of 6, 9, 11, 16 and one more number is 12. The missing number is
 **A** 42 · **B** 60 · **C** 18 · **D** 12 · **E** 10.5
 
-**6.** (1 min) 3 kg of apples cost \$7.50. At the same rate, 5 kg cost
+**6.** (1 min) *(S06)* 3 kg of apples cost \$7.50. At the same rate, 5 kg cost
 **A** \$12.50 · **B** \$2.50 · **C** \$37.50 · **D** \$10.50 · **E** \$9.50
 
-**7.** (45 s) Which is **NOT** a factor of 72?
+**7.** (45 s) *(S01)* Which is **NOT** a factor of 72?
 **A** 8 · **B** 9 · **C** 12 · **D** 16 · **E** 24
 
-**8.** (45 s) A film starts at 6:50 pm and runs for 1 hour 45 minutes. It ends at
+**8.** (45 s) *(S04)* A film starts at 6:50 pm and runs for 1 hour 45 minutes. It ends at
 **A** 7:35 pm · **B** 8:35 pm · **C** 8:05 pm · **D** 8:45 pm · **E** 9:35 pm
 
-Score in 10 min: ______ / 8  After finishing untimed: ______ / 8
+**9.** (1 min) *(S07)* An \$80 price falls by 25%, then the **new** price rises by 25%. The final price is
+**A** \$80 · **B** \$60 · **C** \$100 · **D** \$85 · **E** \$75
 
-## 3 · Abstract Reasoning ⏱ 5 min (timed)
-*Circle the letter. About 36 seconds each: real test pace. Predict before you look; if two options fit, find the second rule.*
+**10.** (1 min) *(S06)* A printer prints 18 pages in 45 seconds. At the same rate, how many pages does it print in 3 minutes?
+**A** 54 · **B** 24 · **C** 72 · **D** 135 · **E** 40
+
+Score in 10 min: ______ / 10  After finishing untimed: ______ / 10
+
+## 4 · Abstract Reasoning sprint ⏱ 6½ min (timed, 11 puzzles)
+*Circle the letter. About 36 seconds each: real test pace. On every puzzle: **Cover** the options → **Name** the rule (note it in the margin) → **Sketch** the answer → **Match**. If two options fit, find the second rule.*
 
 **1.** Series\
 ![Home series 1: a semicircle in four boxes that turns and changes shading, then a question mark, options A to E](diagrams/ar-h1.svg)
@@ -95,9 +92,18 @@ Score in 10 min: ______ / 8  After finishing untimed: ______ / 8
 **8.** Matrix\
 ![Home matrix 8: shapes and lines combined across rows, one cell missing, options A to E](diagrams/ar-h8.svg)
 
-Score in 5 min: ______ / 8  After finishing untimed: ______ / 8
+**9.** Which option is the figure **reflected in the dashed mirror line**?\
+![Home mirror 9: a flag, a dot and a small square, a dashed mirror line, options A to E](diagrams/ar-h9.svg)
 
-## 4 · Reading ⏱ 7 min (timed)
+**10.** Matrix *(lines in both boxes cancel)*\
+![Home matrix 10: short lines round the edges, one cell missing, options A to E](diagrams/ar-h10.svg)
+
+**11.** Analogy\
+![Home analogy 11: a white square becomes a dark pentagon, as a white triangle becomes what? Options A to E](diagrams/ar-h11.svg)
+
+Score in 6½ min: ______ / 11  After finishing untimed: ______ / 11
+
+## 5 · Reading ⏱ 7 min (timed, 7 items)
 ✍️ *A diary entry, imagined for this home set, about a school election that uses preferential voting.*
 
 > ### Thursday
@@ -124,14 +130,16 @@ Score in 5 min: ______ / 8  After finishing untimed: ______ / 8
 **5.** (45 s) "She left before anyone could see whether the smile lasted" suggests that Priya
 **A** was delighted with the result · **B** may have been hiding her disappointment · **C** was rude to Jonah · **D** was late for class · **E** wanted a recount
 
-**6.** ⭐⭐⭐ (2 min) Explain the last sentence, using what you know about how preferential voting works.
+**6.** ⭐⭐⭐ (1 min) "Priya was lots of people's first choice, but hardly anyone's second" (¶4) explains
+**A** why Priya led the first count but lost once preferences were counted · **B** why Priya's speech was rude · **C** that most students disliked Priya · **D** why Priya was excluded first · **E** why Jonah had the most first preferences
 
-<!-- lines:3 -->
+**7.** (45 s) In ¶2, a *policy* is
+**A** a rule about pets · **B** a joke in a speech · **C** a type of election · **D** a plan of action a leader promises to carry out · **E** a vote
 
-Score on 1–5 in 7 min: ______ / 5
+Score in 7 min: ______ / 7
 
-## 5 · Trap hunt ⏱ ~8 min
-*Each worked answer below contains one mistake. Find the error, name the trap (OPP, EXT, TBI, NIT, WP, PC, ORD, 1R, or WU for wrong unit), and give the correct answer.*
+## 6 · Trap hunt ⏱ ~6 min
+*Each worked answer below contains one mistake. Find the error, name the trap with a code from your Error Log (OPP EXT TBI NIT WP MQ VOC PC ORD UNIT 1R MIR TIME GRID), and give the correct answer.*
 
 **a)** *A tank holds 450 L. One third is used. How much is left?* Worked answer: "⅓ × 450 = **150 L**."
 Error: ______________________________________ Trap: ________ Correct answer: ______________
@@ -147,15 +155,3 @@ Error: ______________________________________ Trap: ________ Correct answer: ___
 
 **e)** *Series: an arrow turns 90° clockwise each step and its shading alternates dark, white. The last frame is a white arrow pointing left.* Chosen: "a **white** arrow pointing up."
 Error: ______________________________________ Trap: ________ Correct answer: ______________
-
-## 6 · Writing ⏱ ~10 min
-In Part F you chose **persuasive** or **narrative**. Now try the **other** form for the same picture (the hall with every chair facing the back wall).
-a) Plan it in 2 minutes (persuasive: position, two reasons, rebuttal, call to action; narrative: hook, problem, turning point, last line).
-
-<!-- lines:3 -->
-
-b) Write the **first paragraph** and the **last paragraph** only (about 120 words in total). Make the last paragraph echo the first.
-
-<!-- lines:12 -->
-
-c) Circle three words you were unsure how to spell. Check them in a dictionary and write them correctly: ________________ ________________ ________________
