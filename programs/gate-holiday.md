@@ -6,32 +6,51 @@ closing date: see `curriculum/gate-aset.md`).
 **Shape:** summer holidays (January 2027), **3 weeks × 3 sessions**, about **90 min** each,
 plus a **longer home set** (~45 min) after every session.
 **Folder:** `worksheets/gate/session-NN/` → IDs `GATE-S01-WS`, `-WL`, `-EX`, `-HW`, `-AK`
+(Session 1 also has `-DX` Diagnostic and `-EL` Error Log; Session 10 = February pack, Session 11 = Mock B)
 (build: `node tools/build.mjs worksheets/gate/session-NN`).
 
 ## Student profile (no personal details: first-name notes belong in `students/`)
-- **Strong:** reading comprehension. → Push to the hardest inference, tone and comparing-texts
-  items; use reading as the vehicle for vocabulary.
-- **Weak:** **spelling and vocabulary**. → Every session has: a *Word power* morphology box
-  (Greek and Latin roots, prefixes, suffixes) inside Reading; vocabulary-in-context items in the
-  mini-test; 4 spelling or vocabulary retrieval items in the warm-up; the 15-word list; spelling
-  marked in the writing criteria; a Look–Say–Cover–Write–Check and dictation block in the home set.
-- **Mid:** maths. → Quantitative Reasoning teaches one strategy explicitly each session, with
-  worked examples, before graded practice; home sets revisit earlier QR topics (spaced).
-- Abstract reasoning and timed writing: unknown → diagnose in Session 1 (warm-up, mini-test).
+- **Strong:** reading comprehension. → *Practise, don't re-teach*: 12 min of timed items per
+  session, pushed to the hardest inference and tone items.
+- **Weak:** **spelling and vocabulary**. → Tier 2 + question-word lists, "My words" from the
+  student's own misspellings, *Word power* roots, spelling from memory in the warm-up and home set, and
+  spelling marked in the writing criteria. (On the ASET, spelling counts only through the writing test.)
+- **Mid:** maths. → The largest block every session (18 min QR): one new skill with worked
+  examples, then mixed revision of all earlier skills.
+- Abstract reasoning and timed writing: unknown → measured by the **Session 1 Diagnostic**.
 
-## Principles
+## Principles (revised 30 Dec 2026 after `programs/gate-review.md`)
 - Pitch at or above GATE level: Year 6–7 content, demanding reasoning. Original material only:
   never reproduce or imitate real ASET items or commercial papers.
-- **Rotate all four test areas every session**; each session has a deeper *strategy focus* in a
-  verbal area and a non-verbal or numerical area. Difficulty builds; Week 3 moves to **timed mixed
-  practice** and a **full mock**.
-- Multiple-choice items have **five options (A–E)**, and each has a **time target** (⏱ 45 s,
-  ⏱ 1 min…). Answer keys explain the correct answer **and why each distractor is wrong**
-  (trap types: *opposite*, *too extreme*, *true but irrelevant*, *not in the text*,
-  *partial calculation*, *wrong unit*, *one rule only*).
-- Reading follows the house **text-set rule** (main text + ≥ 2 companion texts of different types,
-  a *Compare the texts* task), main text types rotate 🔬 🌏 ✍️ 📣, all facts accurate (sources in
-  the answer key), WA contexts.
+- **Spend time where the marks are.** The student is strong at reading, so reading is *practised*
+  (timed items) rather than *taught* after Session 2. QR (mid maths) and AR (the most trainable
+  test) get the most time. The **Session 1 Diagnostic** (`GATE-S01-DX`) sets the split, and the
+  tutor moves time towards the weakest test using the table in the S01 answer key.
+- **Retrieval with feedback, spaced and mixed.** Every QR block is half new skill and half **mixed
+  revision** of earlier skills. Every warm-up **re-tests** rewritten versions of earlier traps and
+  of items from the student's **Error Log** (`GATE-S01-EL`, logged at the end of every session).
+  Home sets are ~30 % spaced revision.
+- **AR speed is drilled with one routine** on every item: *Cover the options → Name the rule
+  (SNAP-R) → Sketch the answer → Match*. A rule note goes in the margin. Each skill session ends D
+  with an **AR Sprint: 12 items in 7 min** (ASET pace is about 34 s per item).
+- **Vocabulary for transfer.** Word lists are **Tier 2** words (useful in any text) plus
+  **question words** (*infer, imply, tone…*) plus **"My words"** (the student's own misspellings
+  from the Error Log). Topic jargon is glossed in the texts, not learnt. Spelling is learnt from memory with
+  immediate checking (dictation, then compare), never by copying.
+- **Writing improves through models and revision.** Every writing task has a 3-minute plan box. The
+  answer key has an annotated **model response** (~180–220 words, written to the /22 rubric). The
+  home set includes **rewriting one paragraph** after feedback, using the model. Warm-ups include
+  **sentence combining**. Grammar is never taught in isolation.
+- **Spacing beyond January.** The **February pack** (Session 10: four weekly timed mixed sets) and
+  **Mock B** (Session 11, about 10 days before the test) keep skills warm until test day.
+- Multiple-choice items have **five options (A–E)**, and each has a **time target**. Answer keys explain the correct answer
+  **and why each distractor is wrong**, using the trap codes on the Error Log.
+- Reading: a main text (300–500 words) + **one** short companion text of a different type (house
+  text-set rule relaxed for this program); one **cross-text question** replaces *Compare the texts*.
+  Text types rotate 🔬 🌏 ✍️ 📣, all facts accurate (sources in the answer key), WA contexts.
+- **House rules this program overrides:** *Connections* shrinks to one mixed QR item on the
+  reading text's content. *Compare the texts* becomes a cross-text MC item. Extension sheets are QR, AR and
+  timed-reading banks, not long writing tasks.
 - Abstract reasoning puzzles are **original greyscale SVGs** drawn with `tools/gate_ar.py` from a
   `diagrams/make.py` script in each session; the script asserts every intended answer is the
   *only* matching option (`check_unique`). Quantitative answers are checked in Python.
@@ -39,31 +58,37 @@ plus a **longer home set** (~45 min) after every session.
   greyscale drawing), varied forms. **Avoid cliché images** (oceans, jetties, beaches, lighthouses,
   doors in fields, empty chairs, keys, horizons): use everyday, specific, slightly odd scenes that
   suggest a story without handing one over; plus quote and statement prompts for flexibility.
-  Marked on our **/22 rubric** (see `curriculum/gate-aset.md`), model response in the key.
+  Marked on our **/22 rubric** (see `curriculum/gate-aset.md`).
 
-## Session template (worksheet.md)
+## Session template, Sessions 1–6 (worksheet.md)
+
 | Part | ⏱ | Contents |
 |---|---|---|
-| A · Warm-up & word retrieval | 5 | 4 spaced items from earlier sessions (QR, AR, reading) + 4 spelling or vocabulary items (Session 1: diagnostic) |
-| B · Reading | 18 | Strategy lesson with a worked think-aloud; **text set** (main 350–600 words + 2 companions 120–220 words); 10–14 graded items (⭐ → ⭐⭐⭐, mostly MC, each ⏱); *Word power* root box; *Compare the texts* |
-| C · Quantitative reasoning | 12 | Strategy lesson + 2–3 worked examples; 8–10 graded MC problems with ⏱ |
-| D · Abstract reasoning | 10 | Strategy lesson (SNAP-R) + worked example diagram; 8–10 graded puzzles with ⏱ |
-| 🔗 Connections | 4 | The session's ideas used inside another area (QR on the reading text's data; an AR rule as a number pattern; a reading text about a maths idea) |
-| E · Timed mini-test | 10 | 10–12 mixed MC items to ASET pace, answer grid, "flag and return" practice |
-| F · Writing | 25 | Stimulus, *See–Think–Wonder* + planner, timed write, criteria checklist |
-| G · Challenge | 10 | Beyond-GATE items: competition-style QR, 3-rule AR, a hard inference set |
-| Self-check | 2 | Ticks + "my pace today" log (items per minute in the mini-test) |
-| 📝 Word List | 15 | 15 GATE-level words from the session's texts (the house Year 8-style format with a *Root/origin* column); printed as `-WL`; finish at home if needed |
-| ⚡ Fast-finisher bank | 30–40 | Extension Sheet `-EX`: extra graded items in all four areas ⭐⭐ → ⭐⭐⭐⭐ |
+| A · Warm-up & re-test | 6 | 3–4 **re-test items** (new versions of earlier sessions' trap items, mixed tests) + 1 Error Log item chosen by the tutor + 2 **sentence-combining** items + 3 **spelling from memory** (tutor dictates words from the last list). *Session 1: the Diagnostic replaces A.* |
+| B · Reading | 12 | One-line strategy reminder (a short think-aloud in S01–S02 only); main text + 1 short companion; **10 timed MC items** (⭐ → ⭐⭐⭐) including one cross-text item; *Word power* root box (3 min, kept) |
+| C · Quantitative reasoning | 18 | New skill: 1–2 worked examples, then **6 graded items**; then **6 mixed-revision items** (earlier sessions' QR skills; in S01, general Year 5–6 number and measurement) + **1 Connections item** on the reading text's content |
+| D · Abstract reasoning | 15 | New rule type: one worked example using the routine; 4–5 graded puzzles; then the **AR Sprint: 12 puzzles in 7 min** (mixed rule types, including earlier ones) |
+| E · Timed mini-test | 12 | 12 mixed MC items at ASET pace, answer grid, flag and return (S01: shortened, because the diagnostic opened the session) |
+| F · Writing | 25 | Stimulus, **3-min plan box**, timed write, criteria checklist |
+| G · Challenge | 8 | Beyond-GATE QR and AR (3-rule AR, competition-style QR) |
+| Error Log & self-check | 3 | Log each wrong item on `GATE-S01-EL` with its trap code; pace record |
+| 📝 Word List | 15 | `-WL`: **8 Tier 2 words** from the texts + **4 question words** + **3 "My words" rows** (blank; from the Error Log). Meanings, usage, cloze, *say it → cover → write from memory → check* |
+| ⚡ Fast-finisher bank | 30–40 | `-EX`: graded **QR and AR** banks ⭐⭐ → ⭐⭐⭐⭐, plus one timed reading set; no long writing tasks |
 
-**Home set (`homework.md`, ~45 min, ≤ 6 pages; cap raised from 4 for this program because the
-family chose a longer set):** spelling and vocabulary (LSCWC on the trickiest list words,
-dictation sentences, a root-word task) · a timed QR set (8–10 items) · a timed AR set (8–10
-puzzles) · a short reading text with 6–8 items · a writing task (redraft, or plan and write a
-second prompt) · ~30 % spaced retrieval from earlier sessions.
-**Answer key (`answers.md`, ≤ 14 pages):** full reasoning, a distractor note per MC item, model
-writing response + band notes, *Teacher notes* (sources, misconceptions, pace targets, what to
-record in the student's notes).
+Sessions 7–8 keep their timed-set format with the same warm-up, word-list, error-log and
+model-answer changes. Session 9 and Session 11 are full mocks.
+
+**Home set (`homework.md`, ~45 min, ≤ 6 pages):**
+- **Rewrite one paragraph** of the session's writing after feedback, using the model in the key (8 min).
+- Spelling from memory: the list words plus "My words", by dictation and check.
+- A **mixed** timed QR set (8–10 items).
+- A timed **AR sprint** (10–12 puzzles).
+- A short reading text with 6–8 timed items.
+- ~30 % spaced retrieval from earlier sessions.
+
+**Answer key (`answers.md`, ≤ 14 pages):** full reasoning, a distractor note with trap code per MC
+item, an **annotated model writing response** + band notes, re-test suggestions for the next warm-up,
+and *Teacher notes* (sources, misconceptions, pace targets, what to record in the student's notes).
 
 ## Session-by-session plan
 
@@ -92,7 +117,13 @@ record in the student's notes).
 "fix-it" bank keyed to each section; the home set is a reflection, a second writing prompt
 and a short timed set in each area.*
 
-## Word list themes (15 words each, GATE-level Tier 2 and 3, with roots)
+### February: keep it warm (spaced practice until the test)
+| S | Contents | Status |
+|---|---|---|
+| 10 | **February pack**: four weekly timed mixed sets (Set A–D, ~35 min each: reading 10/10 min, QR 12/12 min, AR sprint 14/8 min, Error Log review), two writing prompts with model responses in the home set | ☐ to write |
+| 11 | **Mock B**: a second full original mock (same format as Session 9), about 10 days before the test; the home set is the final-10-days plan and test-day checklist | ☐ to write |
+
+## Word list themes (topic of the texts; revised lists are Tier 2 + question words + "My words")
 S01 geology and biology (*photosynthesis, microbial, atmosphere…*) · S02 engineering and history
 (*aqueduct, gravitational, controversy…*) · S03 weather and feelings (*ominous, relentless,
 cyclonic…*) · S04 argument (*legislation, referendum, persuasive…*) · S05 conservation

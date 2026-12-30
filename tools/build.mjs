@@ -32,6 +32,9 @@ const DOC_TYPES = {
   worksheet: { code: 'WS', label: 'Worksheet' },
   homework:  { code: 'HW', label: 'Homework' },
   answers:   { code: 'AK', label: 'Answers & Teacher Notes' },
+  // GATE program only: the Session 1 diagnostic check and the program-long error log.
+  diagnostic:  { code: 'DX', label: 'Diagnostic Check' },
+  'error-log': { code: 'EL', label: 'Error Log' },
 };
 const EXTENSION = { code: 'EX', label: 'Extension Sheet' };
 const WORDLIST = { code: 'WL', label: 'Spelling & Vocabulary' };
@@ -44,8 +47,10 @@ const WORDLIST_RE = /^## 📝 Word List/m;
 const SUBJECTS = { maths: { code: 'MA', label: 'Mathematics' }, english: { code: 'EN', label: 'English' } };
 // GATE / ASET holiday program: worksheets/gate/session-NN/ -> ID GATE-S01-WS.
 // Longer home sets (chosen by the family) and distractor-by-distractor answer keys get larger caps.
+// Sessions 1–9 are the January program; 10 is the February maintenance pack; 11 is Mock B.
 const GATE = { code: 'GT', label: 'GATE · ASET prep', sessions: 9, perWeek: 3 };
-const PAGE_CAP_GATE = { ...PAGE_CAP, HW: 6, AK: 14 };
+const GATE_CHIPS = { 10: 'February · Maintenance sets', 11: 'Mock B · ~10 days before the test' };
+const PAGE_CAP_GATE = { ...PAGE_CAP, HW: 6, AK: 14, DX: 8, EL: 3 };
 
 function collect(p) {
   const abs = path.resolve(ROOT, p);
@@ -80,7 +85,7 @@ function describeGate(file, rel, override) {
   const src = override.src ?? fs.readFileSync(file, 'utf8');
   const rev = createHash('sha1').update(src).digest('hex').slice(0, 6);
   const n = Number(session);
-  const chip = `Session ${n} of ${GATE.sessions} · Week ${Math.ceil(n / GATE.perWeek)}`;
+  const chip = GATE_CHIPS[n] || `Session ${n} of ${GATE.sessions} · Week ${Math.ceil(n / GATE.perWeek)}`;
   return { file, rel: rel.join('/'), year: '06', yearLabel: 'Year 5–6', week: session, weekChip: chip,
     subject: GATE, doc, src, rev, id: `GATE-S${session}-${doc.code}`, gate: true };
 }
