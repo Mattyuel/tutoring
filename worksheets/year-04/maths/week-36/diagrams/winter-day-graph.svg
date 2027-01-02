@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="700" height="360" fill="#ffffff"/>
+<text x="370" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Temperature on a winter day in a mountain village (made-up)</text>
+<line x1="80" y1="310.0" x2="660" y2="310.0" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="315.0" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">−10</text>
+<line x1="80" y1="281.1" x2="660" y2="281.1" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="286.1111111111111" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">−8</text>
+<line x1="80" y1="252.2" x2="660" y2="252.2" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="257.22222222222223" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">−6</text>
+<line x1="80" y1="223.3" x2="660" y2="223.3" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="228.33333333333334" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">−4</text>
+<line x1="80" y1="194.4" x2="660" y2="194.4" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="199.44444444444446" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">−2</text>
+<line x1="80" y1="165.6" x2="660" y2="165.6" stroke="#1a1a1a" stroke-width="2.5"/>
+<text x="72" y="170.55555555555554" text-anchor="end" font-size="13" font-weight="700" fill="#1a1a1a">0</text>
+<line x1="80" y1="136.7" x2="660" y2="136.7" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="141.66666666666669" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">2</text>
+<line x1="80" y1="107.8" x2="660" y2="107.8" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="112.77777777777777" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">4</text>
+<line x1="80" y1="78.9" x2="660" y2="78.9" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="83.88888888888891" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">6</text>
+<line x1="80" y1="50.0" x2="660" y2="50.0" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="55.0" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">8</text>
+<line x1="80" y1="310" x2="80" y2="40" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="80" y1="310" x2="660" y2="310" stroke="#1a1a1a" stroke-width="2"/>
+<text x="24" y="180" text-anchor="middle" font-size="13" fill="#1a1a1a" transform="rotate(-90 24 180)">Temperature (°C)</text>
+<text x="100.0" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">12 am</text>
+<text x="167.5" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">3 am</text>
+<text x="235.0" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">6 am</text>
+<text x="302.5" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">9 am</text>
+<text x="370.0" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">12 pm</text>
+<text x="437.5" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">3 pm</text>
+<text x="505.0" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">6 pm</text>
+<text x="572.5" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">9 pm</text>
+<text x="640.0" y="330" text-anchor="middle" font-size="12" font-weight="400" fill="#1a1a1a">12 am</text>
+<text x="370" y="352" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Time</text>
+<polyline points="100.0,223.3 167.5,266.7 235.0,295.6 302.5,194.4 370.0,122.2 437.5,93.3 505.0,151.1 572.5,194.4 640.0,252.2" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+<circle cx="100.0" cy="223.3" r="6" fill="#262626"/>
+<circle cx="167.5" cy="266.7" r="6" fill="#262626"/>
+<circle cx="235.0" cy="295.6" r="6" fill="#262626"/>
+<circle cx="302.5" cy="194.4" r="6" fill="#262626"/>
+<circle cx="370.0" cy="122.2" r="6" fill="#262626"/>
+<circle cx="437.5" cy="93.3" r="6" fill="#262626"/>
+<circle cx="505.0" cy="151.1" r="6" fill="#262626"/>
+<circle cx="572.5" cy="194.4" r="6" fill="#262626"/>
+<circle cx="640.0" cy="252.2" r="6" fill="#262626"/>
+</svg>

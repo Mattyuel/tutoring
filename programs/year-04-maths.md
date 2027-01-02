@@ -50,7 +50,7 @@
 | 33 | Time & timetables applied: planning a Transperth trip; calendars | 9 | World time zones | ✅ written |
 | 34 | Large numbers & estimation: place value to millions; Fermi problems | 1, 16 | Rounding to estimate products | ✅ written |
 | 35 | Fractions ↔ decimals ↔ hundredths grids; introduction to percentages | 5, 14 | Percent of a quantity (10 %, 25 %, 50 %) | ✅ written |
-| 36 | Temperature and negative numbers on thermometers & number lines | 8, 14 | Temperature differences across zero | ⬜ planned |
+| 36 | Temperature and negative numbers on thermometers & number lines | 8, 14 | Temperature differences across zero | ✅ written |
 | 37 | Financial-literacy project: budget for a class event | 15, 16 | Profit, cost and price | ⬜ planned |
 | 38 | Problem-solving strategies: working backwards, tables, logic puzzles | All | Competition-style problems | ⬜ planned |
 | 39 | Cumulative revision | All | — | ⬜ planned |

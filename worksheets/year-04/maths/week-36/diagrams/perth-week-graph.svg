@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="700" height="360" fill="#ffffff"/>
+<text x="370" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="#1a1a1a">Perth maximum and minimum temperatures for one week (made-up)</text>
+<line x1="80" y1="300.0" x2="660" y2="300.0" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="305.0" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">10</text>
+<line x1="80" y1="264.3" x2="660" y2="264.3" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="269.2857142857143" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">15</text>
+<line x1="80" y1="228.6" x2="660" y2="228.6" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="233.57142857142856" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">20</text>
+<line x1="80" y1="192.9" x2="660" y2="192.9" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="197.85714285714286" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">25</text>
+<line x1="80" y1="157.1" x2="660" y2="157.1" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="162.14285714285714" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">30</text>
+<line x1="80" y1="121.4" x2="660" y2="121.4" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="126.42857142857142" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">35</text>
+<line x1="80" y1="85.7" x2="660" y2="85.7" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="90.71428571428572" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">40</text>
+<line x1="80" y1="50.0" x2="660" y2="50.0" stroke="#bdbdbd" stroke-width="1.2"/>
+<text x="72" y="55.0" text-anchor="end" font-size="13" font-weight="400" fill="#1a1a1a">45</text>
+<line x1="80" y1="300" x2="660" y2="300" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="80" y1="300" x2="80" y2="40" stroke="#1a1a1a" stroke-width="2"/>
+<text x="24" y="175" text-anchor="middle" font-size="13" fill="#1a1a1a" transform="rotate(-90 24 175)">Temperature (°C)</text>
+<text x="120.0" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Mon</text>
+<text x="203.3" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Tue</text>
+<text x="286.7" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Wed</text>
+<text x="370.0" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Thu</text>
+<text x="453.3" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Fri</text>
+<text x="536.7" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Sat</text>
+<text x="620.0" y="320" text-anchor="middle" font-size="13" font-weight="400" fill="#1a1a1a">Sun</text>
+<polyline points="120.0,150.0 203.3,121.4 286.7,100.0 370.0,78.6 453.3,135.7 536.7,164.3 620.0,142.9" fill="none" stroke="#1a1a1a" stroke-width="2.5"/>
+<circle cx="120.0" cy="150.0" r="6" fill="#262626"/>
+<circle cx="203.3" cy="121.4" r="6" fill="#262626"/>
+<circle cx="286.7" cy="100.0" r="6" fill="#262626"/>
+<circle cx="370.0" cy="78.6" r="6" fill="#262626"/>
+<circle cx="453.3" cy="135.7" r="6" fill="#262626"/>
+<circle cx="536.7" cy="164.3" r="6" fill="#262626"/>
+<circle cx="620.0" cy="142.9" r="6" fill="#262626"/>
+<polyline points="120.0,242.9 203.3,228.6 286.7,214.3 370.0,192.9 453.3,221.4 536.7,242.9 620.0,257.1" fill="none" stroke="#1a1a1a" stroke-width="2.5" stroke-dasharray="8 5"/>
+<rect x="114.0" y="236.9" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="197.3" y="222.6" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="280.7" y="208.3" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="364.0" y="186.9" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="447.3" y="215.4" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="530.7" y="236.9" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="614.0" y="251.1" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="180" y1="340" x2="220" y2="340" stroke="#1a1a1a" stroke-width="2.5"/><circle cx="200" cy="340" r="6" fill="#262626"/>
+<text x="228" y="345" text-anchor="start" font-size="13" font-weight="400" fill="#1a1a1a">maximum (hottest, afternoon)</text>
+<line x1="430" y1="340" x2="470" y2="340" stroke="#1a1a1a" stroke-width="2.5" stroke-dasharray="8 5"/><rect x="444" y="334" width="12" height="12" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="478" y="345" text-anchor="start" font-size="13" font-weight="400" fill="#1a1a1a">minimum (coldest, early morning)</text>
+</svg>

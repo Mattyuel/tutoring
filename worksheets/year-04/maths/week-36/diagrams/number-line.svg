@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" width="700" height="150" font-family="Inter, Arial, sans-serif" font-size="14">
+<rect width="700" height="150" fill="#ffffff"/>
+<line x1="25" y1="95" x2="675" y2="95" stroke="#1a1a1a" stroke-width="2.5"/>
+<polygon points="18,95 30,89 30,101" fill="#1a1a1a"/>
+<polygon points="682,95 670,89 670,101" fill="#1a1a1a"/>
+<line x1="50.0" y1="81" x2="50.0" y2="109" stroke="#1a1a1a" stroke-width="2"/>
+<text x="50.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">−10</text>
+<line x1="80.0" y1="87" x2="80.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="110.0" y1="87" x2="110.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="140.0" y1="87" x2="140.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="170.0" y1="87" x2="170.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="200.0" y1="81" x2="200.0" y2="109" stroke="#1a1a1a" stroke-width="2"/>
+<text x="200.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">−5</text>
+<line x1="230.0" y1="87" x2="230.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="260.0" y1="87" x2="260.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="290.0" y1="87" x2="290.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="320.0" y1="87" x2="320.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="350.0" y1="81" x2="350.0" y2="109" stroke="#1a1a1a" stroke-width="2"/>
+<text x="350.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">0</text>
+<line x1="380.0" y1="87" x2="380.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="410.0" y1="87" x2="410.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="440.0" y1="87" x2="440.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="470.0" y1="87" x2="470.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="500.0" y1="81" x2="500.0" y2="109" stroke="#1a1a1a" stroke-width="2"/>
+<text x="500.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">5</text>
+<line x1="530.0" y1="87" x2="530.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="560.0" y1="87" x2="560.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="590.0" y1="87" x2="590.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="620.0" y1="87" x2="620.0" y2="103" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="650.0" y1="81" x2="650.0" y2="109" stroke="#1a1a1a" stroke-width="2"/>
+<text x="650.0" y="130" text-anchor="middle" font-size="15" font-weight="700" fill="#1a1a1a">10</text>
+<line x1="140.0" y1="38" x2="140.0" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+<polygon points="134.0,68 146.0,68 140.0,80" fill="#1a1a1a"/>
+<circle cx="140.0" cy="24" r="14" fill="#262626"/>
+<text x="140.0" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">A</text>
+<line x1="290.0" y1="38" x2="290.0" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+<polygon points="284.0,68 296.0,68 290.0,80" fill="#1a1a1a"/>
+<circle cx="290.0" cy="24" r="14" fill="#262626"/>
+<text x="290.0" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">B</text>
+<line x1="440.0" y1="38" x2="440.0" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+<polygon points="434.0,68 446.0,68 440.0,80" fill="#1a1a1a"/>
+<circle cx="440.0" cy="24" r="14" fill="#262626"/>
+<text x="440.0" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">C</text>
+<line x1="590.0" y1="38" x2="590.0" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+<polygon points="584.0,68 596.0,68 590.0,80" fill="#1a1a1a"/>
+<circle cx="590.0" cy="24" r="14" fill="#262626"/>
+<text x="590.0" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">D</text>
+<line x1="80.0" y1="38" x2="80.0" y2="70" stroke="#1a1a1a" stroke-width="2.5"/>
+<polygon points="74.0,68 86.0,68 80.0,80" fill="#1a1a1a"/>
+<circle cx="80.0" cy="24" r="14" fill="#262626"/>
+<text x="80.0" y="30" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">E</text>
+</svg>
