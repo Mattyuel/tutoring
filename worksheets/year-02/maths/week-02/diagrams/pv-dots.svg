@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 235" width="700" height="235" font-family="Inter, Arial, sans-serif" font-size="16">
+<rect width="700" height="235" fill="#ffffff"/>
+<text x="10" y="30" font-size="20" text-anchor="start" font-weight="700" fill="#1a1a1a">E</text>
+<rect x="35" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="65.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">H</text>
+<rect x="35" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="53" cy="92" r="9" fill="#262626"/>
+<circle cx="77" cy="92" r="9" fill="#262626"/>
+<circle cx="53" cy="120" r="9" fill="#262626"/>
+<circle cx="77" cy="120" r="9" fill="#262626"/>
+<circle cx="53" cy="148" r="9" fill="#262626"/>
+<rect x="95" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="125.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">T</text>
+<rect x="95" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="113" cy="92" r="9" fill="#262626"/>
+<circle cx="137" cy="92" r="9" fill="#262626"/>
+<rect x="155" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="185.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">O</text>
+<rect x="155" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="173" cy="92" r="9" fill="#262626"/>
+<circle cx="197" cy="92" r="9" fill="#262626"/>
+<circle cx="173" cy="120" r="9" fill="#262626"/>
+<circle cx="197" cy="120" r="9" fill="#262626"/>
+<circle cx="173" cy="148" r="9" fill="#262626"/>
+<circle cx="197" cy="148" r="9" fill="#262626"/>
+<text x="245" y="30" font-size="20" text-anchor="start" font-weight="700" fill="#1a1a1a">F</text>
+<rect x="270" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="300.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">H</text>
+<rect x="270" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="288" cy="92" r="9" fill="#262626"/>
+<circle cx="312" cy="92" r="9" fill="#262626"/>
+<circle cx="288" cy="120" r="9" fill="#262626"/>
+<circle cx="312" cy="120" r="9" fill="#262626"/>
+<circle cx="288" cy="148" r="9" fill="#262626"/>
+<circle cx="312" cy="148" r="9" fill="#262626"/>
+<circle cx="288" cy="176" r="9" fill="#262626"/>
+<rect x="330" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="360.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">T</text>
+<rect x="330" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="348" cy="92" r="9" fill="#262626"/>
+<circle cx="372" cy="92" r="9" fill="#262626"/>
+<circle cx="348" cy="120" r="9" fill="#262626"/>
+<circle cx="372" cy="120" r="9" fill="#262626"/>
+<circle cx="348" cy="148" r="9" fill="#262626"/>
+<rect x="390" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="420.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">O</text>
+<rect x="390" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="480" y="30" font-size="20" text-anchor="start" font-weight="700" fill="#1a1a1a">G</text>
+<rect x="505" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="535.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">H</text>
+<rect x="505" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="565" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="595.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">T</text>
+<rect x="565" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="583" cy="92" r="9" fill="#262626"/>
+<circle cx="607" cy="92" r="9" fill="#262626"/>
+<circle cx="583" cy="120" r="9" fill="#262626"/>
+<circle cx="607" cy="120" r="9" fill="#262626"/>
+<circle cx="583" cy="148" r="9" fill="#262626"/>
+<circle cx="607" cy="148" r="9" fill="#262626"/>
+<circle cx="583" cy="176" r="9" fill="#262626"/>
+<circle cx="607" cy="176" r="9" fill="#262626"/>
+<rect x="625" y="40" width="60" height="34" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="655.0" y="63" font-size="18" text-anchor="middle" font-weight="700" fill="#1a1a1a">O</text>
+<rect x="625" y="74" width="60" height="150" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.5"/>
+<circle cx="643" cy="92" r="9" fill="#262626"/>
+<circle cx="667" cy="92" r="9" fill="#262626"/>
+<circle cx="643" cy="120" r="9" fill="#262626"/>
+</svg>

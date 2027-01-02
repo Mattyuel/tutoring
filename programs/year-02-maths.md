@@ -24,7 +24,7 @@ weeks can be used to fill gaps (record gaps in the student's notes file).
 | Wk | Focus | Retrieval | Challenge | Status |
 |---|---|---|---|---|
 | 01 | **Numbers to 100: count, read, write; tens and ones with MAB and ten frames** ("Quinn's Tens") | — (diagnostic) | Numbers past 100 | ✅ written |
-| 02 | Numbers to 1 000: hundreds, tens and ones; MAB; expanded form (300 + 40 + 7) | 1 | Zero as a place holder (307 vs 370) | ⬜ planned |
+| 02 | **Numbers to 1 000: hundreds, tens and ones; MAB; expanded form (300 + 40 + 7)** ("Quinn's Hundreds") | 1 | Zero as a place holder (307 vs 370) | ✅ written |
 | 03 | Comparing and ordering to 1 000; number lines; more than / less than; 10 and 100 more or less | 1–2 | Renaming: 34 = 2 tens and 14 ones | ⬜ planned |
 | 04 | Skip counting by 2s, 3s, 5s and 10s from any number; odd and even | 1–3 | Counting back by 3s; patterns on a hundred chart | ⬜ planned |
 | 05 | Addition strategies: count on, doubles and near doubles, make ten (ten frames) | 1–4 | Adding three numbers (look for tens) | ⬜ planned |
@@ -83,7 +83,7 @@ not assumed mastered, keep each connection task small and supported with a pictu
 | Wk | Connection task idea |
 |---|---|
 | 01 | Tens and ones → $10 notes and $1 coins (money as place value); cube-train "snakes" as length in tens and ones ✅ |
-| 02 | Hundreds → $100 notes, $10 notes, $1 coins; counting large collections (Quinn's shells) |
+| 02 | Hundreds → \$100 and \$10 notes and \$1 coins; bigger hundred charts (101–200, 201–300…) using the Week 1 right/down rule ✅ |
 | 03 | Comparing → which wallet / snake is longer; ordering heights in a table |
 | 04 | Skip counting → counting $2 coins, 5c and 10c coins; pairs of shoes (even) |
 | 05–09 | Addition and subtraction inside money, length (cube trains) and number-line jumps; patterns in a hundred chart |

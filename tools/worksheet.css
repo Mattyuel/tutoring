@@ -74,6 +74,7 @@ body.year-02 .blank { height: 1.3em; min-width: 4.5em; }
 body.year-02 blockquote { padding: 10px 16px; }
 body.year-02 figure { margin: 14px auto; }
 body.year-02 figure img, body.year-02 p > img { max-height: 300px; }
+body.year-02 figure img.large, body.year-02 p > img.large { max-height: 560px; }
 .wline { border-bottom: 1px solid #9ca3af; height: var(--line); }
 .lines { margin: 2px 0 10px; break-inside: avoid; }
 .lines.long { break-inside: auto; }

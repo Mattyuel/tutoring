@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="Inter, Arial, sans-serif" font-size="16">
+<rect width="640" height="250" fill="#ffffff"/>
+<text x="20" y="26" font-size="20" text-anchor="start" font-weight="700" fill="#1a1a1a">A</text>
+<rect x="84" y="40" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="20" y="104" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="84" y="104" width="64" height="64" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2"/>
+<text x="116.0" y="143.0" font-size="20" text-anchor="middle" font-weight="700" fill="#1a1a1a">245</text>
+<rect x="148" y="104" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="84" y="168" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="290" y="26" font-size="20" text-anchor="start" font-weight="700" fill="#1a1a1a">B</text>
+<rect x="290" y="40" width="64" height="64" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2"/>
+<text x="322.0" y="79.0" font-size="20" text-anchor="middle" font-weight="700" fill="#1a1a1a">702</text>
+<rect x="290" y="104" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="290" y="168" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<text x="450" y="26" font-size="20" text-anchor="start" font-weight="700" fill="#1a1a1a">C</text>
+<rect x="450" y="40" width="64" height="64" rx="0" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="2"/>
+<text x="482.0" y="79.0" font-size="20" text-anchor="middle" font-weight="700" fill="#1a1a1a">589</text>
+<rect x="514" y="40" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="450" y="104" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="514" y="104" width="64" height="64" rx="0" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"/>
+</svg>
