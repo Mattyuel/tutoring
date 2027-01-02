@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Inter, Arial, sans-serif" font-size="13">
+<rect width="680" height="300" fill="#ffffff"/>
+<text x="370.0" y="20" text-anchor="middle" font-weight="700" fill="#1a1a1a">Rain in Perth each month (millimetres)</text>
+<text x="370.0" y="37" text-anchor="middle" font-size="12" font-style="italic" fill="#333">made-up, rounded numbers that follow Perth's real pattern</text>
+<line x1="80" y1="240.0" x2="660" y2="240.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="244.0" text-anchor="end" font-size="12" fill="#1a1a1a">0</text>
+<line x1="80" y1="228.5" x2="660" y2="228.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="217.0" x2="660" y2="217.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="221.0" text-anchor="end" font-size="12" fill="#1a1a1a">20</text>
+<line x1="80" y1="205.5" x2="660" y2="205.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="194.0" x2="660" y2="194.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="198.0" text-anchor="end" font-size="12" fill="#1a1a1a">40</text>
+<line x1="80" y1="182.5" x2="660" y2="182.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="171.0" x2="660" y2="171.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="175.0" text-anchor="end" font-size="12" fill="#1a1a1a">60</text>
+<line x1="80" y1="159.5" x2="660" y2="159.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="148.0" x2="660" y2="148.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="152.0" text-anchor="end" font-size="12" fill="#1a1a1a">80</text>
+<line x1="80" y1="136.5" x2="660" y2="136.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="125.0" x2="660" y2="125.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="129.0" text-anchor="end" font-size="12" fill="#1a1a1a">100</text>
+<line x1="80" y1="113.5" x2="660" y2="113.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="102.0" x2="660" y2="102.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="106.0" text-anchor="end" font-size="12" fill="#1a1a1a">120</text>
+<line x1="80" y1="90.5" x2="660" y2="90.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="79.0" x2="660" y2="79.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="83.0" text-anchor="end" font-size="12" fill="#1a1a1a">140</text>
+<line x1="80" y1="67.5" x2="660" y2="67.5" stroke="#e6e6e6" stroke-width="1"/>
+<line x1="80" y1="56.0" x2="660" y2="56.0" stroke="#9a9a9a" stroke-width="1.2"/>
+<text x="72" y="60.0" text-anchor="end" font-size="12" fill="#1a1a1a">160</text>
+<line x1="80" y1="52.0" x2="80" y2="240" stroke="#1a1a1a" stroke-width="1.5"/>
+<line x1="80" y1="240" x2="660" y2="240" stroke="#1a1a1a" stroke-width="1.5"/>
+<rect x="88.7" y="228.5" width="30.9" height="11.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="104.2" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Jan</text>
+<rect x="137.0" y="228.5" width="30.9" height="11.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="152.5" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Feb</text>
+<rect x="185.4" y="217.0" width="30.9" height="23.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="200.8" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Mar</text>
+<rect x="233.7" y="194.0" width="30.9" height="46.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="249.2" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Apr</text>
+<rect x="282.0" y="136.5" width="30.9" height="103.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="297.5" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">May</text>
+<rect x="330.4" y="90.5" width="30.9" height="149.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="345.8" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Jun</text>
+<rect x="378.7" y="67.5" width="30.9" height="172.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="394.2" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Jul</text>
+<rect x="427.0" y="102.0" width="30.9" height="138.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="442.5" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Aug</text>
+<rect x="475.4" y="148.0" width="30.9" height="92.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="490.8" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Sep</text>
+<rect x="523.7" y="194.0" width="30.9" height="46.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="539.2" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Oct</text>
+<rect x="572.0" y="217.0" width="30.9" height="23.0" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="587.5" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Nov</text>
+<rect x="620.4" y="228.5" width="30.9" height="11.5" fill="#9a9a9a" stroke="#1a1a1a" stroke-width="1.5"/>
+<text x="635.8" y="257" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Dec</text>
+<text transform="translate(26,148.0) rotate(-90)" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Rainfall (mm)</text>
+<text x="370.0" y="280" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Month</text>
+</svg>

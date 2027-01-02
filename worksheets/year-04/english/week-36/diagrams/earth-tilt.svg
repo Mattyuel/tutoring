@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" font-family="Inter, Arial, sans-serif" font-size="13">
+<rect width="700" height="290" fill="#ffffff"/>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1a1a1a"/></marker><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#333" stroke-width="1.4"/></pattern></defs>
+<ellipse cx="350" cy="150" rx="250" ry="70" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="6 5"/>
+<circle cx="350" cy="150" r="46" fill="#262626" stroke="#1a1a1a" stroke-width="2"/>
+<text x="350" y="155" text-anchor="middle" font-size="15" font-weight="800" fill="#ffffff">Sun</text>
+<path d="M100,106 A44,44 0 0 0 100,194 Z" fill="#e6e6e6"/>
+<circle cx="100" cy="150" r="44" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="73.7" y1="210.5" x2="126.3" y2="89.5" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="130.3" y="84.3" text-anchor="middle" font-weight="800" fill="#1a1a1a">N</text>
+<text x="69.7" y="227.7" text-anchor="middle" font-weight="800" fill="#1a1a1a">S</text>
+<line x1="59.6" y1="132.5" x2="140.4" y2="167.5" stroke="#1a1a1a" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="106.1" cy="178.1" r="5" fill="#262626" stroke="#ffffff" stroke-width="1.2"/>
+<line x1="106.1" y1="178.1" x2="20.0" y2="208" stroke="#333" stroke-width="1"/>
+<text x="20.0" y="222" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Perth</text>
+<text x="94" y="66" text-anchor="middle" font-size="15" font-weight="800" fill="#1a1a1a">Earth A</text>
+<line x1="300" y1="150" x2="150" y2="150" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M600,106 A44,44 0 0 1 600,194 Z" fill="#e6e6e6"/>
+<circle cx="600" cy="150" r="44" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+<line x1="573.7" y1="210.5" x2="626.3" y2="89.5" stroke="#1a1a1a" stroke-width="2.2"/>
+<text x="630.3" y="84.3" text-anchor="middle" font-weight="800" fill="#1a1a1a">N</text>
+<text x="569.7" y="227.7" text-anchor="middle" font-weight="800" fill="#1a1a1a">S</text>
+<line x1="559.6" y1="132.5" x2="640.4" y2="167.5" stroke="#1a1a1a" stroke-width="1.4" stroke-dasharray="4 3"/>
+<circle cx="575.3" cy="164.7" r="5" fill="#262626" stroke="#ffffff" stroke-width="1.2"/>
+<line x1="575.3" y1="164.7" x2="680.0" y2="208" stroke="#333" stroke-width="1"/>
+<text x="680.0" y="222" text-anchor="middle" font-size="12.5" fill="#1a1a1a">Perth</text>
+<text x="594" y="66" text-anchor="middle" font-size="15" font-weight="800" fill="#1a1a1a">Earth B</text>
+<line x1="400" y1="150" x2="550" y2="150" stroke="#1a1a1a" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="350" y="94" text-anchor="middle" font-size="12" fill="#333">sunlight</text>
+<rect x="14" y="260" width="16" height="14" fill="#e6e6e6" stroke="#1a1a1a" stroke-width="1"/>
+<text x="36" y="271" font-size="12" fill="#1a1a1a">night side</text>
+<line x1="120" y1="267" x2="146" y2="267" stroke="#1a1a1a" stroke-width="1.4" stroke-dasharray="4 3"/>
+<text x="152" y="271" font-size="12" fill="#1a1a1a">equator</text>
+<text x="690" y="278" text-anchor="end" font-size="12" font-style="italic" fill="#333">Simplified: not to scale</text>
+</svg>
